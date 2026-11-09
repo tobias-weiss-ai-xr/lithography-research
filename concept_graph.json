@@ -4,25 +4,25 @@
       "id": 0,
       "term": "Lithography Technology",
       "kind": "taxonomy",
-      "df": 686
+      "df": 721
     },
     {
       "id": 1,
       "term": "Materials & Optics",
       "kind": "taxonomy",
-      "df": 180
+      "df": 188
     },
     {
       "id": 2,
       "term": "Semiconductor Manufacturing",
       "kind": "taxonomy",
-      "df": 169
+      "df": 177
     },
     {
       "id": 3,
       "term": "framework",
       "kind": "curated",
-      "df": 121
+      "df": 126
     },
     {
       "id": 4,
@@ -40,7 +40,7 @@
       "id": 6,
       "term": "quantitative",
       "kind": "curated",
-      "df": 32
+      "df": 33
     },
     {
       "id": 7,
@@ -74,13 +74,13 @@
     },
     {
       "id": 12,
-      "term": "case study",
+      "term": "survey",
       "kind": "curated",
-      "df": 6
+      "df": 7
     },
     {
       "id": 13,
-      "term": "survey",
+      "term": "case study",
       "kind": "curated",
       "df": 6
     },
@@ -167,12 +167,12 @@
     {
       "source": 0,
       "target": 3,
-      "weight": 62
+      "weight": 66
     },
     {
       "source": 0,
-      "target": 6,
-      "weight": 19
+      "target": 9,
+      "weight": 10
     },
     {
       "source": 0,
@@ -183,6 +183,16 @@
       "source": 3,
       "target": 10,
       "weight": 4
+    },
+    {
+      "source": 0,
+      "target": 6,
+      "weight": 20
+    },
+    {
+      "source": 3,
+      "target": 6,
+      "weight": 9
     },
     {
       "source": 0,
@@ -200,28 +210,18 @@
       "weight": 8
     },
     {
-      "source": 3,
-      "target": 6,
-      "weight": 9
+      "source": 0,
+      "target": 12,
+      "weight": 3
     },
     {
-      "source": 0,
-      "target": 9,
-      "weight": 10
+      "source": 3,
+      "target": 13,
+      "weight": 2
     },
     {
       "source": 6,
       "target": 15,
-      "weight": 2
-    },
-    {
-      "source": 3,
-      "target": 12,
-      "weight": 2
-    },
-    {
-      "source": 0,
-      "target": 13,
       "weight": 2
     },
     {
@@ -231,13 +231,13 @@
     },
     {
       "source": 1,
-      "target": 3,
-      "weight": 11
+      "target": 10,
+      "weight": 3
     },
     {
       "source": 1,
-      "target": 10,
-      "weight": 3
+      "target": 3,
+      "weight": 12
     },
     {
       "source": 2,
@@ -246,7 +246,12 @@
     },
     {
       "source": 2,
-      "target": 10,
+      "target": 8,
+      "weight": 8
+    },
+    {
+      "source": 2,
+      "target": 6,
       "weight": 2
     },
     {
@@ -256,17 +261,12 @@
     },
     {
       "source": 2,
-      "target": 8,
-      "weight": 8
-    },
-    {
-      "source": 2,
-      "target": 13,
+      "target": 12,
       "weight": 2
     },
     {
       "source": 2,
-      "target": 6,
+      "target": 10,
       "weight": 2
     },
     {
@@ -285,9 +285,9 @@
       "weight": 2
     },
     {
-      "source": 6,
-      "target": 7,
-      "weight": 2
+      "source": 3,
+      "target": 5,
+      "weight": 5
     },
     {
       "source": 3,
@@ -295,9 +295,9 @@
       "weight": 4
     },
     {
-      "source": 3,
-      "target": 5,
-      "weight": 5
+      "source": 6,
+      "target": 7,
+      "weight": 2
     },
     {
       "source": 4,
@@ -306,13 +306,13 @@
     },
     {
       "source": 5,
-      "target": 12,
+      "target": 13,
       "weight": 3
     }
   ],
   "stats": {
     "concepts": 27,
     "edges": 29,
-    "papers": 1157
+    "papers": 1208
   }
 }

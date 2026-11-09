@@ -4,18 +4,18 @@
     "edges": 29,
     "components": 1,
     "communities": 1,
-    "modularity": -29.4156
+    "modularity": -31.4251
   },
   "nodes": [
     {
       "id": 3,
       "term": "framework",
       "kind": "curated",
-      "df": 121,
+      "df": 126,
       "degree": 11,
-      "weighted_degree": 146,
+      "weighted_degree": 151,
       "degree_centrality": 0.4231,
-      "pagerank": 0.278058,
+      "pagerank": 0.279142,
       "betweenness": 43.9167,
       "clustering": 0.2364
     },
@@ -23,11 +23,11 @@
       "id": 0,
       "term": "Lithography Technology",
       "kind": "taxonomy",
-      "df": 686,
+      "df": 721,
       "degree": 7,
-      "weighted_degree": 115,
+      "weighted_degree": 121,
       "degree_centrality": 0.2692,
-      "pagerank": 0.217338,
+      "pagerank": 0.222248,
       "betweenness": 24.4167,
       "clustering": 0.1429
     },
@@ -35,11 +35,11 @@
       "id": 2,
       "term": "Semiconductor Manufacturing",
       "kind": "taxonomy",
-      "df": 169,
+      "df": 177,
       "degree": 6,
       "weighted_degree": 51,
       "degree_centrality": 0.2308,
-      "pagerank": 0.099159,
+      "pagerank": 0.09596,
       "betweenness": 11.4167,
       "clustering": 0.2
     },
@@ -47,11 +47,11 @@
       "id": 6,
       "term": "quantitative",
       "kind": "curated",
-      "df": 32,
+      "df": 33,
       "degree": 7,
-      "weighted_degree": 42,
+      "weighted_degree": 43,
       "degree_centrality": 0.2692,
-      "pagerank": 0.087286,
+      "pagerank": 0.08683,
       "betweenness": 12.0,
       "clustering": 0.3333
     },
@@ -63,7 +63,7 @@
       "degree": 3,
       "weighted_degree": 24,
       "degree_centrality": 0.1154,
-      "pagerank": 0.049023,
+      "pagerank": 0.047855,
       "betweenness": 0.3333,
       "clustering": 0.6667
     },
@@ -71,11 +71,11 @@
       "id": 1,
       "term": "Materials & Optics",
       "kind": "taxonomy",
-      "df": 180,
+      "df": 188,
       "degree": 3,
-      "weighted_degree": 20,
+      "weighted_degree": 21,
       "degree_centrality": 0.1154,
-      "pagerank": 0.04425,
+      "pagerank": 0.04487,
       "betweenness": 0.25,
       "clustering": 0.6667
     },
@@ -87,7 +87,7 @@
       "degree": 4,
       "weighted_degree": 16,
       "degree_centrality": 0.1538,
-      "pagerank": 0.036667,
+      "pagerank": 0.035861,
       "betweenness": 2.0,
       "clustering": 0.5
     },
@@ -99,7 +99,7 @@
       "degree": 2,
       "weighted_degree": 8,
       "degree_centrality": 0.0769,
-      "pagerank": 0.029668,
+      "pagerank": 0.029327,
       "betweenness": 0.0,
       "clustering": 1.0
     },
@@ -111,7 +111,7 @@
       "degree": 2,
       "weighted_degree": 12,
       "degree_centrality": 0.0769,
-      "pagerank": 0.029369,
+      "pagerank": 0.028811,
       "betweenness": 0.3333,
       "clustering": 0.0
     },
@@ -123,19 +123,19 @@
       "degree": 3,
       "weighted_degree": 8,
       "degree_centrality": 0.1154,
-      "pagerank": 0.026346,
+      "pagerank": 0.025979,
       "betweenness": 0.0,
       "clustering": 1.0
     },
     {
-      "id": 12,
+      "id": 13,
       "term": "case study",
       "kind": "curated",
       "df": 6,
       "degree": 2,
       "weighted_degree": 5,
       "degree_centrality": 0.0769,
-      "pagerank": 0.022694,
+      "pagerank": 0.022491,
       "betweenness": 0.0,
       "clustering": 1.0
     },
@@ -147,7 +147,7 @@
       "degree": 3,
       "weighted_degree": 6,
       "degree_centrality": 0.1154,
-      "pagerank": 0.022369,
+      "pagerank": 0.022096,
       "betweenness": 0.0,
       "clustering": 1.0
     },
@@ -159,7 +159,7 @@
       "degree": 1,
       "weighted_degree": 7,
       "degree_centrality": 0.0385,
-      "pagerank": 0.021245,
+      "pagerank": 0.020929,
       "betweenness": 0.0,
       "clustering": 0.0
     },
@@ -171,19 +171,19 @@
       "degree": 2,
       "weighted_degree": 6,
       "degree_centrality": 0.0769,
-      "pagerank": 0.020008,
+      "pagerank": 0.019718,
       "betweenness": 0.0,
       "clustering": 1.0
     },
     {
-      "id": 13,
+      "id": 12,
       "term": "survey",
       "kind": "curated",
-      "df": 6,
+      "df": 7,
       "degree": 2,
-      "weighted_degree": 4,
+      "weighted_degree": 5,
       "degree_centrality": 0.0769,
-      "pagerank": 0.016518,
+      "pagerank": 0.017882,
       "betweenness": 0.3333,
       "clustering": 0.0
     },
@@ -381,7 +381,7 @@
     {
       "source": "Lithography Technology",
       "target": "framework",
-      "weight": 62,
+      "weight": 66,
       "edge_betweenness": 14.8333
     },
     {
@@ -411,7 +411,7 @@
     {
       "source": "Lithography Technology",
       "target": "quantitative",
-      "weight": 19,
+      "weight": 20,
       "edge_betweenness": 9.4167
     },
     {
@@ -435,7 +435,7 @@
     {
       "source": "Lithography Technology",
       "target": "survey",
-      "weight": 2,
+      "weight": 3,
       "edge_betweenness": 7.8333
     },
     {
@@ -453,7 +453,7 @@
     {
       "source": "Materials & Optics",
       "target": "framework",
-      "weight": 11,
+      "weight": 12,
       "edge_betweenness": 7.1667
     },
     {

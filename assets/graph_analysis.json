@@ -14,12 +14,12 @@
     "id": "equipment",
     "name": "Equipment",
     "total": 47,
-    "recent": 23,
-    "prior": 14,
-    "growth_pct": 64.3,
-    "recent_share": 0.489,
-    "papers_per_month": 1.9,
-    "score": 113.2
+    "recent": 18,
+    "prior": 17,
+    "growth_pct": 5.9,
+    "recent_share": 0.383,
+    "papers_per_month": 1.5,
+    "score": 44.2
    }
   },
   {
@@ -47,23 +47,25 @@
   {
    "id": "manufacturing",
    "name": "Semiconductor Manufacturing",
-   "count": 169,
+   "count": 177,
    "trajectory": {
+    "2006": 2,
+    "2007": 1,
     "2023": 9,
-    "2024": 39,
-    "2025": 48,
+    "2024": 40,
+    "2025": 50,
     "2026": 73
    },
    "momentum": {
     "id": "manufacturing",
     "name": "Manufacturing",
-    "total": 169,
-    "recent": 89,
-    "prior": 45,
-    "growth_pct": 97.8,
-    "recent_share": 0.527,
-    "papers_per_month": 7.4,
-    "score": 150.5
+    "total": 177,
+    "recent": 78,
+    "prior": 51,
+    "growth_pct": 52.9,
+    "recent_share": 0.441,
+    "papers_per_month": 6.5,
+    "score": 97.0
    }
   },
   {
@@ -88,23 +90,23 @@
   {
    "id": "materials",
    "name": "Materials & Optics",
-   "count": 180,
+   "count": 188,
    "trajectory": {
     "2023": 14,
     "2024": 50,
     "2025": 67,
-    "2026": 49
+    "2026": 57
    },
    "momentum": {
     "id": "materials",
     "name": "Materials",
-    "total": 180,
-    "recent": 71,
+    "total": 188,
+    "recent": 69,
     "prior": 58,
-    "growth_pct": 22.4,
-    "recent_share": 0.394,
-    "papers_per_month": 5.9,
-    "score": 61.8
+    "growth_pct": 19.0,
+    "recent_share": 0.367,
+    "papers_per_month": 5.8,
+    "score": 55.7
    }
   },
   {
@@ -121,34 +123,38 @@
     "id": "survey",
     "name": "Survey",
     "total": 56,
-    "recent": 25,
-    "prior": 13,
-    "growth_pct": 92.3,
-    "recent_share": 0.446,
-    "papers_per_month": 2.1,
-    "score": 136.9
+    "recent": 23,
+    "prior": 14,
+    "growth_pct": 64.3,
+    "recent_share": 0.411,
+    "papers_per_month": 1.9,
+    "score": 105.4
    }
   },
   {
    "id": "technology",
    "name": "Lithography Technology",
-   "count": 684,
+   "count": 721,
    "trajectory": {
+    "1996": 2,
+    "2016": 1,
+    "2019": 1,
+    "2020": 6,
     "2023": 54,
-    "2024": 186,
-    "2025": 180,
-    "2026": 264
+    "2024": 187,
+    "2025": 181,
+    "2026": 285
    },
    "momentum": {
     "id": "technology",
     "name": "Technology",
-    "total": 684,
-    "recent": 336,
-    "prior": 184,
-    "growth_pct": 82.6,
-    "recent_share": 0.491,
-    "papers_per_month": 28.0,
-    "score": 131.7
+    "total": 721,
+    "recent": 318,
+    "prior": 182,
+    "growth_pct": 74.7,
+    "recent_share": 0.441,
+    "papers_per_month": 26.5,
+    "score": 118.8
    }
   }
  ],
@@ -166,31 +172,96 @@
   {
    "id": "euv",
    "name": "EUV Lithography",
-   "count": 677
+   "count": 705
   },
   {
    "id": "general",
    "name": "General",
-   "count": 266
+   "count": 274
   },
   {
    "id": "high-na",
    "name": "High-NA EUV",
-   "count": 6
+   "count": 11
   },
   {
    "id": "multi-patterning",
    "name": "Multi-Patterning",
-   "count": 14
+   "count": 22
   },
   {
    "id": "nanoimprint",
    "name": "Nanoimprint Lithography",
-   "count": 174
+   "count": 178
   }
  ],
  "timeline": [
   [
+   "1996-01",
+   "technology",
+   "euv"
+  ],
+  [
+   "1996-01",
+   "technology",
+   "euv"
+  ],
+  [
+   "2006-09",
+   "manufacturing",
+   "multi-patterning"
+  ],
+  [
+   "2006-09",
+   "manufacturing",
+   "multi-patterning"
+  ],
+  [
+   "2007-01",
+   "manufacturing",
+   "multi-patterning"
+  ],
+  [
+   "2016-04",
+   "technology",
+   "nanoimprint"
+  ],
+  [
+   "2019-03",
+   "technology",
+   "nanoimprint"
+  ],
+  [
+   "2020-01",
+   "technology",
+   "high-na"
+  ],
+  [
+   "2020-10",
+   "technology",
+   "euv"
+  ],
+  [
+   "2020-10",
+   "technology",
+   "euv"
+  ],
+  [
+   "2020-10",
+   "technology",
+   "euv"
+  ],
+  [
+   "2020-10",
+   "technology",
+   "euv"
+  ],
+  [
+   "2020-10",
+   "technology",
+   "euv"
+  ],
+  [
    "2023-09",
    "equipment",
    "multi-patterning"
@@ -968,6 +1039,11 @@
   [
    "2024-02",
    "technology",
+   "euv"
+  ],
+  [
+   "2024-02",
+   "technology",
    "general"
   ],
   [
@@ -1179,6 +1255,11 @@
    "2024-04",
    "manufacturing",
    "general"
+  ],
+  [
+   "2024-04",
+   "manufacturing",
+   "multi-patterning"
   ],
   [
    "2024-04",
@@ -2298,6 +2379,11 @@
   [
    "2025-01",
    "technology",
+   "high-na"
+  ],
+  [
+   "2025-01",
+   "technology",
    "nanoimprint"
   ],
   [
@@ -2657,6 +2743,11 @@
   ],
   [
    "2025-04",
+   "manufacturing",
+   "multi-patterning"
+  ],
+  [
+   "2025-04",
    "materials",
    "euv"
   ],
@@ -2849,6 +2940,11 @@
    "2025-05",
    "manufacturing",
    "general"
+  ],
+  [
+   "2025-05",
+   "manufacturing",
+   "multi-patterning"
   ],
   [
    "2025-05",
@@ -3882,6 +3978,41 @@
   ],
   [
    "2026-01",
+   "materials",
+   "general"
+  ],
+  [
+   "2026-01",
+   "materials",
+   "general"
+  ],
+  [
+   "2026-01",
+   "materials",
+   "general"
+  ],
+  [
+   "2026-01",
+   "materials",
+   "general"
+  ],
+  [
+   "2026-01",
+   "materials",
+   "general"
+  ],
+  [
+   "2026-01",
+   "materials",
+   "general"
+  ],
+  [
+   "2026-01",
+   "materials",
+   "general"
+  ],
+  [
+   "2026-01",
    "survey",
    "euv"
   ],
@@ -3954,6 +4085,21 @@
    "2026-01",
    "technology",
    "general"
+  ],
+  [
+   "2026-01",
+   "technology",
+   "high-na"
+  ],
+  [
+   "2026-01",
+   "technology",
+   "high-na"
+  ],
+  [
+   "2026-01",
+   "technology",
+   "high-na"
   ],
   [
    "2026-01",
@@ -5943,7 +6089,12 @@
   [
    "2026-08",
    "technology",
-   "nanoimprint"
+   "euv"
+  ],
+  [
+   "2026-08",
+   "technology",
+   "euv"
   ],
   [
    "2026-08",
@@ -5964,6 +6115,96 @@
    "2026-08",
    "technology",
    "nanoimprint"
+  ],
+  [
+   "2026-08",
+   "technology",
+   "nanoimprint"
+  ],
+  [
+   "2026-09",
+   "materials",
+   "general"
+  ],
+  [
+   "2026-09",
+   "technology",
+   "euv"
+  ],
+  [
+   "2026-09",
+   "technology",
+   "euv"
+  ],
+  [
+   "2026-09",
+   "technology",
+   "euv"
+  ],
+  [
+   "2026-09",
+   "technology",
+   "euv"
+  ],
+  [
+   "2026-09",
+   "technology",
+   "euv"
+  ],
+  [
+   "2026-09",
+   "technology",
+   "euv"
+  ],
+  [
+   "2026-09",
+   "technology",
+   "euv"
+  ],
+  [
+   "2026-09",
+   "technology",
+   "euv"
+  ],
+  [
+   "2026-09",
+   "technology",
+   "euv"
+  ],
+  [
+   "2026-09",
+   "technology",
+   "euv"
+  ],
+  [
+   "2026-09",
+   "technology",
+   "euv"
+  ],
+  [
+   "2026-09",
+   "technology",
+   "euv"
+  ],
+  [
+   "2026-09",
+   "technology",
+   "euv"
+  ],
+  [
+   "2026-09",
+   "technology",
+   "euv"
+  ],
+  [
+   "2026-09",
+   "technology",
+   "euv"
+  ],
+  [
+   "2026-10",
+   "technology",
+   "euv"
   ]
  ],
  "venues": [
@@ -5984,11 +6225,15 @@
    "papers": 15
   },
   {
+   "name": "MED",
+   "papers": 12
+  },
+  {
    "name": "Advanced Functional Materials",
    "papers": 12
   },
   {
-   "name": "Optics Express",
+   "name": "Figshare",
    "papers": 10
   },
   {
@@ -5996,7 +6241,7 @@
    "papers": 10
   },
   {
-   "name": "Figshare",
+   "name": "Optics Express",
    "papers": 10
   },
   {
@@ -6020,11 +6265,7 @@
    "papers": 7
   },
   {
-   "name": "Nano Letters",
-   "papers": 6
-  },
-  {
-   "name": "Journal of Vacuum Science & Technology B Nanotechnology and Microelectronics Materials Processing Measurement and Phenomena",
+   "name": "ACS Applied Nano Materials",
    "papers": 6
   }
  ],
@@ -6033,64 +6274,64 @@
    "keyword": "self-sufficiency",
    "recent": 2,
    "total": 2,
-   "burst_score": 2.07,
-   "recent_share": 0.0036
+   "burst_score": 2.32,
+   "recent_share": 0.0038
   },
   {
    "keyword": "export control",
    "recent": 13,
    "total": 15,
-   "burst_score": 1.79,
-   "recent_share": 0.0233
+   "burst_score": 2.01,
+   "recent_share": 0.025
   },
   {
    "keyword": "nanoimprint",
-   "recent": 114,
-   "total": 193,
-   "burst_score": 1.22,
-   "recent_share": 0.2043
+   "recent": 105,
+   "total": 198,
+   "burst_score": 1.23,
+   "recent_share": 0.2019
   },
   {
    "keyword": "immersion",
    "recent": 7,
-   "total": 15,
-   "burst_score": 0.97,
-   "recent_share": 0.0125
-  },
-  {
-   "keyword": "photoresist",
-   "recent": 86,
-   "total": 201,
-   "burst_score": 0.89,
-   "recent_share": 0.1541
+   "total": 16,
+   "burst_score": 1.02,
+   "recent_share": 0.0135
   },
   {
    "keyword": "multi-patterning",
    "recent": 3,
    "total": 7,
-   "burst_score": 0.89,
-   "recent_share": 0.0054
+   "burst_score": 1.0,
+   "recent_share": 0.0058
+  },
+  {
+   "keyword": "photoresist",
+   "recent": 85,
+   "total": 209,
+   "burst_score": 0.94,
+   "recent_share": 0.1635
   },
   {
    "keyword": "line edge roughness",
-   "recent": 29,
+   "recent": 21,
    "total": 74,
-   "burst_score": 0.81,
-   "recent_share": 0.052
+   "burst_score": 0.66,
+   "recent_share": 0.0404
   },
   {
    "keyword": "optical proximity correction",
-   "recent": 24,
+   "recent": 20,
    "total": 73,
-   "burst_score": 0.68,
-   "recent_share": 0.043
+   "burst_score": 0.64,
+   "recent_share": 0.0385
   },
   {
    "keyword": "anamorphic",
-   "recent": 10,
+   "recent": 9,
    "total": 40,
    "burst_score": 0.52,
-   "recent_share": 0.0179
+   "recent_share": 0.0173
   }
  ]
 }
