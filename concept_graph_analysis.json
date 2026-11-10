@@ -1,197 +1,197 @@
 {
   "stats": {
     "nodes": 27,
-    "edges": 29,
+    "edges": 39,
     "components": 1,
     "communities": 1,
-    "modularity": -31.4251
+    "modularity": -37.809
   },
   "nodes": [
     {
       "id": 3,
       "term": "framework",
       "kind": "curated",
-      "df": 126,
+      "df": 160,
       "degree": 11,
-      "weighted_degree": 151,
+      "weighted_degree": 200,
       "degree_centrality": 0.4231,
-      "pagerank": 0.279142,
-      "betweenness": 43.9167,
-      "clustering": 0.2364
+      "pagerank": 0.259405,
+      "betweenness": 25.8029,
+      "clustering": 0.3273
     },
     {
       "id": 0,
       "term": "Lithography Technology",
       "kind": "taxonomy",
-      "df": 721,
-      "degree": 7,
-      "weighted_degree": 121,
-      "degree_centrality": 0.2692,
-      "pagerank": 0.222248,
-      "betweenness": 24.4167,
-      "clustering": 0.1429
+      "df": 920,
+      "degree": 8,
+      "weighted_degree": 153,
+      "degree_centrality": 0.3077,
+      "pagerank": 0.197037,
+      "betweenness": 13.6372,
+      "clustering": 0.25
     },
     {
-      "id": 2,
+      "id": 1,
       "term": "Semiconductor Manufacturing",
       "kind": "taxonomy",
-      "df": 177,
-      "degree": 6,
-      "weighted_degree": 51,
-      "degree_centrality": 0.2308,
-      "pagerank": 0.09596,
-      "betweenness": 11.4167,
-      "clustering": 0.2
+      "df": 263,
+      "degree": 8,
+      "weighted_degree": 83,
+      "degree_centrality": 0.3077,
+      "pagerank": 0.109589,
+      "betweenness": 13.6372,
+      "clustering": 0.25
     },
     {
       "id": 6,
       "term": "quantitative",
       "kind": "curated",
-      "df": 33,
-      "degree": 7,
-      "weighted_degree": 43,
-      "degree_centrality": 0.2692,
-      "pagerank": 0.08683,
-      "betweenness": 12.0,
-      "clustering": 0.3333
-    },
-    {
-      "id": 8,
-      "term": "dataset",
-      "kind": "curated",
-      "df": 16,
-      "degree": 3,
-      "weighted_degree": 24,
-      "degree_centrality": 0.1154,
-      "pagerank": 0.047855,
-      "betweenness": 0.3333,
-      "clustering": 0.6667
-    },
-    {
-      "id": 1,
-      "term": "Materials & Optics",
-      "kind": "taxonomy",
-      "df": 188,
-      "degree": 3,
-      "weighted_degree": 21,
-      "degree_centrality": 0.1154,
-      "pagerank": 0.04487,
-      "betweenness": 0.25,
-      "clustering": 0.6667
-    },
-    {
-      "id": 10,
-      "term": "benchmark",
-      "kind": "curated",
-      "df": 12,
-      "degree": 4,
-      "weighted_degree": 16,
-      "degree_centrality": 0.1538,
-      "pagerank": 0.035861,
-      "betweenness": 2.0,
-      "clustering": 0.5
-    },
-    {
-      "id": 5,
-      "term": "Lithography Equipment",
-      "kind": "taxonomy",
-      "df": 47,
-      "degree": 2,
-      "weighted_degree": 8,
-      "degree_centrality": 0.0769,
-      "pagerank": 0.029327,
-      "betweenness": 0.0,
-      "clustering": 1.0
-    },
-    {
-      "id": 9,
-      "term": "reproducibility",
-      "kind": "curated",
-      "df": 13,
-      "degree": 2,
-      "weighted_degree": 12,
-      "degree_centrality": 0.0769,
-      "pagerank": 0.028811,
-      "betweenness": 0.3333,
-      "clustering": 0.0
+      "df": 42,
+      "degree": 8,
+      "weighted_degree": 59,
+      "degree_centrality": 0.3077,
+      "pagerank": 0.082082,
+      "betweenness": 10.3492,
+      "clustering": 0.3571
     },
     {
       "id": 7,
-      "term": "Geopolitics & Export Controls",
-      "kind": "taxonomy",
-      "df": 18,
-      "degree": 3,
-      "weighted_degree": 8,
-      "degree_centrality": 0.1154,
-      "pagerank": 0.025979,
-      "betweenness": 0.0,
-      "clustering": 1.0
+      "term": "dataset",
+      "kind": "curated",
+      "df": 30,
+      "degree": 5,
+      "weighted_degree": 47,
+      "degree_centrality": 0.1923,
+      "pagerank": 0.062799,
+      "betweenness": 1.2633,
+      "clustering": 0.7
     },
     {
-      "id": 13,
+      "id": 2,
+      "term": "Materials & Optics",
+      "kind": "taxonomy",
+      "df": 259,
+      "degree": 4,
+      "weighted_degree": 27,
+      "degree_centrality": 0.1538,
+      "pagerank": 0.042102,
+      "betweenness": 1.3883,
+      "clustering": 0.5
+    },
+    {
+      "id": 9,
+      "term": "experiment",
+      "kind": "curated",
+      "df": 18,
+      "degree": 5,
+      "weighted_degree": 21,
+      "degree_centrality": 0.1923,
+      "pagerank": 0.034299,
+      "betweenness": 1.6583,
+      "clustering": 0.5
+    },
+    {
+      "id": 11,
+      "term": "benchmark",
+      "kind": "curated",
+      "df": 14,
+      "degree": 5,
+      "weighted_degree": 20,
+      "degree_centrality": 0.1923,
+      "pagerank": 0.03349,
+      "betweenness": 1.6906,
+      "clustering": 0.6
+    },
+    {
+      "id": 12,
       "term": "case study",
       "kind": "curated",
-      "df": 6,
+      "df": 9,
+      "degree": 6,
+      "weighted_degree": 15,
+      "degree_centrality": 0.2308,
+      "pagerank": 0.03348,
+      "betweenness": 6.1744,
+      "clustering": 0.4
+    },
+    {
+      "id": 8,
+      "term": "Geopolitics & Export Controls",
+      "kind": "taxonomy",
+      "df": 25,
+      "degree": 4,
+      "weighted_degree": 12,
+      "degree_centrality": 0.1538,
+      "pagerank": 0.028162,
+      "betweenness": 0.2,
+      "clustering": 0.8333
+    },
+    {
+      "id": 10,
+      "term": "reproducibility",
+      "kind": "curated",
+      "df": 16,
       "degree": 2,
-      "weighted_degree": 5,
+      "weighted_degree": 15,
       "degree_centrality": 0.0769,
-      "pagerank": 0.022491,
-      "betweenness": 0.0,
-      "clustering": 1.0
+      "pagerank": 0.026503,
+      "betweenness": 0.125,
+      "clustering": 0.0
     },
     {
       "id": 15,
       "term": "qualitative",
       "kind": "curated",
-      "df": 3,
-      "degree": 3,
-      "weighted_degree": 6,
-      "degree_centrality": 0.1154,
-      "pagerank": 0.022096,
-      "betweenness": 0.0,
-      "clustering": 1.0
-    },
-    {
-      "id": 11,
-      "term": "experiment",
-      "kind": "curated",
-      "df": 9,
-      "degree": 1,
-      "weighted_degree": 7,
-      "degree_centrality": 0.0385,
-      "pagerank": 0.020929,
-      "betweenness": 0.0,
-      "clustering": 0.0
+      "df": 4,
+      "degree": 4,
+      "weighted_degree": 10,
+      "degree_centrality": 0.1538,
+      "pagerank": 0.025451,
+      "betweenness": 0.2,
+      "clustering": 0.8333
     },
     {
       "id": 4,
       "term": "Surveys & Reviews",
       "kind": "taxonomy",
-      "df": 56,
+      "df": 63,
+      "degree": 3,
+      "weighted_degree": 10,
+      "degree_centrality": 0.1154,
+      "pagerank": 0.023731,
+      "betweenness": 1.5667,
+      "clustering": 0.3333
+    },
+    {
+      "id": 5,
+      "term": "Lithography Equipment",
+      "kind": "taxonomy",
+      "df": 58,
       "degree": 2,
-      "weighted_degree": 6,
+      "weighted_degree": 9,
       "degree_centrality": 0.0769,
-      "pagerank": 0.019718,
+      "pagerank": 0.022306,
       "betweenness": 0.0,
       "clustering": 1.0
     },
     {
-      "id": 12,
+      "id": 13,
       "term": "survey",
       "kind": "curated",
-      "df": 7,
-      "degree": 2,
-      "weighted_degree": 5,
-      "degree_centrality": 0.0769,
-      "pagerank": 0.017882,
-      "betweenness": 0.3333,
+      "df": 8,
+      "degree": 3,
+      "weighted_degree": 7,
+      "degree_centrality": 0.1154,
+      "pagerank": 0.019563,
+      "betweenness": 1.3068,
       "clustering": 0.0
     },
     {
       "id": 14,
       "term": "literature review",
       "kind": "curated",
-      "df": 4,
+      "df": 5,
       "degree": 0,
       "weighted_degree": 0,
       "degree_centrality": 0.0,
@@ -201,9 +201,9 @@
     },
     {
       "id": 16,
-      "term": "Market & Economics",
-      "kind": "taxonomy",
-      "df": 1,
+      "term": "systematic review",
+      "kind": "curated",
+      "df": 2,
       "degree": 0,
       "weighted_degree": 0,
       "degree_centrality": 0.0,
@@ -213,8 +213,8 @@
     },
     {
       "id": 17,
-      "term": "systematic review",
-      "kind": "curated",
+      "term": "Market & Economics",
+      "kind": "taxonomy",
       "df": 1,
       "degree": 0,
       "weighted_degree": 0,
@@ -361,112 +361,113 @@
     "quantitative",
     "dataset",
     "Materials & Optics",
+    "experiment",
     "benchmark",
-    "Lithography Equipment",
-    "reproducibility",
+    "case study",
     "Geopolitics & Export Controls"
   ],
   "bridge_nodes": [
     "framework",
     "Lithography Technology",
-    "quantitative",
     "Semiconductor Manufacturing",
+    "quantitative",
+    "case study",
     "benchmark",
-    "dataset",
-    "reproducibility",
-    "survey",
-    "Materials & Optics"
+    "experiment",
+    "Surveys & Reviews",
+    "Materials & Optics",
+    "survey"
   ],
   "bridge_edges": [
     {
-      "source": "Lithography Technology",
-      "target": "framework",
-      "weight": 66,
-      "edge_betweenness": 14.8333
-    },
-    {
-      "source": "Lithography Technology",
-      "target": "experiment",
-      "weight": 7,
-      "edge_betweenness": 14.0
-    },
-    {
       "source": "framework",
       "target": "Lithography Equipment",
-      "weight": 5,
-      "edge_betweenness": 13.0
-    },
-    {
-      "source": "framework",
-      "target": "case study",
-      "weight": 2,
-      "edge_betweenness": 13.0
-    },
-    {
-      "source": "Semiconductor Manufacturing",
-      "target": "framework",
-      "weight": 35,
-      "edge_betweenness": 10.0
-    },
-    {
-      "source": "Lithography Technology",
-      "target": "quantitative",
-      "weight": 20,
-      "edge_betweenness": 9.4167
+      "weight": 6,
+      "edge_betweenness": 9.8143
     },
     {
       "source": "framework",
       "target": "Surveys & Reviews",
-      "weight": 4,
-      "edge_betweenness": 9.0
+      "weight": 6,
+      "edge_betweenness": 8.3379
+    },
+    {
+      "source": "Semiconductor Manufacturing",
+      "target": "reproducibility",
+      "weight": 3,
+      "edge_betweenness": 7.125
+    },
+    {
+      "source": "Lithography Technology",
+      "target": "reproducibility",
+      "weight": 12,
+      "edge_betweenness": 7.125
+    },
+    {
+      "source": "Materials & Optics",
+      "target": "framework",
+      "weight": 15,
+      "edge_betweenness": 6.4989
     },
     {
       "source": "framework",
-      "target": "qualitative",
+      "target": "benchmark",
+      "weight": 4,
+      "edge_betweenness": 6.4489
+    },
+    {
+      "source": "Semiconductor Manufacturing",
+      "target": "survey",
       "weight": 2,
-      "edge_betweenness": 8.5
-    },
-    {
-      "source": "framework",
-      "target": "Geopolitics & Export Controls",
-      "weight": 4,
-      "edge_betweenness": 8.5
+      "edge_betweenness": 6.4326
     },
     {
       "source": "Lithography Technology",
       "target": "survey",
       "weight": 3,
-      "edge_betweenness": 7.8333
+      "edge_betweenness": 6.4326
+    },
+    {
+      "source": "Semiconductor Manufacturing",
+      "target": "case study",
+      "weight": 2,
+      "edge_betweenness": 6.0163
     },
     {
       "source": "Lithography Technology",
-      "target": "reproducibility",
-      "weight": 10,
-      "edge_betweenness": 7.8333
+      "target": "case study",
+      "weight": 2,
+      "edge_betweenness": 6.0163
     },
     {
       "source": "framework",
-      "target": "dataset",
-      "weight": 8,
-      "edge_betweenness": 7.6667
+      "target": "qualitative",
+      "weight": 3,
+      "edge_betweenness": 5.8295
     },
     {
-      "source": "Materials & Optics",
+      "source": "framework",
+      "target": "Geopolitics & Export Controls",
+      "weight": 5,
+      "edge_betweenness": 5.8295
+    },
+    {
+      "source": "Semiconductor Manufacturing",
       "target": "framework",
-      "weight": 12,
-      "edge_betweenness": 7.1667
+      "weight": 48,
+      "edge_betweenness": 5.7489
+    },
+    {
+      "source": "Lithography Technology",
+      "target": "framework",
+      "weight": 80,
+      "edge_betweenness": 5.7489
     },
     {
       "source": "Semiconductor Manufacturing",
-      "target": "reproducibility",
-      "weight": 2,
-      "edge_betweenness": 6.8333
-    },
-    {
-      "source": "Semiconductor Manufacturing",
-      "target": "survey",
-      "weight": 2,
-      "edge_betweenness": 6.8333
+      "target": "quantitative",
+      "weight": 5,
+      "edge_betweenness": 5.1561
     }
   ]
 }

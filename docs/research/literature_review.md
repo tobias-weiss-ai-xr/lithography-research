@@ -1,7 +1,7 @@
 # Literature Review
 
-**Generated:** 2026-11-09  
-**Corpus:** 1,208 papers across 7 categories
+**Generated:** 2026-11-10  
+**Corpus:** 1,589 papers across 7 categories
 
 > Synthesis of the corpus. Category insights are grounded in title/abstract analysis of the papers themselves.
 
@@ -11,16 +11,16 @@
 
 | Rank | Category | Papers |
 |------|----------|--------|
-| 1 | Lithography Technology | 721 |
-| 2 | Materials & Optics | 188 |
-| 3 | Semiconductor Manufacturing | 177 |
-| 4 | Surveys & Reviews | 56 |
-| 5 | Lithography Equipment | 47 |
-| 6 | Geopolitics & Export Controls | 18 |
+| 1 | Lithography Technology | 920 |
+| 2 | Semiconductor Manufacturing | 263 |
+| 3 | Materials & Optics | 259 |
+| 4 | Surveys & Reviews | 63 |
+| 5 | Lithography Equipment | 58 |
+| 6 | Geopolitics & Export Controls | 25 |
 | 7 | Market & Economics | 1 |
 
-**Time span:** 1996–2026 (median year 2020)
-**Dominant aspects:** EUV Lithography (705), General (274), Nanoimprint Lithography (178)
+**Time span:** 1996–2026 (median year 2016)
+**Dominant aspects:** EUV Lithography (892), General (379), Nanoimprint Lithography (258)
 
 ---
 
@@ -28,12 +28,12 @@
 
 | Category | Total | Last 12m | Prior 12m | Growth | 12-m share | Papers/mo |
 |----------|------:|---------:|----------:|-------:|----------:|----------:|
-| Technology | 721 | 318 | 182 | +75% | 44% | 26.5 |
-| Survey | 56 | 23 | 14 | +64% | 41% | 1.9 |
-| Manufacturing | 177 | 78 | 51 | +53% | 44% | 6.5 |
-| Geopolitics | 18 | 14 | 0 | — | 78% | 1.2 |
-| Materials | 188 | 69 | 58 | +19% | 37% | 5.8 |
-| Equipment | 47 | 18 | 17 | +6% | 38% | 1.5 |
+| Geopolitics | 25 | 20 | 1 | +1900% | 80% | 1.7 |
+| Survey | 63 | 30 | 14 | +114% | 48% | 2.5 |
+| Technology | 920 | 428 | 235 | +82% | 46% | 35.7 |
+| Equipment | 58 | 27 | 19 | +42% | 47% | 2.2 |
+| Materials | 259 | 107 | 74 | +45% | 41% | 8.9 |
+| Manufacturing | 263 | 115 | 88 | +31% | 44% | 9.6 |
 | Market | 1 | 0 | 1 | -100% | 0% | 0.0 |
 
 ---
@@ -43,13 +43,13 @@
 | Cell | Papers |
 |------|--------:|
 | `equipment/duv` | 1 |
-| `materials/duv` | 1 |
 | `market/euv` | 1 |
 | `materials/multi-patterning` | 1 |
 | `equipment/multi-patterning` | 1 |
 | `materials/nanoimprint` | 1 |
 | `geopolitics/nanoimprint` | 1 |
-| `equipment/nanoimprint` | 2 |
+| `geopolitics/duv` | 1 |
+| `manufacturing/nanoimprint` | 3 |
 
 ---
 
@@ -58,73 +58,73 @@
 
 ### Lithography Technology (`technology`)
 
-**Corpus size:** 721 papers
+**Corpus size:** 920 papers
 
 **Recent papers:**
 
-- [2026-10] Digital twin for full field-of-view Fraunhofer holographic patterning — https://arxiv.org/abs/2610.02518v1
-- [2026-09] 3D scattered light imaging: extracting 3D fiber orientations from 1D line profiles in brain ima — https://arxiv.org/abs/2609.03764v1
-- [2026-09] A 0.35 mm Silicon Carbide Diffractive Waveguide with Dual Parameter Apodization for Full Color  — https://arxiv.org/abs/2609.07648v1
-
----
-
-### Materials & Optics (`materials`)
-
-**Corpus size:** 188 papers
-
-**Recent papers:**
-
-- [2026-09] Photoresist-Free Lithography via Light-Induced Redox Patterning of Oxide Thin Films — https://arxiv.org/abs/2609.22810v1
-- [2026-08] Depth profiling chemical changes in chemically amplified resists for EUV lithography — https://doi.org/10.1117/1.jmm.25.3.034603
-- [2026-07] Alkenyl-fluorine synergy for enhanced resolution and reduced line-edge roughness in tin-oxo clu — https://doi.org/10.1007/s11426-026-3444-7
+- [2026-11] Mueller Matrix Decomposition for a General Rotating Compensator Ellipsometer — https://arxiv.org/abs/2611.05545v1
+- [2026-11] Bringing Dark States to Light after Frustrated Tunneling Ionization — https://arxiv.org/abs/2611.07764v1
+- [2026-11] Tape-assisted subtractive nanoimprint lithography of aluminum nanohole metasurfaces for chip-sc — https://doi.org/10.1016/j.snb.2026.141174
 
 ---
 
 ### Semiconductor Manufacturing (`manufacturing`)
 
-**Corpus size:** 177 papers
+**Corpus size:** 263 papers
 
 **Recent papers:**
 
-- [2026-08] Challenges and Strategic Drivers in 3D IC Failure Analysis: Closing the Critical Gaps using Des — https://doi.org/10.1007/s11668-026-02506-6
-- [2026-08] Design of Heterogeneous Dual-Core (ACE/CDC) Analog Compute-in-Memory Systems Under Short Supply — https://doi.org/10.5281/zenodo.21943616
-- [2026-08] Eco-SoC: A Sustainable VLSI Architecture for Energy-Proportional Artificial Intelligence — https://arxiv.org/abs/2608.08761
+- [2026-11] Why Is IC Manufacturing so Difficult? — https://doi.org/10.1201/9781003767091-3
+- [2026-10] GaN Semiconductor Manufacturing Factory: AI-Controlled Fully Autonomous Architecture — https://doi.org/10.5281/zenodo.23268798
+- [2026-10] Semiconductor Protection Area: 2D Layout Designs with 3D Thermal-Mechanical Elasto-Plastic Simu — https://doi.org/10.14459/2026mp1852689
+
+---
+
+### Materials & Optics (`materials`)
+
+**Corpus size:** 259 papers
+
+**Recent papers:**
+
+- [2026-11] Effect of photoacid generator loading and quencher on development pathways in a model chemicall — https://doi.org/10.1117/1.jmm.26.1.011204
+- [2026-11] Minimizing line/space pattern defects and roughness of indium nitrate resists through environme — https://doi.org/10.1117/1.jmm.26.1.011202
+- [2026-11] Coordinating Photoacid Generators Enable Site-Defined Metal–Oxo Cluster Lithography — https://doi.org/10.1021/acsnano.6c17157
 
 ---
 
 ### Surveys & Reviews (`survey`)
 
-**Corpus size:** 56 papers
+**Corpus size:** 63 papers
 
 **Recent papers:**
 
-- [2026-08] Mask-side Hyper-NA Fourier-Ptychographic EUV photomask imaging — https://doi.org/10.1117/1.jmm.25.4.041802
-- [2026-08] Nano-precision controllable manufacturing technology of fused silica for high-performance photo — https://doi.org/10.1007/s11082-026-09043-4
-- [2026-07] Beyond Resolution: Recent Progress and Industrial Challenges of Nanoimprint Lithography for Adv — https://doi.org/10.63174/xdi.nzlb4235
+- [2026-11] Deep learning-augmented ADC: a hybrid approach to automatic defect classification for EUV masks — https://doi.org/10.1117/12.3116716
+- [2026-10] AIMS AutoAnalysis: the highly utilized standard for automated defect review on aerial images — https://doi.org/10.1117/12.3114536
+- [2026-10] Managing DCA Architectural Violations in Large-Scale Industrial Software — https://doi.org/10.1007/978-3-032-39236-7_28
 
 ---
 
 ### Lithography Equipment (`equipment`)
 
-**Corpus size:** 47 papers
+**Corpus size:** 58 papers
 
 **Recent papers:**
 
-- [2026-08] Sub-Nanometer Lithography Alignment and Zero-Entropy Thermal Cancellation via 4D Spatiotemporal — https://doi.org/10.5281/zenodo.21884869
-- [2026-08] Tecnología y Guerra: un apunte sobre la lucha del silicio — https://doi.org/10.5281/zenodo.21643329
-- [2026-07] Structure without a threat; ASML as the limiting case of Katz (1987) — https://doi.org/10.5281/zenodo.21461193
+- [2026-10] High-NA EUV capabilities for volume manufacturing — https://doi.org/10.1117/12.3119664
+- [2026-10] The Willow Quantum-Photonic Regime Shift and the CMOS Semiconductor CapEx Cliff: Structural Fra — https://doi.org/10.5281/zenodo.23353508
+- [2026-09] Mechanical Excitation of the Changbaishan/Paektu Magma System by Punggye-ri Underground Nuclear — https://doi.org/10.5281/zenodo.22819197
 
 ---
 
 ### Geopolitics & Export Controls (`geopolitics`)
 
-**Corpus size:** 18 papers
+**Corpus size:** 25 papers
 
 **Recent papers:**
 
+- [2026-10] Rare Gases — https://doi.org/10.5281/zenodo.23462691
 - [2026-08] Navigating Geopolitical Risk: A Multi- Objective Optimization Framework for Dual-Source Procure — https://doi.org/10.61173/4tkzvx60
 - [2026-08] 循环工程论——为什么必须循环:宇宙、地球与人类文明的同一张循环网络Circular Engineering Theory — Why We Must Cycle: The One Circu — https://doi.org/10.5281/zenodo.21851347
-- [2026-05] Chinese Advanced Chip‑Packaging Bypasses EUV Restrictions — E8 Intelligence Research — https://doi.org/10.5281/zenodo.20436130
 
 ---
 

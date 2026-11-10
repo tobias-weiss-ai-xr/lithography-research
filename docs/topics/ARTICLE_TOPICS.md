@@ -7,37 +7,39 @@ Ranked by content opportunity = evidence (paper count + recent activity) + the c
 
 High-betweenness categories — cross-cutting content angles that connect separate strands:
 
-- **Technology** — bridge 1.00 (721 papers)
+- **Technology** — bridge 1.00 (920 papers)
+
+- **Manufacturing** — bridge 1.00 (263 papers)
 
 
 ## Technology
 
-Evidence-based topic: 721 curated papers, 466 in the last 12 months. Bridge signal: 1.00; opportunity: 756.85.
+Evidence-based topic: 920 curated papers, 623 in the last 12 months. Bridge signal: 1.00; opportunity: 955.68.
 
 
 ## Manufacturing
 
-Evidence-based topic: 177 curated papers, 123 in the last 12 months. Bridge signal: 0.47; opportunity: 192.57.
+Evidence-based topic: 263 curated papers, 191 in the last 12 months. Bridge signal: 1.00; opportunity: 294.74.
 
 
 ## Materials
 
-Evidence-based topic: 188 curated papers, 124 in the last 12 months. Bridge signal: 0.01; opportunity: 189.86.
+Evidence-based topic: 259 curated papers, 176 in the last 12 months. Bridge signal: 0.10; opportunity: 263.66.
 
 
 ## Survey
 
-Evidence-based topic: 56 curated papers, 35 in the last 12 months. Bridge signal: 0.00; opportunity: 56.44.
+Evidence-based topic: 63 curated papers, 42 in the last 12 months. Bridge signal: 0.12; opportunity: 66.83.
 
 
 ## Equipment
 
-Evidence-based topic: 47 curated papers, 33 in the last 12 months. Bridge signal: 0.00; opportunity: 47.41.
+Evidence-based topic: 58 curated papers, 43 in the last 12 months. Bridge signal: 0.00; opportunity: 58.39.
 
 
 ## Geopolitics
 
-Evidence-based topic: 18 curated papers, 14 in the last 12 months. Bridge signal: 0.00; opportunity: 18.18.
+Evidence-based topic: 25 curated papers, 21 in the last 12 months. Bridge signal: 0.01; opportunity: 25.63.
 
 
 ## Market

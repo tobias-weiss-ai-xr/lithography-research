@@ -1,29 +1,29 @@
 # Concept Map — Knowledge Graph of the Corpus
 
-**Generated:** 27 concepts, 29 relationships from 1208 papers. Edges = co-occurrence (shared papers).
+**Generated:** 27 concepts, 39 relationships from 1589 papers. Edges = co-occurrence (shared papers).
 
 ## Top concepts
 
 | Concept | Kind | Papers |
 |----------|------|--------|
-| Lithography Technology | taxonomy | 721 |
-| Materials & Optics | taxonomy | 188 |
-| Semiconductor Manufacturing | taxonomy | 177 |
-| framework | curated | 126 |
-| Surveys & Reviews | taxonomy | 56 |
-| Lithography Equipment | taxonomy | 47 |
-| quantitative | curated | 33 |
-| Geopolitics & Export Controls | taxonomy | 18 |
-| dataset | curated | 16 |
-| reproducibility | curated | 13 |
-| benchmark | curated | 12 |
-| experiment | curated | 9 |
-| survey | curated | 7 |
-| case study | curated | 6 |
-| literature review | curated | 4 |
-| qualitative | curated | 3 |
+| Lithography Technology | taxonomy | 920 |
+| Semiconductor Manufacturing | taxonomy | 263 |
+| Materials & Optics | taxonomy | 259 |
+| framework | curated | 160 |
+| Surveys & Reviews | taxonomy | 63 |
+| Lithography Equipment | taxonomy | 58 |
+| quantitative | curated | 42 |
+| dataset | curated | 30 |
+| Geopolitics & Export Controls | taxonomy | 25 |
+| experiment | curated | 18 |
+| reproducibility | curated | 16 |
+| benchmark | curated | 14 |
+| case study | curated | 9 |
+| survey | curated | 8 |
+| literature review | curated | 5 |
+| qualitative | curated | 4 |
+| systematic review | curated | 2 |
 | Market & Economics | taxonomy | 1 |
-| systematic review | curated | 1 |
 | taxonomy | curated | 1 |
 | meta analysis | curated | 0 |
 | mixed methods | curated | 0 |
@@ -38,103 +38,123 @@
 
 ### Lithography Technology
 
-- framework — 66 shared paper(s)
-- quantitative — 20 shared paper(s)
-- reproducibility — 10 shared paper(s)
-- dataset — 8 shared paper(s)
-- benchmark — 7 shared paper(s)
-- experiment — 7 shared paper(s)
+- framework — 80 shared paper(s)
+- quantitative — 26 shared paper(s)
+- reproducibility — 12 shared paper(s)
+- experiment — 11 shared paper(s)
+- dataset — 11 shared paper(s)
+- benchmark — 8 shared paper(s)
 - survey — 3 shared paper(s)
-
-### Materials & Optics
-
-- framework — 12 shared paper(s)
-- quantitative — 6 shared paper(s)
-- benchmark — 3 shared paper(s)
+- case study — 2 shared paper(s)
 
 ### Semiconductor Manufacturing
 
-- framework — 35 shared paper(s)
-- dataset — 8 shared paper(s)
-- quantitative — 2 shared paper(s)
-- reproducibility — 2 shared paper(s)
+- framework — 48 shared paper(s)
+- dataset — 17 shared paper(s)
+- quantitative — 5 shared paper(s)
+- experiment — 4 shared paper(s)
+- reproducibility — 3 shared paper(s)
+- case study — 2 shared paper(s)
 - survey — 2 shared paper(s)
 - benchmark — 2 shared paper(s)
 
+### Materials & Optics
+
+- framework — 15 shared paper(s)
+- quantitative — 6 shared paper(s)
+- benchmark — 4 shared paper(s)
+- experiment — 2 shared paper(s)
+
 ### framework
 
-- Lithography Technology — 66 shared paper(s)
-- Semiconductor Manufacturing — 35 shared paper(s)
-- Materials & Optics — 12 shared paper(s)
-- quantitative — 9 shared paper(s)
-- dataset — 8 shared paper(s)
-- Lithography Equipment — 5 shared paper(s)
-- benchmark — 4 shared paper(s)
-- Geopolitics & Export Controls — 4 shared paper(s)
+- Lithography Technology — 80 shared paper(s)
+- Semiconductor Manufacturing — 48 shared paper(s)
+- dataset — 15 shared paper(s)
+- Materials & Optics — 15 shared paper(s)
+- quantitative — 14 shared paper(s)
+- Lithography Equipment — 6 shared paper(s)
+- Surveys & Reviews — 6 shared paper(s)
+- Geopolitics & Export Controls — 5 shared paper(s)
 
 ### Surveys & Reviews
 
-- framework — 4 shared paper(s)
+- framework — 6 shared paper(s)
 - quantitative — 2 shared paper(s)
+- survey — 2 shared paper(s)
 
 ### Lithography Equipment
 
-- framework — 5 shared paper(s)
+- framework — 6 shared paper(s)
 - case study — 3 shared paper(s)
 
 ### quantitative
 
-- Lithography Technology — 20 shared paper(s)
-- framework — 9 shared paper(s)
+- Lithography Technology — 26 shared paper(s)
+- framework — 14 shared paper(s)
 - Materials & Optics — 6 shared paper(s)
+- Semiconductor Manufacturing — 5 shared paper(s)
 - qualitative — 2 shared paper(s)
-- Semiconductor Manufacturing — 2 shared paper(s)
+- dataset — 2 shared paper(s)
 - Geopolitics & Export Controls — 2 shared paper(s)
 - Surveys & Reviews — 2 shared paper(s)
 
-### Geopolitics & Export Controls
-
-- framework — 4 shared paper(s)
-- qualitative — 2 shared paper(s)
-- quantitative — 2 shared paper(s)
-
 ### dataset
 
-- Lithography Technology — 8 shared paper(s)
-- framework — 8 shared paper(s)
-- Semiconductor Manufacturing — 8 shared paper(s)
+- Semiconductor Manufacturing — 17 shared paper(s)
+- framework — 15 shared paper(s)
+- Lithography Technology — 11 shared paper(s)
+- quantitative — 2 shared paper(s)
+- experiment — 2 shared paper(s)
 
-### reproducibility
+### Geopolitics & Export Controls
 
-- Lithography Technology — 10 shared paper(s)
-- Semiconductor Manufacturing — 2 shared paper(s)
-
-### benchmark
-
-- Lithography Technology — 7 shared paper(s)
-- framework — 4 shared paper(s)
-- Materials & Optics — 3 shared paper(s)
-- Semiconductor Manufacturing — 2 shared paper(s)
+- framework — 5 shared paper(s)
+- qualitative — 3 shared paper(s)
+- case study — 2 shared paper(s)
+- quantitative — 2 shared paper(s)
 
 ### experiment
 
-- Lithography Technology — 7 shared paper(s)
+- Lithography Technology — 11 shared paper(s)
+- Semiconductor Manufacturing — 4 shared paper(s)
+- benchmark — 2 shared paper(s)
+- dataset — 2 shared paper(s)
+- Materials & Optics — 2 shared paper(s)
+
+### reproducibility
+
+- Lithography Technology — 12 shared paper(s)
+- Semiconductor Manufacturing — 3 shared paper(s)
+
+### benchmark
+
+- Lithography Technology — 8 shared paper(s)
+- framework — 4 shared paper(s)
+- Materials & Optics — 4 shared paper(s)
+- experiment — 2 shared paper(s)
+- Semiconductor Manufacturing — 2 shared paper(s)
+
+### case study
+
+- framework — 4 shared paper(s)
+- Lithography Equipment — 3 shared paper(s)
+- Lithography Technology — 2 shared paper(s)
+- Semiconductor Manufacturing — 2 shared paper(s)
+- Geopolitics & Export Controls — 2 shared paper(s)
+- qualitative — 2 shared paper(s)
 
 ### survey
 
 - Lithography Technology — 3 shared paper(s)
 - Semiconductor Manufacturing — 2 shared paper(s)
-
-### case study
-
-- Lithography Equipment — 3 shared paper(s)
-- framework — 2 shared paper(s)
+- Surveys & Reviews — 2 shared paper(s)
 
 ### qualitative
 
+- framework — 3 shared paper(s)
+- Geopolitics & Export Controls — 3 shared paper(s)
 - quantitative — 2 shared paper(s)
-- framework — 2 shared paper(s)
-- Geopolitics & Export Controls — 2 shared paper(s)
+- case study — 2 shared paper(s)
 
 
 Generated by `tools/relate_concepts.py` — do not edit by hand.

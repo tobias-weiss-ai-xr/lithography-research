@@ -3,69 +3,69 @@
   {
    "id": "equipment",
    "name": "Lithography Equipment",
-   "count": 47,
+   "count": 58,
    "trajectory": {
     "2023": 5,
-    "2024": 9,
-    "2025": 18,
-    "2026": 15
+    "2024": 10,
+    "2025": 19,
+    "2026": 24
    },
    "momentum": {
     "id": "equipment",
     "name": "Equipment",
-    "total": 47,
-    "recent": 18,
-    "prior": 17,
-    "growth_pct": 5.9,
-    "recent_share": 0.383,
-    "papers_per_month": 1.5,
-    "score": 44.2
+    "total": 58,
+    "recent": 27,
+    "prior": 19,
+    "growth_pct": 42.1,
+    "recent_share": 0.466,
+    "papers_per_month": 2.2,
+    "score": 88.7
    }
   },
   {
    "id": "geopolitics",
    "name": "Geopolitics & Export Controls",
-   "count": 18,
+   "count": 25,
    "trajectory": {
     "2023": 1,
     "2024": 3,
-    "2025": 2,
-    "2026": 12
+    "2025": 3,
+    "2026": 18
    },
    "momentum": {
     "id": "geopolitics",
     "name": "Geopolitics",
-    "total": 18,
-    "recent": 14,
-    "prior": 0,
-    "growth_pct": null,
-    "recent_share": 0.778,
-    "papers_per_month": 1.2,
-    "score": 77.8
+    "total": 25,
+    "recent": 20,
+    "prior": 1,
+    "growth_pct": 1900.0,
+    "recent_share": 0.8,
+    "papers_per_month": 1.7,
+    "score": 1980.0
    }
   },
   {
    "id": "manufacturing",
    "name": "Semiconductor Manufacturing",
-   "count": 177,
+   "count": 263,
    "trajectory": {
     "2006": 2,
     "2007": 1,
     "2023": 9,
-    "2024": 40,
-    "2025": 50,
-    "2026": 73
+    "2024": 58,
+    "2025": 90,
+    "2026": 101
    },
    "momentum": {
     "id": "manufacturing",
     "name": "Manufacturing",
-    "total": 177,
-    "recent": 78,
-    "prior": 51,
-    "growth_pct": 52.9,
-    "recent_share": 0.441,
-    "papers_per_month": 6.5,
-    "score": 97.0
+    "total": 263,
+    "recent": 115,
+    "prior": 88,
+    "growth_pct": 30.7,
+    "recent_share": 0.437,
+    "papers_per_month": 9.6,
+    "score": 74.4
    }
   },
   {
@@ -90,71 +90,78 @@
   {
    "id": "materials",
    "name": "Materials & Optics",
-   "count": 188,
+   "count": 259,
    "trajectory": {
-    "2023": 14,
-    "2024": 50,
-    "2025": 67,
-    "2026": 57
+    "2002": 2,
+    "2005": 1,
+    "2007": 1,
+    "2010": 1,
+    "2015": 3,
+    "2019": 1,
+    "2020": 1,
+    "2023": 15,
+    "2024": 58,
+    "2025": 88,
+    "2026": 88
    },
    "momentum": {
     "id": "materials",
     "name": "Materials",
-    "total": 188,
-    "recent": 69,
-    "prior": 58,
-    "growth_pct": 19.0,
-    "recent_share": 0.367,
-    "papers_per_month": 5.8,
-    "score": 55.7
+    "total": 259,
+    "recent": 107,
+    "prior": 74,
+    "growth_pct": 44.6,
+    "recent_share": 0.413,
+    "papers_per_month": 8.9,
+    "score": 85.9
    }
   },
   {
    "id": "survey",
    "name": "Surveys & Reviews",
-   "count": 56,
+   "count": 63,
    "trajectory": {
     "2023": 11,
     "2024": 10,
     "2025": 16,
-    "2026": 19
+    "2026": 26
    },
    "momentum": {
     "id": "survey",
     "name": "Survey",
-    "total": 56,
-    "recent": 23,
+    "total": 63,
+    "recent": 30,
     "prior": 14,
-    "growth_pct": 64.3,
-    "recent_share": 0.411,
-    "papers_per_month": 1.9,
-    "score": 105.4
+    "growth_pct": 114.3,
+    "recent_share": 0.476,
+    "papers_per_month": 2.5,
+    "score": 161.9
    }
   },
   {
    "id": "technology",
    "name": "Lithography Technology",
-   "count": 721,
+   "count": 920,
    "trajectory": {
     "1996": 2,
     "2016": 1,
     "2019": 1,
     "2020": 6,
-    "2023": 54,
-    "2024": 187,
-    "2025": 181,
-    "2026": 285
+    "2023": 56,
+    "2024": 227,
+    "2025": 247,
+    "2026": 376
    },
    "momentum": {
     "id": "technology",
     "name": "Technology",
-    "total": 721,
-    "recent": 318,
-    "prior": 182,
-    "growth_pct": 74.7,
-    "recent_share": 0.441,
-    "papers_per_month": 26.5,
-    "score": 118.8
+    "total": 920,
+    "recent": 428,
+    "prior": 235,
+    "growth_pct": 82.1,
+    "recent_share": 0.465,
+    "papers_per_month": 35.7,
+    "score": 128.6
    }
   }
  ],
@@ -162,22 +169,22 @@
   {
    "id": "china",
    "name": "China-Specific",
-   "count": 9
+   "count": 11
   },
   {
    "id": "duv",
    "name": "DUV Lithography",
-   "count": 9
+   "count": 15
   },
   {
    "id": "euv",
    "name": "EUV Lithography",
-   "count": 705
+   "count": 892
   },
   {
    "id": "general",
    "name": "General",
-   "count": 274
+   "count": 379
   },
   {
    "id": "high-na",
@@ -187,12 +194,12 @@
   {
    "id": "multi-patterning",
    "name": "Multi-Patterning",
-   "count": 22
+   "count": 23
   },
   {
    "id": "nanoimprint",
    "name": "Nanoimprint Lithography",
-   "count": 178
+   "count": 258
   }
  ],
  "timeline": [
@@ -205,6 +212,21 @@
    "1996-01",
    "technology",
    "euv"
+  ],
+  [
+   "2002-01",
+   "materials",
+   "general"
+  ],
+  [
+   "2002-01",
+   "materials",
+   "general"
+  ],
+  [
+   "2005-01",
+   "materials",
+   "general"
   ],
   [
    "2006-09",
@@ -222,14 +244,49 @@
    "multi-patterning"
   ],
   [
+   "2007-01",
+   "materials",
+   "general"
+  ],
+  [
+   "2010-01",
+   "materials",
+   "general"
+  ],
+  [
+   "2015-01",
+   "materials",
+   "general"
+  ],
+  [
+   "2015-01",
+   "materials",
+   "general"
+  ],
+  [
+   "2015-01",
+   "materials",
+   "general"
+  ],
+  [
    "2016-04",
    "technology",
    "nanoimprint"
   ],
   [
+   "2019-01",
+   "materials",
+   "general"
+  ],
+  [
    "2019-03",
    "technology",
    "nanoimprint"
+  ],
+  [
+   "2020-01",
+   "materials",
+   "general"
   ],
   [
    "2020-01",
@@ -654,6 +711,11 @@
   [
    "2023-11",
    "technology",
+   "euv"
+  ],
+  [
+   "2023-11",
+   "technology",
    "general"
   ],
   [
@@ -683,6 +745,11 @@
   ],
   [
    "2023-12",
+   "materials",
+   "general"
+  ],
+  [
+   "2023-12",
    "survey",
    "euv"
   ],
@@ -715,6 +782,11 @@
    "2023-12",
    "technology",
    "general"
+  ],
+  [
+   "2023-12",
+   "technology",
+   "nanoimprint"
   ],
   [
    "2023-12",
@@ -854,6 +926,16 @@
   [
    "2024-01",
    "technology",
+   "euv"
+  ],
+  [
+   "2024-01",
+   "technology",
+   "euv"
+  ],
+  [
+   "2024-01",
+   "technology",
    "general"
   ],
   [
@@ -892,6 +974,31 @@
    "nanoimprint"
   ],
   [
+   "2024-01",
+   "technology",
+   "nanoimprint"
+  ],
+  [
+   "2024-01",
+   "technology",
+   "nanoimprint"
+  ],
+  [
+   "2024-01",
+   "technology",
+   "nanoimprint"
+  ],
+  [
+   "2024-02",
+   "manufacturing",
+   "euv"
+  ],
+  [
+   "2024-02",
+   "manufacturing",
+   "general"
+  ],
+  [
    "2024-02",
    "manufacturing",
    "general"
@@ -964,6 +1071,26 @@
   [
    "2024-02",
    "survey",
+   "euv"
+  ],
+  [
+   "2024-02",
+   "technology",
+   "euv"
+  ],
+  [
+   "2024-02",
+   "technology",
+   "euv"
+  ],
+  [
+   "2024-02",
+   "technology",
+   "euv"
+  ],
+  [
+   "2024-02",
+   "technology",
    "euv"
   ],
   [
@@ -1170,6 +1297,16 @@
    "2024-03",
    "technology",
    "multi-patterning"
+  ],
+  [
+   "2024-03",
+   "technology",
+   "nanoimprint"
+  ],
+  [
+   "2024-03",
+   "technology",
+   "nanoimprint"
   ],
   [
    "2024-03",
@@ -1259,6 +1396,11 @@
   [
    "2024-04",
    "manufacturing",
+   "general"
+  ],
+  [
+   "2024-04",
+   "manufacturing",
    "multi-patterning"
   ],
   [
@@ -1349,6 +1491,21 @@
   [
    "2024-04",
    "materials",
+   "euv"
+  ],
+  [
+   "2024-04",
+   "materials",
+   "euv"
+  ],
+  [
+   "2024-04",
+   "materials",
+   "general"
+  ],
+  [
+   "2024-04",
+   "materials",
    "general"
   ],
   [
@@ -1369,6 +1526,16 @@
   [
    "2024-04",
    "survey",
+   "euv"
+  ],
+  [
+   "2024-04",
+   "technology",
+   "euv"
+  ],
+  [
+   "2024-04",
+   "technology",
    "euv"
   ],
   [
@@ -1462,6 +1629,11 @@
    "nanoimprint"
   ],
   [
+   "2024-04",
+   "technology",
+   "nanoimprint"
+  ],
+  [
    "2024-05",
    "equipment",
    "general"
@@ -1478,6 +1650,11 @@
   ],
   [
    "2024-05",
+   "manufacturing",
+   "general"
+  ],
+  [
+   "2024-05",
    "materials",
    "euv"
   ],
@@ -1490,6 +1667,11 @@
    "2024-05",
    "materials",
    "general"
+  ],
+  [
+   "2024-05",
+   "technology",
+   "euv"
   ],
   [
    "2024-05",
@@ -1537,6 +1719,11 @@
    "nanoimprint"
   ],
   [
+   "2024-05",
+   "technology",
+   "nanoimprint"
+  ],
+  [
    "2024-06",
    "equipment",
    "euv"
@@ -1549,6 +1736,11 @@
   [
    "2024-06",
    "manufacturing",
+   "general"
+  ],
+  [
+   "2024-06",
+   "materials",
    "general"
   ],
   [
@@ -1585,6 +1777,21 @@
    "2024-06",
    "technology",
    "multi-patterning"
+  ],
+  [
+   "2024-06",
+   "technology",
+   "nanoimprint"
+  ],
+  [
+   "2024-06",
+   "technology",
+   "nanoimprint"
+  ],
+  [
+   "2024-06",
+   "technology",
+   "nanoimprint"
   ],
   [
    "2024-06",
@@ -1633,6 +1840,11 @@
   ],
   [
    "2024-07",
+   "manufacturing",
+   "general"
+  ],
+  [
+   "2024-07",
    "materials",
    "euv"
   ],
@@ -1640,6 +1852,16 @@
    "2024-07",
    "materials",
    "general"
+  ],
+  [
+   "2024-07",
+   "technology",
+   "euv"
+  ],
+  [
+   "2024-07",
+   "technology",
+   "euv"
   ],
   [
    "2024-07",
@@ -1698,12 +1920,27 @@
   ],
   [
    "2024-08",
+   "manufacturing",
+   "general"
+  ],
+  [
+   "2024-08",
    "materials",
    "euv"
   ],
   [
    "2024-08",
    "materials",
+   "euv"
+  ],
+  [
+   "2024-08",
+   "materials",
+   "general"
+  ],
+  [
+   "2024-08",
+   "technology",
    "euv"
   ],
   [
@@ -1752,6 +1989,31 @@
    "nanoimprint"
   ],
   [
+   "2024-08",
+   "technology",
+   "nanoimprint"
+  ],
+  [
+   "2024-08",
+   "technology",
+   "nanoimprint"
+  ],
+  [
+   "2024-09",
+   "manufacturing",
+   "euv"
+  ],
+  [
+   "2024-09",
+   "manufacturing",
+   "general"
+  ],
+  [
+   "2024-09",
+   "manufacturing",
+   "general"
+  ],
+  [
    "2024-09",
    "manufacturing",
    "general"
@@ -1800,6 +2062,21 @@
    "2024-09",
    "materials",
    "nanoimprint"
+  ],
+  [
+   "2024-09",
+   "technology",
+   "euv"
+  ],
+  [
+   "2024-09",
+   "technology",
+   "euv"
+  ],
+  [
+   "2024-09",
+   "technology",
+   "euv"
   ],
   [
    "2024-09",
@@ -1877,6 +2154,21 @@
    "multi-patterning"
   ],
   [
+   "2024-09",
+   "technology",
+   "nanoimprint"
+  ],
+  [
+   "2024-09",
+   "technology",
+   "nanoimprint"
+  ],
+  [
+   "2024-09",
+   "technology",
+   "nanoimprint"
+  ],
+  [
    "2024-10",
    "equipment",
    "general"
@@ -1884,7 +2176,27 @@
   [
    "2024-10",
    "manufacturing",
+   "china"
+  ],
+  [
+   "2024-10",
+   "manufacturing",
+   "euv"
+  ],
+  [
+   "2024-10",
+   "manufacturing",
    "general"
+  ],
+  [
+   "2024-10",
+   "manufacturing",
+   "general"
+  ],
+  [
+   "2024-10",
+   "materials",
+   "euv"
   ],
   [
    "2024-10",
@@ -1969,6 +2281,26 @@
   [
    "2024-10",
    "technology",
+   "euv"
+  ],
+  [
+   "2024-10",
+   "technology",
+   "euv"
+  ],
+  [
+   "2024-10",
+   "technology",
+   "euv"
+  ],
+  [
+   "2024-10",
+   "technology",
+   "euv"
+  ],
+  [
+   "2024-10",
+   "technology",
    "general"
   ],
   [
@@ -1999,6 +2331,36 @@
   [
    "2024-11",
    "equipment",
+   "euv"
+  ],
+  [
+   "2024-11",
+   "equipment",
+   "euv"
+  ],
+  [
+   "2024-11",
+   "manufacturing",
+   "euv"
+  ],
+  [
+   "2024-11",
+   "manufacturing",
+   "general"
+  ],
+  [
+   "2024-11",
+   "manufacturing",
+   "general"
+  ],
+  [
+   "2024-11",
+   "materials",
+   "euv"
+  ],
+  [
+   "2024-11",
+   "materials",
    "euv"
   ],
   [
@@ -2099,7 +2461,17 @@
   [
    "2024-11",
    "technology",
-   "general"
+   "euv"
+  ],
+  [
+   "2024-11",
+   "technology",
+   "euv"
+  ],
+  [
+   "2024-11",
+   "technology",
+   "euv"
   ],
   [
    "2024-11",
@@ -2110,6 +2482,16 @@
    "2024-11",
    "technology",
    "general"
+  ],
+  [
+   "2024-11",
+   "technology",
+   "general"
+  ],
+  [
+   "2024-11",
+   "technology",
+   "nanoimprint"
   ],
   [
    "2024-11",
@@ -2150,6 +2532,16 @@
    "2024-12",
    "manufacturing",
    "euv"
+  ],
+  [
+   "2024-12",
+   "manufacturing",
+   "general"
+  ],
+  [
+   "2024-12",
+   "manufacturing",
+   "general"
   ],
   [
    "2024-12",
@@ -2173,7 +2565,22 @@
   ],
   [
    "2024-12",
+   "manufacturing",
+   "nanoimprint"
+  ],
+  [
+   "2024-12",
    "materials",
+   "euv"
+  ],
+  [
+   "2024-12",
+   "technology",
+   "euv"
+  ],
+  [
+   "2024-12",
+   "technology",
    "euv"
   ],
   [
@@ -2244,6 +2651,41 @@
   [
    "2025-01",
    "manufacturing",
+   "euv"
+  ],
+  [
+   "2025-01",
+   "manufacturing",
+   "euv"
+  ],
+  [
+   "2025-01",
+   "manufacturing",
+   "general"
+  ],
+  [
+   "2025-01",
+   "manufacturing",
+   "general"
+  ],
+  [
+   "2025-01",
+   "manufacturing",
+   "general"
+  ],
+  [
+   "2025-01",
+   "manufacturing",
+   "general"
+  ],
+  [
+   "2025-01",
+   "manufacturing",
+   "general"
+  ],
+  [
+   "2025-01",
+   "manufacturing",
    "general"
   ],
   [
@@ -2273,7 +2715,7 @@
   ],
   [
    "2025-01",
-   "survey",
+   "materials",
    "euv"
   ],
   [
@@ -2289,6 +2731,16 @@
   [
    "2025-01",
    "survey",
+   "euv"
+  ],
+  [
+   "2025-01",
+   "survey",
+   "euv"
+  ],
+  [
+   "2025-01",
+   "technology",
    "euv"
   ],
   [
@@ -2412,8 +2864,38 @@
    "nanoimprint"
   ],
   [
+   "2025-01",
+   "technology",
+   "nanoimprint"
+  ],
+  [
+   "2025-01",
+   "technology",
+   "nanoimprint"
+  ],
+  [
+   "2025-01",
+   "technology",
+   "nanoimprint"
+  ],
+  [
+   "2025-01",
+   "technology",
+   "nanoimprint"
+  ],
+  [
    "2025-02",
    "equipment",
+   "euv"
+  ],
+  [
+   "2025-02",
+   "manufacturing",
+   "euv"
+  ],
+  [
+   "2025-02",
+   "manufacturing",
    "euv"
   ],
   [
@@ -2433,8 +2915,13 @@
   ],
   [
    "2025-02",
+   "manufacturing",
+   "general"
+  ],
+  [
+   "2025-02",
    "materials",
-   "euv"
+   "duv"
   ],
   [
    "2025-02",
@@ -2450,6 +2937,16 @@
    "2025-02",
    "materials",
    "euv"
+  ],
+  [
+   "2025-02",
+   "materials",
+   "euv"
+  ],
+  [
+   "2025-02",
+   "materials",
+   "general"
   ],
   [
    "2025-02",
@@ -2519,6 +3016,31 @@
   [
    "2025-02",
    "technology",
+   "euv"
+  ],
+  [
+   "2025-02",
+   "technology",
+   "euv"
+  ],
+  [
+   "2025-02",
+   "technology",
+   "euv"
+  ],
+  [
+   "2025-02",
+   "technology",
+   "euv"
+  ],
+  [
+   "2025-02",
+   "technology",
+   "euv"
+  ],
+  [
+   "2025-02",
+   "technology",
    "general"
   ],
   [
@@ -2544,12 +3066,32 @@
   [
    "2025-03",
    "manufacturing",
+   "euv"
+  ],
+  [
+   "2025-03",
+   "manufacturing",
    "general"
   ],
   [
    "2025-03",
    "manufacturing",
    "general"
+  ],
+  [
+   "2025-03",
+   "manufacturing",
+   "general"
+  ],
+  [
+   "2025-03",
+   "manufacturing",
+   "general"
+  ],
+  [
+   "2025-03",
+   "materials",
+   "duv"
   ],
   [
    "2025-03",
@@ -2667,6 +3209,26 @@
    "nanoimprint"
   ],
   [
+   "2025-03",
+   "technology",
+   "nanoimprint"
+  ],
+  [
+   "2025-03",
+   "technology",
+   "nanoimprint"
+  ],
+  [
+   "2025-03",
+   "technology",
+   "nanoimprint"
+  ],
+  [
+   "2025-03",
+   "technology",
+   "nanoimprint"
+  ],
+  [
    "2025-04",
    "equipment",
    "euv"
@@ -2700,6 +3262,21 @@
    "2025-04",
    "manufacturing",
    "euv"
+  ],
+  [
+   "2025-04",
+   "manufacturing",
+   "general"
+  ],
+  [
+   "2025-04",
+   "manufacturing",
+   "general"
+  ],
+  [
+   "2025-04",
+   "manufacturing",
+   "general"
   ],
   [
    "2025-04",
@@ -2819,6 +3396,31 @@
   [
    "2025-04",
    "materials",
+   "euv"
+  ],
+  [
+   "2025-04",
+   "materials",
+   "euv"
+  ],
+  [
+   "2025-04",
+   "materials",
+   "euv"
+  ],
+  [
+   "2025-04",
+   "materials",
+   "euv"
+  ],
+  [
+   "2025-04",
+   "materials",
+   "general"
+  ],
+  [
+   "2025-04",
+   "materials",
    "general"
   ],
   [
@@ -2884,6 +3486,56 @@
   [
    "2025-04",
    "technology",
+   "euv"
+  ],
+  [
+   "2025-04",
+   "technology",
+   "euv"
+  ],
+  [
+   "2025-04",
+   "technology",
+   "euv"
+  ],
+  [
+   "2025-04",
+   "technology",
+   "euv"
+  ],
+  [
+   "2025-04",
+   "technology",
+   "euv"
+  ],
+  [
+   "2025-04",
+   "technology",
+   "euv"
+  ],
+  [
+   "2025-04",
+   "technology",
+   "euv"
+  ],
+  [
+   "2025-04",
+   "technology",
+   "euv"
+  ],
+  [
+   "2025-04",
+   "technology",
+   "euv"
+  ],
+  [
+   "2025-04",
+   "technology",
+   "euv"
+  ],
+  [
+   "2025-04",
+   "technology",
    "general"
   ],
   [
@@ -2900,6 +3552,11 @@
    "2025-04",
    "technology",
    "high-na"
+  ],
+  [
+   "2025-04",
+   "technology",
+   "nanoimprint"
   ],
   [
    "2025-04",
@@ -2915,6 +3572,21 @@
    "2025-05",
    "manufacturing",
    "euv"
+  ],
+  [
+   "2025-05",
+   "manufacturing",
+   "euv"
+  ],
+  [
+   "2025-05",
+   "manufacturing",
+   "general"
+  ],
+  [
+   "2025-05",
+   "manufacturing",
+   "general"
   ],
   [
    "2025-05",
@@ -2974,6 +3646,11 @@
   [
    "2025-05",
    "materials",
+   "euv"
+  ],
+  [
+   "2025-05",
+   "materials",
    "general"
   ],
   [
@@ -3029,7 +3706,7 @@
   [
    "2025-05",
    "technology",
-   "general"
+   "euv"
   ],
   [
    "2025-05",
@@ -3045,6 +3722,16 @@
    "2025-05",
    "technology",
    "general"
+  ],
+  [
+   "2025-05",
+   "technology",
+   "general"
+  ],
+  [
+   "2025-05",
+   "technology",
+   "nanoimprint"
   ],
   [
    "2025-05",
@@ -3070,6 +3757,16 @@
    "2025-06",
    "manufacturing",
    "general"
+  ],
+  [
+   "2025-06",
+   "manufacturing",
+   "general"
+  ],
+  [
+   "2025-06",
+   "materials",
+   "euv"
   ],
   [
    "2025-06",
@@ -3149,7 +3846,7 @@
   [
    "2025-06",
    "technology",
-   "general"
+   "euv"
   ],
   [
    "2025-06",
@@ -3160,6 +3857,21 @@
    "2025-06",
    "technology",
    "general"
+  ],
+  [
+   "2025-06",
+   "technology",
+   "general"
+  ],
+  [
+   "2025-06",
+   "technology",
+   "nanoimprint"
+  ],
+  [
+   "2025-06",
+   "technology",
+   "nanoimprint"
   ],
   [
    "2025-06",
@@ -3184,6 +3896,21 @@
   [
    "2025-07",
    "manufacturing",
+   "euv"
+  ],
+  [
+   "2025-07",
+   "manufacturing",
+   "euv"
+  ],
+  [
+   "2025-07",
+   "manufacturing",
+   "general"
+  ],
+  [
+   "2025-07",
+   "manufacturing",
    "general"
   ],
   [
@@ -3209,7 +3936,27 @@
   [
    "2025-07",
    "materials",
+   "euv"
+  ],
+  [
+   "2025-07",
+   "materials",
+   "euv"
+  ],
+  [
+   "2025-07",
+   "materials",
    "general"
+  ],
+  [
+   "2025-07",
+   "technology",
+   "euv"
+  ],
+  [
+   "2025-07",
+   "technology",
+   "euv"
   ],
   [
    "2025-07",
@@ -3272,6 +4019,21 @@
    "nanoimprint"
   ],
   [
+   "2025-07",
+   "technology",
+   "nanoimprint"
+  ],
+  [
+   "2025-07",
+   "technology",
+   "nanoimprint"
+  ],
+  [
+   "2025-08",
+   "manufacturing",
+   "general"
+  ],
+  [
    "2025-08",
    "manufacturing",
    "general"
@@ -3285,6 +4047,21 @@
    "2025-08",
    "manufacturing",
    "general"
+  ],
+  [
+   "2025-08",
+   "manufacturing",
+   "general"
+  ],
+  [
+   "2025-08",
+   "technology",
+   "euv"
+  ],
+  [
+   "2025-08",
+   "technology",
+   "euv"
   ],
   [
    "2025-08",
@@ -3337,6 +4114,26 @@
    "nanoimprint"
   ],
   [
+   "2025-08",
+   "technology",
+   "nanoimprint"
+  ],
+  [
+   "2025-08",
+   "technology",
+   "nanoimprint"
+  ],
+  [
+   "2025-08",
+   "technology",
+   "nanoimprint"
+  ],
+  [
+   "2025-08",
+   "technology",
+   "nanoimprint"
+  ],
+  [
    "2025-09",
    "equipment",
    "euv"
@@ -3350,6 +4147,11 @@
    "2025-09",
    "equipment",
    "general"
+  ],
+  [
+   "2025-09",
+   "geopolitics",
+   "china"
   ],
   [
    "2025-09",
@@ -3359,6 +4161,21 @@
   [
    "2025-09",
    "manufacturing",
+   "euv"
+  ],
+  [
+   "2025-09",
+   "manufacturing",
+   "general"
+  ],
+  [
+   "2025-09",
+   "manufacturing",
+   "general"
+  ],
+  [
+   "2025-09",
+   "manufacturing",
    "general"
   ],
   [
@@ -3375,6 +4192,11 @@
    "2025-09",
    "materials",
    "euv"
+  ],
+  [
+   "2025-09",
+   "materials",
+   "general"
   ],
   [
    "2025-09",
@@ -3439,6 +4261,26 @@
   [
    "2025-09",
    "technology",
+   "euv"
+  ],
+  [
+   "2025-09",
+   "technology",
+   "euv"
+  ],
+  [
+   "2025-09",
+   "technology",
+   "euv"
+  ],
+  [
+   "2025-09",
+   "technology",
+   "euv"
+  ],
+  [
+   "2025-09",
+   "technology",
    "general"
   ],
   [
@@ -3450,6 +4292,26 @@
    "2025-09",
    "technology",
    "nanoimprint"
+  ],
+  [
+   "2025-09",
+   "technology",
+   "nanoimprint"
+  ],
+  [
+   "2025-09",
+   "technology",
+   "nanoimprint"
+  ],
+  [
+   "2025-09",
+   "technology",
+   "nanoimprint"
+  ],
+  [
+   "2025-10",
+   "equipment",
+   "euv"
   ],
   [
    "2025-10",
@@ -3480,6 +4342,21 @@
    "2025-10",
    "manufacturing",
    "general"
+  ],
+  [
+   "2025-10",
+   "manufacturing",
+   "general"
+  ],
+  [
+   "2025-10",
+   "manufacturing",
+   "general"
+  ],
+  [
+   "2025-10",
+   "manufacturing",
+   "nanoimprint"
   ],
   [
    "2025-10",
@@ -3619,6 +4496,21 @@
   [
    "2025-11",
    "manufacturing",
+   "euv"
+  ],
+  [
+   "2025-11",
+   "manufacturing",
+   "general"
+  ],
+  [
+   "2025-11",
+   "manufacturing",
+   "general"
+  ],
+  [
+   "2025-11",
+   "manufacturing",
    "general"
   ],
   [
@@ -3639,6 +4531,26 @@
   [
    "2025-11",
    "materials",
+   "euv"
+  ],
+  [
+   "2025-11",
+   "materials",
+   "euv"
+  ],
+  [
+   "2025-11",
+   "materials",
+   "general"
+  ],
+  [
+   "2025-11",
+   "materials",
+   "general"
+  ],
+  [
+   "2025-11",
+   "materials",
    "general"
   ],
   [
@@ -3679,6 +4591,31 @@
   [
    "2025-11",
    "survey",
+   "euv"
+  ],
+  [
+   "2025-11",
+   "technology",
+   "euv"
+  ],
+  [
+   "2025-11",
+   "technology",
+   "euv"
+  ],
+  [
+   "2025-11",
+   "technology",
+   "euv"
+  ],
+  [
+   "2025-11",
+   "technology",
+   "euv"
+  ],
+  [
+   "2025-11",
+   "technology",
    "euv"
   ],
   [
@@ -3767,6 +4704,16 @@
    "nanoimprint"
   ],
   [
+   "2025-11",
+   "technology",
+   "nanoimprint"
+  ],
+  [
+   "2025-11",
+   "technology",
+   "nanoimprint"
+  ],
+  [
    "2025-12",
    "equipment",
    "euv"
@@ -3785,6 +4732,36 @@
    "2025-12",
    "manufacturing",
    "euv"
+  ],
+  [
+   "2025-12",
+   "manufacturing",
+   "euv"
+  ],
+  [
+   "2025-12",
+   "manufacturing",
+   "euv"
+  ],
+  [
+   "2025-12",
+   "manufacturing",
+   "general"
+  ],
+  [
+   "2025-12",
+   "manufacturing",
+   "general"
+  ],
+  [
+   "2025-12",
+   "manufacturing",
+   "general"
+  ],
+  [
+   "2025-12",
+   "manufacturing",
+   "general"
   ],
   [
    "2025-12",
@@ -3823,6 +4800,21 @@
   ],
   [
    "2025-12",
+   "materials",
+   "general"
+  ],
+  [
+   "2025-12",
+   "materials",
+   "general"
+  ],
+  [
+   "2025-12",
+   "materials",
+   "general"
+  ],
+  [
+   "2025-12",
    "technology",
    "duv"
   ],
@@ -3864,7 +4856,42 @@
   [
    "2025-12",
    "technology",
-   "general"
+   "euv"
+  ],
+  [
+   "2025-12",
+   "technology",
+   "euv"
+  ],
+  [
+   "2025-12",
+   "technology",
+   "euv"
+  ],
+  [
+   "2025-12",
+   "technology",
+   "euv"
+  ],
+  [
+   "2025-12",
+   "technology",
+   "euv"
+  ],
+  [
+   "2025-12",
+   "technology",
+   "euv"
+  ],
+  [
+   "2025-12",
+   "technology",
+   "euv"
+  ],
+  [
+   "2025-12",
+   "technology",
+   "euv"
   ],
   [
    "2025-12",
@@ -3885,6 +4912,31 @@
    "2025-12",
    "technology",
    "general"
+  ],
+  [
+   "2025-12",
+   "technology",
+   "general"
+  ],
+  [
+   "2025-12",
+   "technology",
+   "general"
+  ],
+  [
+   "2025-12",
+   "technology",
+   "nanoimprint"
+  ],
+  [
+   "2025-12",
+   "technology",
+   "nanoimprint"
+  ],
+  [
+   "2025-12",
+   "technology",
+   "nanoimprint"
   ],
   [
    "2025-12",
@@ -3925,6 +4977,16 @@
    "2026-01",
    "equipment",
    "euv"
+  ],
+  [
+   "2026-01",
+   "equipment",
+   "general"
+  ],
+  [
+   "2026-01",
+   "equipment",
+   "general"
   ],
   [
    "2026-01",
@@ -3940,6 +5002,26 @@
    "2026-01",
    "geopolitics",
    "euv"
+  ],
+  [
+   "2026-01",
+   "geopolitics",
+   "euv"
+  ],
+  [
+   "2026-01",
+   "geopolitics",
+   "euv"
+  ],
+  [
+   "2026-01",
+   "geopolitics",
+   "general"
+  ],
+  [
+   "2026-01",
+   "geopolitics",
+   "general"
   ],
   [
    "2026-01",
@@ -3954,6 +5036,51 @@
   [
    "2026-01",
    "manufacturing",
+   "euv"
+  ],
+  [
+   "2026-01",
+   "manufacturing",
+   "euv"
+  ],
+  [
+   "2026-01",
+   "manufacturing",
+   "general"
+  ],
+  [
+   "2026-01",
+   "manufacturing",
+   "general"
+  ],
+  [
+   "2026-01",
+   "manufacturing",
+   "general"
+  ],
+  [
+   "2026-01",
+   "manufacturing",
+   "general"
+  ],
+  [
+   "2026-01",
+   "manufacturing",
+   "general"
+  ],
+  [
+   "2026-01",
+   "manufacturing",
+   "general"
+  ],
+  [
+   "2026-01",
+   "manufacturing",
+   "general"
+  ],
+  [
+   "2026-01",
+   "manufacturing",
    "general"
   ],
   [
@@ -3964,6 +5091,41 @@
   [
    "2026-01",
    "materials",
+   "euv"
+  ],
+  [
+   "2026-01",
+   "materials",
+   "euv"
+  ],
+  [
+   "2026-01",
+   "materials",
+   "general"
+  ],
+  [
+   "2026-01",
+   "materials",
+   "general"
+  ],
+  [
+   "2026-01",
+   "materials",
+   "general"
+  ],
+  [
+   "2026-01",
+   "materials",
+   "general"
+  ],
+  [
+   "2026-01",
+   "materials",
+   "general"
+  ],
+  [
+   "2026-01",
+   "materials",
    "general"
   ],
   [
@@ -4033,6 +5195,41 @@
   ],
   [
    "2026-01",
+   "survey",
+   "euv"
+  ],
+  [
+   "2026-01",
+   "technology",
+   "euv"
+  ],
+  [
+   "2026-01",
+   "technology",
+   "euv"
+  ],
+  [
+   "2026-01",
+   "technology",
+   "euv"
+  ],
+  [
+   "2026-01",
+   "technology",
+   "euv"
+  ],
+  [
+   "2026-01",
+   "technology",
+   "euv"
+  ],
+  [
+   "2026-01",
+   "technology",
+   "euv"
+  ],
+  [
+   "2026-01",
    "technology",
    "euv"
   ],
@@ -4070,6 +5267,26 @@
    "2026-01",
    "technology",
    "euv"
+  ],
+  [
+   "2026-01",
+   "technology",
+   "euv"
+  ],
+  [
+   "2026-01",
+   "technology",
+   "euv"
+  ],
+  [
+   "2026-01",
+   "technology",
+   "euv"
+  ],
+  [
+   "2026-01",
+   "technology",
+   "general"
   ],
   [
    "2026-01",
@@ -4112,6 +5329,51 @@
    "nanoimprint"
   ],
   [
+   "2026-01",
+   "technology",
+   "nanoimprint"
+  ],
+  [
+   "2026-01",
+   "technology",
+   "nanoimprint"
+  ],
+  [
+   "2026-01",
+   "technology",
+   "nanoimprint"
+  ],
+  [
+   "2026-01",
+   "technology",
+   "nanoimprint"
+  ],
+  [
+   "2026-01",
+   "technology",
+   "nanoimprint"
+  ],
+  [
+   "2026-01",
+   "technology",
+   "nanoimprint"
+  ],
+  [
+   "2026-01",
+   "technology",
+   "nanoimprint"
+  ],
+  [
+   "2026-01",
+   "technology",
+   "nanoimprint"
+  ],
+  [
+   "2026-01",
+   "technology",
+   "nanoimprint"
+  ],
+  [
    "2026-02",
    "geopolitics",
    "general"
@@ -4138,6 +5400,16 @@
   ],
   [
    "2026-02",
+   "manufacturing",
+   "general"
+  ],
+  [
+   "2026-02",
+   "manufacturing",
+   "general"
+  ],
+  [
+   "2026-02",
    "materials",
    "euv"
   ],
@@ -4155,6 +5427,36 @@
    "2026-02",
    "survey",
    "general"
+  ],
+  [
+   "2026-02",
+   "technology",
+   "euv"
+  ],
+  [
+   "2026-02",
+   "technology",
+   "euv"
+  ],
+  [
+   "2026-02",
+   "technology",
+   "euv"
+  ],
+  [
+   "2026-02",
+   "technology",
+   "euv"
+  ],
+  [
+   "2026-02",
+   "technology",
+   "euv"
+  ],
+  [
+   "2026-02",
+   "technology",
+   "euv"
   ],
   [
    "2026-02",
@@ -4210,6 +5512,21 @@
    "2026-02",
    "technology",
    "multi-patterning"
+  ],
+  [
+   "2026-02",
+   "technology",
+   "nanoimprint"
+  ],
+  [
+   "2026-02",
+   "technology",
+   "nanoimprint"
+  ],
+  [
+   "2026-02",
+   "technology",
+   "nanoimprint"
   ],
   [
    "2026-02",
@@ -4328,6 +5645,11 @@
   ],
   [
    "2026-03",
+   "manufacturing",
+   "general"
+  ],
+  [
+   "2026-03",
    "materials",
    "euv"
   ],
@@ -4490,6 +5812,11 @@
    "2026-03",
    "technology",
    "multi-patterning"
+  ],
+  [
+   "2026-03",
+   "technology",
+   "nanoimprint"
   ],
   [
    "2026-03",
@@ -4570,6 +5897,11 @@
    "2026-04",
    "equipment",
    "euv"
+  ],
+  [
+   "2026-04",
+   "equipment",
+   "nanoimprint"
   ],
   [
    "2026-04",
@@ -4580,6 +5912,11 @@
    "2026-04",
    "manufacturing",
    "china"
+  ],
+  [
+   "2026-04",
+   "manufacturing",
+   "duv"
   ],
   [
    "2026-04",
@@ -4683,6 +6020,21 @@
   ],
   [
    "2026-04",
+   "manufacturing",
+   "general"
+  ],
+  [
+   "2026-04",
+   "manufacturing",
+   "nanoimprint"
+  ],
+  [
+   "2026-04",
+   "materials",
+   "euv"
+  ],
+  [
+   "2026-04",
    "materials",
    "euv"
   ],
@@ -4789,6 +6141,16 @@
   [
    "2026-04",
    "survey",
+   "euv"
+  ],
+  [
+   "2026-04",
+   "technology",
+   "euv"
+  ],
+  [
+   "2026-04",
+   "technology",
    "euv"
   ],
   [
@@ -5079,6 +6441,21 @@
   [
    "2026-05",
    "manufacturing",
+   "euv"
+  ],
+  [
+   "2026-05",
+   "manufacturing",
+   "euv"
+  ],
+  [
+   "2026-05",
+   "manufacturing",
+   "general"
+  ],
+  [
+   "2026-05",
+   "manufacturing",
    "general"
   ],
   [
@@ -5285,6 +6662,16 @@
    "2026-05",
    "technology",
    "euv"
+  ],
+  [
+   "2026-05",
+   "technology",
+   "general"
+  ],
+  [
+   "2026-05",
+   "technology",
+   "nanoimprint"
   ],
   [
    "2026-05",
@@ -5403,6 +6790,21 @@
   ],
   [
    "2026-06",
+   "manufacturing",
+   "general"
+  ],
+  [
+   "2026-06",
+   "materials",
+   "euv"
+  ],
+  [
+   "2026-06",
+   "materials",
+   "euv"
+  ],
+  [
+   "2026-06",
    "materials",
    "euv"
   ],
@@ -5440,6 +6842,11 @@
    "2026-06",
    "survey",
    "general"
+  ],
+  [
+   "2026-06",
+   "technology",
+   "euv"
   ],
   [
    "2026-06",
@@ -5708,6 +7115,21 @@
   ],
   [
    "2026-07",
+   "manufacturing",
+   "general"
+  ],
+  [
+   "2026-07",
+   "manufacturing",
+   "general"
+  ],
+  [
+   "2026-07",
+   "manufacturing",
+   "general"
+  ],
+  [
+   "2026-07",
    "materials",
    "euv"
   ],
@@ -5765,6 +7187,11 @@
    "2026-07",
    "survey",
    "general"
+  ],
+  [
+   "2026-07",
+   "technology",
+   "euv"
   ],
   [
    "2026-07",
@@ -5894,6 +7321,16 @@
   [
    "2026-07",
    "technology",
+   "multi-patterning"
+  ],
+  [
+   "2026-07",
+   "technology",
+   "nanoimprint"
+  ],
+  [
+   "2026-07",
+   "technology",
    "nanoimprint"
   ],
   [
@@ -5963,6 +7400,16 @@
   ],
   [
    "2026-08",
+   "equipment",
+   "euv"
+  ],
+  [
+   "2026-08",
+   "equipment",
+   "euv"
+  ],
+  [
+   "2026-08",
    "geopolitics",
    "china"
   ],
@@ -5970,6 +7417,11 @@
    "2026-08",
    "geopolitics",
    "china"
+  ],
+  [
+   "2026-08",
+   "geopolitics",
+   "euv"
   ],
   [
    "2026-08",
@@ -6013,6 +7465,16 @@
   ],
   [
    "2026-08",
+   "materials",
+   "euv"
+  ],
+  [
+   "2026-08",
+   "survey",
+   "euv"
+  ],
+  [
+   "2026-08",
    "survey",
    "euv"
   ],
@@ -6099,7 +7561,12 @@
   [
    "2026-08",
    "technology",
-   "nanoimprint"
+   "euv"
+  ],
+  [
+   "2026-08",
+   "technology",
+   "euv"
   ],
   [
    "2026-08",
@@ -6120,6 +7587,56 @@
    "2026-08",
    "technology",
    "nanoimprint"
+  ],
+  [
+   "2026-08",
+   "technology",
+   "nanoimprint"
+  ],
+  [
+   "2026-08",
+   "technology",
+   "nanoimprint"
+  ],
+  [
+   "2026-09",
+   "equipment",
+   "euv"
+  ],
+  [
+   "2026-09",
+   "equipment",
+   "nanoimprint"
+  ],
+  [
+   "2026-09",
+   "manufacturing",
+   "general"
+  ],
+  [
+   "2026-09",
+   "materials",
+   "euv"
+  ],
+  [
+   "2026-09",
+   "materials",
+   "euv"
+  ],
+  [
+   "2026-09",
+   "materials",
+   "euv"
+  ],
+  [
+   "2026-09",
+   "materials",
+   "euv"
+  ],
+  [
+   "2026-09",
+   "materials",
+   "euv"
   ],
   [
    "2026-09",
@@ -6128,8 +7645,23 @@
   ],
   [
    "2026-09",
-   "technology",
+   "materials",
+   "general"
+  ],
+  [
+   "2026-09",
+   "survey",
    "euv"
+  ],
+  [
+   "2026-09",
+   "survey",
+   "general"
+  ],
+  [
+   "2026-09",
+   "technology",
+   "duv"
   ],
   [
    "2026-09",
@@ -6198,6 +7730,186 @@
   ],
   [
    "2026-09",
+   "technology",
+   "euv"
+  ],
+  [
+   "2026-09",
+   "technology",
+   "euv"
+  ],
+  [
+   "2026-09",
+   "technology",
+   "euv"
+  ],
+  [
+   "2026-09",
+   "technology",
+   "euv"
+  ],
+  [
+   "2026-09",
+   "technology",
+   "euv"
+  ],
+  [
+   "2026-09",
+   "technology",
+   "euv"
+  ],
+  [
+   "2026-09",
+   "technology",
+   "euv"
+  ],
+  [
+   "2026-09",
+   "technology",
+   "euv"
+  ],
+  [
+   "2026-09",
+   "technology",
+   "general"
+  ],
+  [
+   "2026-09",
+   "technology",
+   "general"
+  ],
+  [
+   "2026-09",
+   "technology",
+   "nanoimprint"
+  ],
+  [
+   "2026-09",
+   "technology",
+   "nanoimprint"
+  ],
+  [
+   "2026-09",
+   "technology",
+   "nanoimprint"
+  ],
+  [
+   "2026-09",
+   "technology",
+   "nanoimprint"
+  ],
+  [
+   "2026-09",
+   "technology",
+   "nanoimprint"
+  ],
+  [
+   "2026-09",
+   "technology",
+   "nanoimprint"
+  ],
+  [
+   "2026-10",
+   "equipment",
+   "euv"
+  ],
+  [
+   "2026-10",
+   "equipment",
+   "general"
+  ],
+  [
+   "2026-10",
+   "geopolitics",
+   "duv"
+  ],
+  [
+   "2026-10",
+   "manufacturing",
+   "euv"
+  ],
+  [
+   "2026-10",
+   "manufacturing",
+   "euv"
+  ],
+  [
+   "2026-10",
+   "manufacturing",
+   "general"
+  ],
+  [
+   "2026-10",
+   "manufacturing",
+   "general"
+  ],
+  [
+   "2026-10",
+   "materials",
+   "duv"
+  ],
+  [
+   "2026-10",
+   "materials",
+   "euv"
+  ],
+  [
+   "2026-10",
+   "materials",
+   "euv"
+  ],
+  [
+   "2026-10",
+   "materials",
+   "euv"
+  ],
+  [
+   "2026-10",
+   "materials",
+   "euv"
+  ],
+  [
+   "2026-10",
+   "materials",
+   "euv"
+  ],
+  [
+   "2026-10",
+   "materials",
+   "euv"
+  ],
+  [
+   "2026-10",
+   "materials",
+   "euv"
+  ],
+  [
+   "2026-10",
+   "materials",
+   "euv"
+  ],
+  [
+   "2026-10",
+   "materials",
+   "euv"
+  ],
+  [
+   "2026-10",
+   "materials",
+   "general"
+  ],
+  [
+   "2026-10",
+   "survey",
+   "euv"
+  ],
+  [
+   "2026-10",
+   "survey",
+   "euv"
+  ],
+  [
+   "2026-10",
    "technology",
    "euv"
   ],
@@ -6205,24 +7917,248 @@
    "2026-10",
    "technology",
    "euv"
+  ],
+  [
+   "2026-10",
+   "technology",
+   "euv"
+  ],
+  [
+   "2026-10",
+   "technology",
+   "euv"
+  ],
+  [
+   "2026-10",
+   "technology",
+   "euv"
+  ],
+  [
+   "2026-10",
+   "technology",
+   "euv"
+  ],
+  [
+   "2026-10",
+   "technology",
+   "euv"
+  ],
+  [
+   "2026-10",
+   "technology",
+   "euv"
+  ],
+  [
+   "2026-10",
+   "technology",
+   "euv"
+  ],
+  [
+   "2026-10",
+   "technology",
+   "euv"
+  ],
+  [
+   "2026-10",
+   "technology",
+   "euv"
+  ],
+  [
+   "2026-10",
+   "technology",
+   "euv"
+  ],
+  [
+   "2026-10",
+   "technology",
+   "euv"
+  ],
+  [
+   "2026-10",
+   "technology",
+   "euv"
+  ],
+  [
+   "2026-10",
+   "technology",
+   "euv"
+  ],
+  [
+   "2026-10",
+   "technology",
+   "euv"
+  ],
+  [
+   "2026-10",
+   "technology",
+   "euv"
+  ],
+  [
+   "2026-10",
+   "technology",
+   "euv"
+  ],
+  [
+   "2026-10",
+   "technology",
+   "euv"
+  ],
+  [
+   "2026-10",
+   "technology",
+   "euv"
+  ],
+  [
+   "2026-10",
+   "technology",
+   "euv"
+  ],
+  [
+   "2026-10",
+   "technology",
+   "general"
+  ],
+  [
+   "2026-10",
+   "technology",
+   "general"
+  ],
+  [
+   "2026-10",
+   "technology",
+   "general"
+  ],
+  [
+   "2026-10",
+   "technology",
+   "nanoimprint"
+  ],
+  [
+   "2026-10",
+   "technology",
+   "nanoimprint"
+  ],
+  [
+   "2026-10",
+   "technology",
+   "nanoimprint"
+  ],
+  [
+   "2026-10",
+   "technology",
+   "nanoimprint"
+  ],
+  [
+   "2026-10",
+   "technology",
+   "nanoimprint"
+  ],
+  [
+   "2026-10",
+   "technology",
+   "nanoimprint"
+  ],
+  [
+   "2026-10",
+   "technology",
+   "nanoimprint"
+  ],
+  [
+   "2026-10",
+   "technology",
+   "nanoimprint"
+  ],
+  [
+   "2026-11",
+   "manufacturing",
+   "general"
+  ],
+  [
+   "2026-11",
+   "materials",
+   "euv"
+  ],
+  [
+   "2026-11",
+   "materials",
+   "general"
+  ],
+  [
+   "2026-11",
+   "materials",
+   "general"
+  ],
+  [
+   "2026-11",
+   "survey",
+   "euv"
+  ],
+  [
+   "2026-11",
+   "technology",
+   "euv"
+  ],
+  [
+   "2026-11",
+   "technology",
+   "euv"
+  ],
+  [
+   "2026-11",
+   "technology",
+   "general"
+  ],
+  [
+   "2026-11",
+   "technology",
+   "nanoimprint"
+  ],
+  [
+   "2026-11",
+   "technology",
+   "nanoimprint"
   ]
  ],
  "venues": [
   {
    "name": "Journal of Micro/Nanopatterning Materials and Metrology",
-   "papers": 42
+   "papers": 59
   },
   {
    "name": "Zenodo (CERN European Organization for Nuclear Research)",
-   "papers": 33
+   "papers": 45
   },
   {
    "name": "Japanese Journal of Applied Physics",
-   "papers": 18
+   "papers": 22
+  },
+  {
+   "name": "SSRN Electronic Journal",
+   "papers": 20
+  },
+  {
+   "name": "Advances in Patterning Materials and Processes",
+   "papers": 16
   },
   {
    "name": "Micromachines",
    "papers": 15
+  },
+  {
+   "name": "Optics Express",
+   "papers": 15
+  },
+  {
+   "name": "International Conference on Extreme Ultraviolet Lithography",
+   "papers": 15
+  },
+  {
+   "name": "SPIE Photomask Technology Conference",
+   "papers": 14
+  },
+  {
+   "name": "Figshare",
+   "papers": 13
   },
   {
    "name": "MED",
@@ -6233,105 +8169,81 @@
    "papers": 12
   },
   {
-   "name": "Figshare",
-   "papers": 10
+   "name": "European Mask and Lithography Conference (EMLC)",
+   "papers": 12
   },
   {
    "name": "Applied Optics",
-   "papers": 10
-  },
-  {
-   "name": "Optics Express",
-   "papers": 10
-  },
-  {
-   "name": "Nanotechnology",
-   "papers": 9
+   "papers": 11
   },
   {
    "name": "Journal of Photopolymer Science and Technology",
-   "papers": 9
-  },
-  {
-   "name": "SSRN Electronic Journal",
-   "papers": 8
-  },
-  {
-   "name": "Chemistry of Materials",
-   "papers": 7
-  },
-  {
-   "name": "ACS Applied Materials & Interfaces",
-   "papers": 7
-  },
-  {
-   "name": "ACS Applied Nano Materials",
-   "papers": 6
+   "papers": 11
   }
  ],
  "keyword_bursts": [
   {
    "keyword": "self-sufficiency",
-   "recent": 2,
-   "total": 2,
-   "burst_score": 2.32,
-   "recent_share": 0.0038
+   "recent": 3,
+   "total": 3,
+   "burst_score": 2.19,
+   "recent_share": 0.0041
   },
   {
    "keyword": "export control",
-   "recent": 13,
-   "total": 15,
-   "burst_score": 2.01,
-   "recent_share": 0.025
-  },
-  {
-   "keyword": "nanoimprint",
-   "recent": 105,
-   "total": 198,
-   "burst_score": 1.23,
-   "recent_share": 0.2019
-  },
-  {
-   "keyword": "immersion",
-   "recent": 7,
-   "total": 16,
-   "burst_score": 1.02,
-   "recent_share": 0.0135
+   "recent": 15,
+   "total": 18,
+   "burst_score": 1.82,
+   "recent_share": 0.0206
   },
   {
    "keyword": "multi-patterning",
-   "recent": 3,
-   "total": 7,
-   "burst_score": 1.0,
-   "recent_share": 0.0058
+   "recent": 5,
+   "total": 9,
+   "burst_score": 1.21,
+   "recent_share": 0.0069
+  },
+  {
+   "keyword": "nanoimprint",
+   "recent": 149,
+   "total": 280,
+   "burst_score": 1.16,
+   "recent_share": 0.205
+  },
+  {
+   "keyword": "immersion",
+   "recent": 14,
+   "total": 27,
+   "burst_score": 1.13,
+   "recent_share": 0.0193
   },
   {
    "keyword": "photoresist",
-   "recent": 85,
-   "total": 209,
-   "burst_score": 0.94,
-   "recent_share": 0.1635
-  },
-  {
-   "keyword": "line edge roughness",
-   "recent": 21,
-   "total": 74,
-   "burst_score": 0.66,
-   "recent_share": 0.0404
+   "recent": 119,
+   "total": 265,
+   "burst_score": 0.98,
+   "recent_share": 0.1637
   },
   {
    "keyword": "optical proximity correction",
-   "recent": 20,
-   "total": 73,
-   "burst_score": 0.64,
-   "recent_share": 0.0385
+   "recent": 29,
+   "total": 83,
+   "burst_score": 0.76,
+   "recent_share": 0.0399
   },
   {
    "keyword": "anamorphic",
-   "recent": 9,
-   "total": 40,
-   "burst_score": 0.52,
-   "recent_share": 0.0173
+   "recent": 16,
+   "total": 48,
+   "burst_score": 0.73,
+   "recent_share": 0.022
+  },
+  {
+   "keyword": "line edge roughness",
+   "recent": 36,
+   "total": 110,
+   "burst_score": 0.72,
+   "recent_share": 0.0495
   }
  ]
 }

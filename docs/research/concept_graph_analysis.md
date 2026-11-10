@@ -1,46 +1,47 @@
 # Concept Graph Analysis
 
-**Generated:** 27 nodes, 29 edges, 1 components, 1 communities (modularity -31.425). Edges = co-occurrence.
+**Generated:** 27 nodes, 39 edges, 1 components, 1 communities (modularity -37.809). Edges = co-occurrence.
 
 ## Top hubs (by PageRank)
 
-- **framework** — PR 0.2791, degree 11, df 126
-- **Lithography Technology** — PR 0.2222, degree 7, df 721
-- **Semiconductor Manufacturing** — PR 0.0960, degree 6, df 177
-- **quantitative** — PR 0.0868, degree 7, df 33
-- **dataset** — PR 0.0479, degree 3, df 16
-- **Materials & Optics** — PR 0.0449, degree 3, df 188
-- **benchmark** — PR 0.0359, degree 4, df 12
-- **Lithography Equipment** — PR 0.0293, degree 2, df 47
-- **reproducibility** — PR 0.0288, degree 2, df 13
-- **Geopolitics & Export Controls** — PR 0.0260, degree 3, df 18
-- **case study** — PR 0.0225, degree 2, df 6
-- **qualitative** — PR 0.0221, degree 3, df 3
+- **framework** — PR 0.2594, degree 11, df 160
+- **Lithography Technology** — PR 0.1970, degree 8, df 920
+- **Semiconductor Manufacturing** — PR 0.1096, degree 8, df 263
+- **quantitative** — PR 0.0821, degree 8, df 42
+- **dataset** — PR 0.0628, degree 5, df 30
+- **Materials & Optics** — PR 0.0421, degree 4, df 259
+- **experiment** — PR 0.0343, degree 5, df 18
+- **benchmark** — PR 0.0335, degree 5, df 14
+- **case study** — PR 0.0335, degree 6, df 9
+- **Geopolitics & Export Controls** — PR 0.0282, degree 4, df 25
+- **reproducibility** — PR 0.0265, degree 2, df 16
+- **qualitative** — PR 0.0255, degree 4, df 4
 
 ## Bridge nodes (high betweenness — connect clusters)
 
 - framework
 - Lithography Technology
-- quantitative
 - Semiconductor Manufacturing
+- quantitative
+- case study
 - benchmark
-- dataset
-- reproducibility
-- survey
+- experiment
+- Surveys & Reviews
 - Materials & Optics
+- survey
 
 ## Bridge edges (high edge-betweenness)
 
-- Lithography Technology ↔ framework (weight 66, EB 14.8333)
-- Lithography Technology ↔ experiment (weight 7, EB 14.0)
-- framework ↔ Lithography Equipment (weight 5, EB 13.0)
-- framework ↔ case study (weight 2, EB 13.0)
-- Semiconductor Manufacturing ↔ framework (weight 35, EB 10.0)
-- Lithography Technology ↔ quantitative (weight 20, EB 9.4167)
-- framework ↔ Surveys & Reviews (weight 4, EB 9.0)
-- framework ↔ qualitative (weight 2, EB 8.5)
-- framework ↔ Geopolitics & Export Controls (weight 4, EB 8.5)
-- Lithography Technology ↔ survey (weight 3, EB 7.8333)
+- framework ↔ Lithography Equipment (weight 6, EB 9.8143)
+- framework ↔ Surveys & Reviews (weight 6, EB 8.3379)
+- Semiconductor Manufacturing ↔ reproducibility (weight 3, EB 7.125)
+- Lithography Technology ↔ reproducibility (weight 12, EB 7.125)
+- Materials & Optics ↔ framework (weight 15, EB 6.4989)
+- framework ↔ benchmark (weight 4, EB 6.4489)
+- Semiconductor Manufacturing ↔ survey (weight 2, EB 6.4326)
+- Lithography Technology ↔ survey (weight 3, EB 6.4326)
+- Semiconductor Manufacturing ↔ case study (weight 2, EB 6.0163)
+- Lithography Technology ↔ case study (weight 2, EB 6.0163)
 
 ## Communities (clusters of related concepts)
 
