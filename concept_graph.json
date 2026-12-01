@@ -4,79 +4,79 @@
       "id": 0,
       "term": "Lithography Technology",
       "kind": "taxonomy",
-      "df": 920
+      "df": 946
     },
     {
       "id": 1,
       "term": "Semiconductor Manufacturing",
       "kind": "taxonomy",
-      "df": 263
+      "df": 277
     },
     {
       "id": 2,
       "term": "Materials & Optics",
       "kind": "taxonomy",
-      "df": 259
+      "df": 267
     },
     {
       "id": 3,
       "term": "framework",
       "kind": "curated",
-      "df": 160
+      "df": 173
     },
     {
       "id": 4,
       "term": "Surveys & Reviews",
       "kind": "taxonomy",
-      "df": 63
+      "df": 71
     },
     {
       "id": 5,
       "term": "Lithography Equipment",
       "kind": "taxonomy",
-      "df": 58
+      "df": 62
     },
     {
       "id": 6,
       "term": "quantitative",
       "kind": "curated",
-      "df": 42
+      "df": 48
     },
     {
       "id": 7,
       "term": "dataset",
       "kind": "curated",
-      "df": 30
+      "df": 31
     },
     {
       "id": 8,
       "term": "Geopolitics & Export Controls",
       "kind": "taxonomy",
-      "df": 25
+      "df": 26
     },
     {
       "id": 9,
       "term": "experiment",
       "kind": "curated",
-      "df": 18
+      "df": 19
     },
     {
       "id": 10,
       "term": "reproducibility",
       "kind": "curated",
-      "df": 16
+      "df": 18
     },
     {
       "id": 11,
       "term": "benchmark",
       "kind": "curated",
-      "df": 14
+      "df": 16
     },
     {
       "id": 12,
       "term": "case study",
       "kind": "curated",
-      "df": 9
+      "df": 11
     },
     {
       "id": 13,
@@ -100,7 +100,7 @@
       "id": 16,
       "term": "systematic review",
       "kind": "curated",
-      "df": 2
+      "df": 3
     },
     {
       "id": 17,
@@ -167,52 +167,57 @@
     {
       "source": 0,
       "target": 3,
-      "weight": 80
+      "weight": 85
     },
     {
       "source": 0,
       "target": 10,
-      "weight": 12
-    },
-    {
-      "source": 0,
-      "target": 11,
-      "weight": 8
-    },
-    {
-      "source": 3,
-      "target": 11,
-      "weight": 4
-    },
-    {
-      "source": 0,
-      "target": 6,
-      "weight": 26
-    },
-    {
-      "source": 3,
-      "target": 6,
       "weight": 14
     },
     {
       "source": 0,
+      "target": 11,
+      "weight": 10
+    },
+    {
+      "source": 3,
+      "target": 11,
+      "weight": 5
+    },
+    {
+      "source": 0,
+      "target": 6,
+      "weight": 28
+    },
+    {
+      "source": 3,
+      "target": 6,
+      "weight": 17
+    },
+    {
+      "source": 0,
       "target": 9,
-      "weight": 11
+      "weight": 12
     },
     {
       "source": 0,
       "target": 7,
-      "weight": 11
+      "weight": 12
     },
     {
       "source": 3,
       "target": 7,
-      "weight": 15
+      "weight": 16
     },
     {
       "source": 0,
       "target": 13,
       "weight": 3
+    },
+    {
+      "source": 3,
+      "target": 10,
+      "weight": 2
     },
     {
       "source": 0,
@@ -222,7 +227,7 @@
     {
       "source": 3,
       "target": 12,
-      "weight": 4
+      "weight": 5
     },
     {
       "source": 9,
@@ -237,7 +242,7 @@
     {
       "source": 1,
       "target": 3,
-      "weight": 48
+      "weight": 53
     },
     {
       "source": 1,
@@ -246,13 +251,13 @@
     },
     {
       "source": 1,
-      "target": 12,
-      "weight": 2
+      "target": 6,
+      "weight": 7
     },
     {
       "source": 1,
-      "target": 6,
-      "weight": 5
+      "target": 12,
+      "weight": 4
     },
     {
       "source": 1,
@@ -292,7 +297,7 @@
     {
       "source": 2,
       "target": 6,
-      "weight": 6
+      "weight": 7
     },
     {
       "source": 2,
@@ -302,7 +307,12 @@
     {
       "source": 2,
       "target": 3,
-      "weight": 15
+      "weight": 17
+    },
+    {
+      "source": 3,
+      "target": 16,
+      "weight": 2
     },
     {
       "source": 3,
@@ -332,12 +342,17 @@
     {
       "source": 3,
       "target": 5,
-      "weight": 6
+      "weight": 7
     },
     {
       "source": 3,
       "target": 4,
       "weight": 6
+    },
+    {
+      "source": 5,
+      "target": 6,
+      "weight": 2
     },
     {
       "source": 6,
@@ -362,7 +377,7 @@
   ],
   "stats": {
     "concepts": 27,
-    "edges": 39,
-    "papers": 1589
+    "edges": 42,
+    "papers": 1650
   }
 }
