@@ -36960,3 +36960,40 @@ papers:
     distance into a hydrogen gas target. Energy loss due to collision induced dissociation was not a major sink of energy
     for the ions. Additionally, coulomb collisions with a background plasma are not a major energy loss mechanism.
   venue: Illinois Digital Environment for Access to Learning and Scholarship (University of Illinois at Urbana-Champaign)
+- title: Efficient angle-aware differentiable Mask3D modeling for inverse lithography
+  date: 2026-11
+  url: https://doi.org/10.1364/oe.615526
+  category: technology
+  subcategory: general
+  authors:
+  - Qingyan Zhang
+  - Jie Zhou
+  - Junbo Liu
+  abstract: At advanced lithography nodes, finite photomask thickness and multilayer structure produce three-dimensional photomask
+    (Mask3D) effects. These effects alter the diffracted field and the projected image. Inverse lithography technology (ILT)
+    compensates for these distortions by optimizing mask patterns, making accurate and efficient Mask3D modeling essential
+    to the optimization loop. Compact Mask3D models developed for optical proximity correction offer low computational cost
+    but rely on approximations or calibration, whereas conventional rigorous electromagnetic solvers remain too expensive
+    for repeated forward and gradient evaluations. To address this gap, we propose the angle-aware, incident-subspace, differentiable
+    Mask3D (AID-M3D) solver, which reformulates the Fourier-discretized Maxwell problem as a sequence of differentiable matrix
+    operations. The method confines the boundary solve to the incident polarization subspace, applies the electromagnetic
+    propagator without forming the full dense response, and obtains mask gradients through an implicit adjoint. Source-angle
+    and polarization evaluations are organized as batched tensor operations suitable for efficient execution on GPUs. The
+    physical structure of the mask is retained by treating laterally uniform multilayers with diagonal recursions while preserving
+    Fourier coupling among all vector components in the patterned absorber. The resulting mask transfer matrix connects directly
+    to a vectorial Hopkins imaging model for gradient-driven mask optimization. Near-field comparisons against S4 quantify
+    the physical accuracy of AID-M3D. On the hardware platform used in this study, complete source integration runs 13.26–15.85×
+    faster than TORCWA (a GPU-accelerated rigorous coupled-wave analysis solver) for the reported workloads. Evaluations with
+    four public ILT methods show consistent gains in nominal image fidelity and confirm compatibility with vector ILT. Together,
+    these results demonstrate a practical balance among rigorous optical modeling, computational efficiency, and ILT compatibility.
+  venue: Optics Express
+- title: Structural Change in the Chinese Economy after Covid-19 A Macroeconomic Analysis of Property Deflation, Japanification
+    and Technology-Led Growth
+  date: 2026-01
+  url: https://doi.org/10.2139/ssrn.7733418
+  category: geopolitics
+  subcategory: china
+  authors:
+  - Nuoya Chen
+  abstract: ''
+  venue: SSRN Electronic Journal
