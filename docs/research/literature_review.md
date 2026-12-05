@@ -1,7 +1,7 @@
 # Literature Review
 
-**Generated:** 2026-11-10  
-**Corpus:** 1,589 papers across 7 categories
+**Generated:** 2026-12-05  
+**Corpus:** 1,658 papers across 7 categories
 
 > Synthesis of the corpus. Category insights are grounded in title/abstract analysis of the papers themselves.
 
@@ -11,16 +11,16 @@
 
 | Rank | Category | Papers |
 |------|----------|--------|
-| 1 | Lithography Technology | 920 |
-| 2 | Semiconductor Manufacturing | 263 |
-| 3 | Materials & Optics | 259 |
-| 4 | Surveys & Reviews | 63 |
-| 5 | Lithography Equipment | 58 |
-| 6 | Geopolitics & Export Controls | 25 |
+| 1 | Lithography Technology | 952 |
+| 2 | Semiconductor Manufacturing | 277 |
+| 3 | Materials & Optics | 268 |
+| 4 | Surveys & Reviews | 71 |
+| 5 | Lithography Equipment | 62 |
+| 6 | Geopolitics & Export Controls | 27 |
 | 7 | Market & Economics | 1 |
 
 **Time span:** 1996–2026 (median year 2016)
-**Dominant aspects:** EUV Lithography (892), General (379), Nanoimprint Lithography (258)
+**Dominant aspects:** EUV Lithography (925), General (400), Nanoimprint Lithography (264)
 
 ---
 
@@ -28,12 +28,12 @@
 
 | Category | Total | Last 12m | Prior 12m | Growth | 12-m share | Papers/mo |
 |----------|------:|---------:|----------:|-------:|----------:|----------:|
-| Geopolitics | 25 | 20 | 1 | +1900% | 80% | 1.7 |
-| Survey | 63 | 30 | 14 | +114% | 48% | 2.5 |
-| Technology | 920 | 428 | 235 | +82% | 46% | 35.7 |
-| Equipment | 58 | 27 | 19 | +42% | 47% | 2.2 |
-| Materials | 259 | 107 | 74 | +45% | 41% | 8.9 |
-| Manufacturing | 263 | 115 | 88 | +31% | 44% | 9.6 |
+| Geopolitics | 27 | 22 | 1 | +2100% | 82% | 1.8 |
+| Technology | 952 | 423 | 236 | +79% | 44% | 35.2 |
+| Survey | 71 | 28 | 19 | +47% | 39% | 2.3 |
+| Equipment | 62 | 27 | 19 | +42% | 44% | 2.2 |
+| Manufacturing | 277 | 121 | 93 | +30% | 44% | 10.1 |
+| Materials | 268 | 100 | 82 | +22% | 37% | 8.3 |
 | Market | 1 | 0 | 1 | -100% | 0% | 0.0 |
 
 ---
@@ -58,31 +58,31 @@
 
 ### Lithography Technology (`technology`)
 
-**Corpus size:** 920 papers
+**Corpus size:** 952 papers
 
 **Recent papers:**
 
-- [2026-11] Mueller Matrix Decomposition for a General Rotating Compensator Ellipsometer — https://arxiv.org/abs/2611.05545v1
-- [2026-11] Bringing Dark States to Light after Frustrated Tunneling Ionization — https://arxiv.org/abs/2611.07764v1
+- [2026-11] Mueller Matrix Decomposition for a General Rotating Compensator Ellipsometer — https://arxiv.org/abs/2611.05545
+- [2026-11] Bringing Dark States to Light after Frustrated Tunneling Ionization — https://arxiv.org/abs/2611.07764
 - [2026-11] Tape-assisted subtractive nanoimprint lithography of aluminum nanohole metasurfaces for chip-sc — https://doi.org/10.1016/j.snb.2026.141174
 
 ---
 
 ### Semiconductor Manufacturing (`manufacturing`)
 
-**Corpus size:** 263 papers
+**Corpus size:** 277 papers
 
 **Recent papers:**
 
 - [2026-11] Why Is IC Manufacturing so Difficult? — https://doi.org/10.1201/9781003767091-3
-- [2026-10] GaN Semiconductor Manufacturing Factory: AI-Controlled Fully Autonomous Architecture — https://doi.org/10.5281/zenodo.23268798
-- [2026-10] Semiconductor Protection Area: 2D Layout Designs with 3D Thermal-Mechanical Elasto-Plastic Simu — https://doi.org/10.14459/2026mp1852689
+- [2026-11] A Comprehensive Review of Statistical Process Control in Semiconductor Manufacturing: From Clas — https://doi.org/10.3390/asi9110240
+- [2026-11] Applications of Directed Self-Assembly Lithography in Advanced Semiconductor Devices — https://doi.org/10.3390/ma19214749
 
 ---
 
 ### Materials & Optics (`materials`)
 
-**Corpus size:** 259 papers
+**Corpus size:** 268 papers
 
 **Recent papers:**
 
@@ -94,37 +94,37 @@
 
 ### Surveys & Reviews (`survey`)
 
-**Corpus size:** 63 papers
+**Corpus size:** 71 papers
 
 **Recent papers:**
 
 - [2026-11] Deep learning-augmented ADC: a hybrid approach to automatic defect classification for EUV masks — https://doi.org/10.1117/12.3116716
-- [2026-10] AIMS AutoAnalysis: the highly utilized standard for automated defect review on aerial images — https://doi.org/10.1117/12.3114536
-- [2026-10] Managing DCA Architectural Violations in Large-Scale Industrial Software — https://doi.org/10.1007/978-3-032-39236-7_28
+- [2026-11] Architecting the intelligent fab: Machine learning frameworks for next-generation semiconductor — https://doi.org/10.1016/j.rcim.2026.103462
+- [2026-11] Electron‐beam versus EUV resist sensitivity: Correlations, limitations, and implications for re — https://doi.org/10.1002/bkcs.70281
 
 ---
 
 ### Lithography Equipment (`equipment`)
 
-**Corpus size:** 58 papers
+**Corpus size:** 62 papers
 
 **Recent papers:**
 
+- [2026-11] Breaking the kilowatt barrier: evidence for scalability beyond ASML’s 1 kW EUV power milestone — https://doi.org/10.1117/1.jmm.25.4.041808
 - [2026-10] High-NA EUV capabilities for volume manufacturing — https://doi.org/10.1117/12.3119664
 - [2026-10] The Willow Quantum-Photonic Regime Shift and the CMOS Semiconductor CapEx Cliff: Structural Fra — https://doi.org/10.5281/zenodo.23353508
-- [2026-09] Mechanical Excitation of the Changbaishan/Paektu Magma System by Punggye-ri Underground Nuclear — https://doi.org/10.5281/zenodo.22819197
 
 ---
 
 ### Geopolitics & Export Controls (`geopolitics`)
 
-**Corpus size:** 25 papers
+**Corpus size:** 27 papers
 
 **Recent papers:**
 
+- [2026-11] THE ALCHEMICAL ORIGINS OF EUROPEAN PORCELAIN FROM THE SEARCH FOR GOLD TO THE BIRTH OF AN INDUST — https://doi.org/10.5281/zenodo.24170140
 - [2026-10] Rare Gases — https://doi.org/10.5281/zenodo.23462691
 - [2026-08] Navigating Geopolitical Risk: A Multi- Objective Optimization Framework for Dual-Source Procure — https://doi.org/10.61173/4tkzvx60
-- [2026-08] 循环工程论——为什么必须循环:宇宙、地球与人类文明的同一张循环网络Circular Engineering Theory — Why We Must Cycle: The One Circu — https://doi.org/10.5281/zenodo.21851347
 
 ---
 

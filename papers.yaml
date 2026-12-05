@@ -277,7 +277,7 @@ papers:
 - title: '3D scattered light imaging: extracting 3D fiber orientations from 1D line
     profiles in brain imaging'
   date: 2026-09
-  url: https://arxiv.org/abs/2609.03764v1
+  url: https://arxiv.org/abs/2609.03764
   category: technology
   subcategory: euv
   authors:
@@ -511,7 +511,7 @@ papers:
 - title: A 0.35 mm Silicon Carbide Diffractive Waveguide with Dual Parameter Apodization
     for Full Color Augmented Reality
   date: 2026-09
-  url: https://arxiv.org/abs/2609.07648v1
+  url: https://arxiv.org/abs/2609.07648
   category: technology
   subcategory: euv
   authors:
@@ -1473,7 +1473,7 @@ papers:
   venue: Advances in Engineering Technology Research
 - title: A review of nanoimprint lithography for high-volume semiconductor device
     manufacturing
-  date: ''
+  date: 2018-03
   url: https://doi.org/10.1515/nano.0069.00006
   category: technology
   subcategory: nanoimprint
@@ -1857,7 +1857,7 @@ papers:
     limitations of present day solutions for next-generation compute systems.
 - title: A Two-Mirror Faceted Projection System for EUV Lithography
   date: 2026-09
-  url: https://arxiv.org/abs/2609.11299v1
+  url: https://arxiv.org/abs/2609.11299
   category: technology
   subcategory: euv
   authors:
@@ -1868,28 +1868,27 @@ papers:
   code_url: ''
   project_url: ''
   abstract: We propose an all-reflective two-mirror projection system for extreme
-    ultraviolet (EUV) lithography operating at exposure wavelengths of $13.5$~nm (Mo/Si)
-    and $11.2$~nm (Ru/Be), delivering a fourfold ($4\times$) demagnification of the
-    periodic mask pattern at a numerical aperture approaching unity ($\mathrm{NA}_{\max}
-    \approx 0.993$). In contrast to conventional EUV projection objectives that incorporate
-    6--10 aspheric mirrors with an overall optical throughput of less than $15\%$,
-    the proposed design redirects each accepted discrete spatial diffraction order
-    scattered by the mask onto the wafer via a dedicated pair of planar mirror facets.
-    The number of reflections is strictly fixed at two for all accepted orders, retaining
-    $50$--$60\%$ of the power leaving the mask in each accepted order. We derive a
-    spatial geometry providing rigorous optical path length equalization across all
-    diffraction orders, thereby removing order-dependent propagation phase shifts.
-    Individually optimized 30-bilayer Bragg multilayer coatings are designed for each
-    facet using the transfer matrix method combined with global evolutionary optimization
-    algorithms. The architecture is generalized to a three-dimensional vector formulation
-    with a two-dimensionally periodic mask. Utilizing inverse lithography technology,
-    Fourier parameterization, and a differentiable electromagnetic modal waveguide
-    solver, we solve the synthesis problem for binary absorber masks (La absorber
-    on a Ru/Be/Sr multilayer mirror). We demonstrate simulated aerial images of sub-10-nm
-    features on the wafer (isolated peaks with a full width at half maximum (FWHM)
-    of approximately $5.4$~nm and line pairs with a critical dimension of $6$~nm)
-    and find that the two peaks remain resolved for the tested wafer defocus values
-    from $0$ to $5$~nm along the $z$-axis.
+    ultraviolet (EUV) lithography operating at exposure wavelengths of 13.5~nm (Mo/Si)
+    and 11.2~nm (Ru/Be), delivering a fourfold (4\times) demagnification of the periodic
+    mask pattern at a numerical aperture approaching unity (NA_{\max} \approx 0.993).
+    In contrast to conventional EUV projection objectives that incorporate 6--10 aspheric
+    mirrors with an overall optical throughput of less than 15\%, the proposed design
+    redirects each accepted discrete spatial diffraction order scattered by the mask
+    onto the wafer via a dedicated pair of planar mirror facets. The number of reflections
+    is strictly fixed at two for all accepted orders, retaining 50--60\% of the power
+    leaving the mask in each accepted order. We derive a spatial geometry providing
+    rigorous optical path length equalization across all diffraction orders, thereby
+    removing order-dependent propagation phase shifts. Individually optimized 30-bilayer
+    Bragg multilayer coatings are designed for each facet using the transfer matrix
+    method combined with global evolutionary optimization algorithms. The architecture
+    is generalized to a three-dimensional vector formulation with a two-dimensionally
+    periodic mask. Utilizing inverse lithography technology, Fourier parameterization,
+    and a differentiable electromagnetic modal waveguide solver, we solve the synthesis
+    problem for binary absorber masks (La absorber on a Ru/Be/Sr multilayer mirror).
+    We demonstrate simulated aerial images of sub-10-nm features on the wafer (isolated
+    peaks with a full width at half maximum (FWHM) of approximately 5.4~nm and line
+    pairs with a critical dimension of 6~nm) and find that the two peaks remain resolved
+    for the tested wafer defocus values from 0 to 5~nm along the z-axis.
 - title: Aberration budget analysis of EUV lithography from the imaging performance
     of a contact layer in a 5  nm technology node
   date: 2023-09
@@ -2370,7 +2369,7 @@ papers:
   venue: Scientific Reports
 - title: Adaptive Substrate Support Based on Thin-Film Piezoelectric Actuators
   date: 2026-09
-  url: https://arxiv.org/abs/2609.18653v1
+  url: https://arxiv.org/abs/2609.18653
   category: technology
   subcategory: euv
   authors:
@@ -3195,10 +3194,10 @@ papers:
     in the nanosecond regime at 532 and 1064 nm with the all‐inorganic metalenses,
     yielding thresholds of ≈0.5 and ≈5 J cm −2 , respectively.
   venue: Advanced Optical Materials
-- title: Amorphous insulating MoS$_x$ films deposited by magnetron sputtering as a
-    low-index optical coating
+- title: Amorphous insulating MoS_x films deposited by magnetron sputtering as a low-index
+    optical coating
   date: 2026-09
-  url: https://arxiv.org/abs/2609.24326v1
+  url: https://arxiv.org/abs/2609.24326
   category: technology
   subcategory: euv
   authors:
@@ -3211,14 +3210,14 @@ papers:
   code_url: ''
   project_url: ''
   abstract: While much effort are now concentrated on exploration of crystalline form
-    of MoS$_2$ as a two-dimensional material, we show that room-temperature DC magnetron
-    sputtering from pressurized MoS$_2$ powder target produces amorphous MoS$_x$ films
-    with optical properties fundamentally different from those of crystalline MoS$_2$.
-    The films were found to have a sulfur content of approximately $x=1.8$, indicating
+    of MoS_2 as a two-dimensional material, we show that room-temperature DC magnetron
+    sputtering from pressurized MoS_2 powder target produces amorphous MoS_x films
+    with optical properties fundamentally different from those of crystalline MoS_2.
+    The films were found to have a sulfur content of approximately x=1.8, indicating
     sulfur deficiency. They are optically isotropic and exhibit rather low optical
     losses, with a refractive index of about 2 over the visible and near-infrared
     spectral range. Their compatibility with lift-off lithography and dry etching
-    makes amorphous MoS$_x$ a promising material for integrated photonic applications.
+    makes amorphous MoS_x a promising material for integrated photonic applications.
 - title: An effective method for low-contrast high-noise lithography SEM image contour
     extraction
   date: 2025-10
@@ -4171,7 +4170,7 @@ papers:
   venue: Chemistry of Materials
 - title: Attosecond correlation interferometry
   date: 2026-09
-  url: https://arxiv.org/abs/2609.37838v1
+  url: https://arxiv.org/abs/2609.37838
   category: technology
   subcategory: euv
   authors:
@@ -5202,7 +5201,7 @@ papers:
     chiplet technology.
 - title: Capillary-Driven Flow in Triangular Nanofluidic Channel Fabricated via Nanoimprint
     Lithography with Heterogeneous Semiconductor Materials
-  date: ''
+  date: 2026-09
   url: https://doi.org/10.1021/acsomega.6c07925.s005
   category: technology
   subcategory: nanoimprint
@@ -6744,7 +6743,7 @@ papers:
 - title: Contact lens with stretchable distributed-feedback laser for intraocular
     pressure monitoring
   date: 2026-09
-  url: https://arxiv.org/abs/2609.34476v1
+  url: https://arxiv.org/abs/2609.34476
   category: technology
   subcategory: euv
   authors:
@@ -7403,7 +7402,7 @@ papers:
   venue: IEEE Access
 - title: Density-gradient effect in high-harmonic generation in gases
   date: 2026-08
-  url: https://arxiv.org/abs/2608.28032v1
+  url: https://arxiv.org/abs/2608.28032
   category: technology
   subcategory: euv
   authors:
@@ -8572,7 +8571,7 @@ papers:
     monitoring.
 - title: Digital twin for full field-of-view Fraunhofer holographic patterning
   date: 2026-10
-  url: https://arxiv.org/abs/2610.02518v1
+  url: https://arxiv.org/abs/2610.02518
   category: technology
   subcategory: euv
   authors:
@@ -8596,7 +8595,7 @@ papers:
     spanning the entire first diffraction order of the SLM at its spatial-bandwidth
     limit. This full-field capability is enabled by measuring field-dependent pupil
     aberrations and compensating severe inter-pixel crosstalk by operating at the
-    $4π$ phase modulation range. The stray light responsible for residual zeroth-order
+    4π phase modulation range. The stray light responsible for residual zeroth-order
     artefacts is recovered in amplitude and phase, allowing its physical origin to
     be investigated, and its contribution suppressed during hologram synthesis. The
     work establishes a framework for calibration-aware field synthesis in holographic
@@ -12312,7 +12311,7 @@ papers:
     advance in nonlinear optical materials and opens new roadmap toward high-brightness
     EUV sources.
 - title: Extreme-ultraviolet lithography
-  date: ''
+  date: 2015-07
   url: https://doi.org/10.1036/1097-8542.yb040505
   category: technology
   subcategory: euv
@@ -16247,7 +16246,7 @@ papers:
     3D systems without rigid foundry constraints.
   venue: Japanese Journal of Applied Physics
 - title: Implementation of CMP-based design rules and patterning practices
-  date: ''
+  date: 2002-11
   url: https://doi.org/10.1109/asmc.1995.484326
   category: manufacturing
   subcategory: multi-patterning
@@ -17794,7 +17793,7 @@ papers:
   venue: DTCO and Computational Patterning IV
 - title: 'LNoS: Lithium Niobate on Silicon Spatial Light Modulator'
   date: 2024-02
-  url: https://arxiv.org/abs/2402.14608v1
+  url: https://arxiv.org/abs/2402.14608
   category: technology
   subcategory: euv
   authors:
@@ -19029,7 +19028,7 @@ papers:
   venue: Iconic Research and Engineering Journals
 - title: Metaphotonics for High-Harmonic Generation
   date: 2026-09
-  url: https://arxiv.org/abs/2609.38727v1
+  url: https://arxiv.org/abs/2609.38727
   category: technology
   subcategory: euv
   authors:
@@ -22469,7 +22468,7 @@ papers:
 - title: Optical design for implementing non-collinear circularly polarized high harmonic
     generation in an enhancement cavity
   date: 2026-09
-  url: https://arxiv.org/abs/2609.10235v1
+  url: https://arxiv.org/abs/2609.10235
   category: technology
   subcategory: euv
   authors:
@@ -23326,7 +23325,7 @@ papers:
     and compatibility with multiple patterning strategies suitable for high resolution
     microdisplays.
 - title: Performance analysis of multi-process semiconductor manufacturing equipment
-  date: ''
+  date: 2002-12
   url: https://doi.org/10.1109/asmc.1990.111237
   category: manufacturing
   subcategory: multi-patterning
@@ -23618,7 +23617,7 @@ papers:
 - title: Photoresist-Free Lithography via Light-Induced Redox Patterning of Oxide
     Thin Films
   date: 2026-09
-  url: https://arxiv.org/abs/2609.22810v1
+  url: https://arxiv.org/abs/2609.22810
   category: materials
   subcategory: general
   authors:
@@ -23648,7 +23647,7 @@ papers:
     redox chemistry, offering a potential alternative to conventional lithography
     for functional thin-film materials.
 - title: Photoresists for Extreme Ultraviolet Lithography
-  date: ''
+  date: 2009-12
   url: https://doi.org/10.1117/3.769214.ch8
   category: technology
   subcategory: euv
@@ -25238,7 +25237,7 @@ papers:
 - title: Quantitative Fabrication-Error Reduction in Optomechanical Crystal using
     Proximity Error Correction
   date: 2026-09
-  url: https://arxiv.org/abs/2609.10741v1
+  url: https://arxiv.org/abs/2609.10741
   category: technology
   subcategory: euv
   authors:
@@ -26144,7 +26143,7 @@ papers:
   venue: Chinese Journal of Chemistry
 - title: Reciprocal asymmetric transmission in self-shadowed metallized gratings
   date: 2026-09
-  url: https://arxiv.org/abs/2609.01755v2
+  url: https://arxiv.org/abs/2609.01755
   category: technology
   subcategory: euv
   authors:
@@ -26155,7 +26154,7 @@ papers:
   abstract: A single oblique metallization step gives conventional gratings one-sided
     silver decoration, established by electron microscopy and elemental mapping. Opposite-face
     reversal measurements yield finite-aperture red/green/blue transmission ratios
-    up to 1.74 for a 1-$μ$m grating and 1.5-1.8 for a 30-$μ$m grating, with reference-normalized
+    up to 1.74 for a 1-μm grating and 1.5-1.8 for a 30-μm grating, with reference-normalized
     transmittances for the latter. Flat-side coating and reduced silver dose give
     ratios near unity. Maxwell calculations on self-shadowed growth profiles reproduce
     the directional sign qualitatively and attribute the contrast to diffraction-channel
@@ -27991,7 +27990,7 @@ papers:
 - title: 'SHRAV: State-Hypothesis-Reason-Action-Verify Framework for Physical Modeling
     and Inverse Design'
   date: 2026-09
-  url: https://arxiv.org/abs/2609.27621v2
+  url: https://arxiv.org/abs/2609.27621
   category: technology
   subcategory: euv
   authors:
@@ -29363,7 +29362,7 @@ papers:
 - title: Stitch-Free, Diamond-Scribed Silicon Nitride Photonic Integrated Circuits
     for the Visible Band
   date: 2026-09
-  url: https://arxiv.org/abs/2609.17480v1
+  url: https://arxiv.org/abs/2609.17480
   category: technology
   subcategory: euv
   authors:
@@ -29378,23 +29377,23 @@ papers:
   abstract: Silicon nitride photonic integrated circuits for the visible band are
     conventionally built with a buried oxide overcladding and singulated with wafer-scale
     tooling, constraints that preclude evanescent access to the guided mode for externally
-    integrated emitters. We report a PECVD grown $Si_3N_4$ platform designed around
+    integrated emitters. We report a PECVD grown Si_3N_4 platform designed around
     an air-clad waveguide whose evanescent field remains accessible along the full
     device length. Two process elements make this geometry practical at chip scale.
     Fixed-beam moving-stage electron-beam lithography writes 500 nm single-mode waveguides
     as one continuous exposure across the 5 mm chip, removing write-field stitching
-    which, given the $σ^{2}/d^{4}$ scaling of sidewall scattering in this high-confinement
+    which, given the σ^{2}/d^{4} scaling of sidewall scattering in this high-confinement
     geometry at 635 nm, would otherwise dominate the loss budget. Chip singulation
     is performed by pen-type diamond scribing along lithographically patterned markers
     registered to in-plane direction, cleaving the Si(100) substrate to yield end-facets
-    within $2^\circ$ of normal at $80 \%$ yield. Structural characterization by scanning
+    within 2^\circ of normal at 80 \% yield. Structural characterization by scanning
     electron microscopy confirms stitch-free waveguide geometry and undamaged, near-vertical
     scribed facets; light is coupled end-fire into fabricated devices and guided to
     a microring with evanescent bus-to-ring coupling confirmed by scattering imaging,
     and a sidewall-roughness-dependent scattering-loss model indicates that loss remains
     low in the roughness regime consistent with the observed facet and sidewall quality.
     Building on the intrinsic emitter-resonator coupling demonstrated in, this platform
-    extends monolithic $Si_3N_4$ photonics toward scalable visible-to-near-infrared
+    extends monolithic Si_3N_4 photonics toward scalable visible-to-near-infrared
     quantum and classical circuits.
 - title: 'Stitching insights towards high numerical aperture extreme ultraviolet lithography:
     an experimental study'
@@ -29472,7 +29471,7 @@ papers:
 - title: Strong suppression of the photonic density of states in three-dimensional
     disordered silicon networks
   date: 2026-08
-  url: https://arxiv.org/abs/2609.00432v1
+  url: https://arxiv.org/abs/2609.00432
   category: technology
   subcategory: euv
   authors:
@@ -31868,7 +31867,7 @@ papers:
 - title: 'Topological Lithography via External Field: Creating Topological States
     Anywhere Beyond the Edge'
   date: 2026-09
-  url: https://arxiv.org/abs/2609.02670v1
+  url: https://arxiv.org/abs/2609.02670
   category: technology
   subcategory: euv
   authors:
@@ -32146,7 +32145,7 @@ papers:
 - title: 'Transient High-Harmonic Generation from Solids: From Spectroscopy and Control
     to Programmable Emission'
   date: 2026-09
-  url: https://arxiv.org/abs/2609.20085v1
+  url: https://arxiv.org/abs/2609.20085
   category: technology
   subcategory: euv
   authors:
@@ -34072,7 +34071,7 @@ papers:
 - title: Converting a superseded Raith electron beam pattern generator into an unattended
     Critical Dimension SEM
   date: 2026-10
-  url: https://arxiv.org/abs/2610.38203v1
+  url: https://arxiv.org/abs/2610.38203
   category: technology
   subcategory: euv
   authors:
@@ -34106,7 +34105,7 @@ papers:
 - title: Intrinsically Design-Rule-Compliant Nanophotonic Inverse Design via Learned
     Generative Manifolds
   date: 2026-02
-  url: https://arxiv.org/abs/2602.03142v2
+  url: https://arxiv.org/abs/2602.03142
   category: technology
   subcategory: euv
   authors:
@@ -34141,7 +34140,7 @@ papers:
 - title: Lithography-free, apodized thickness-shear LiNbO3 resonators for piezoelectric
     DC-DC power conversion
   date: 2026-10
-  url: https://arxiv.org/abs/2611.00889v1
+  url: https://arxiv.org/abs/2611.00889
   category: technology
   subcategory: euv
   authors:
@@ -34176,7 +34175,7 @@ papers:
 - title: Full-bandwidth, continuous, and grayscale 3D nanolithography via line-illumination
     temporal focusing of ultrafast lasers
   date: 2025-12
-  url: https://arxiv.org/abs/2512.22746v1
+  url: https://arxiv.org/abs/2512.22746
   category: technology
   subcategory: euv
   authors:
@@ -34214,7 +34213,7 @@ papers:
     and biomedicine.
 - title: Nanophotonic Extreme Ultraviolet Polarimeter
   date: 2026-10
-  url: https://arxiv.org/abs/2610.27705v1
+  url: https://arxiv.org/abs/2610.27705
   category: technology
   subcategory: euv
   authors:
@@ -34241,7 +34240,7 @@ papers:
 - title: 'Resonant dispersive wave emission: a route toward few-cycle, tunable strong-field
     drivers in the visible'
   date: 2026-10
-  url: https://arxiv.org/abs/2610.15108v1
+  url: https://arxiv.org/abs/2610.15108
   category: technology
   subcategory: euv
   authors:
@@ -34265,7 +34264,7 @@ papers:
     widespread applications in ultrafast spectroscopy.
 - title: Mueller Matrix Decomposition for a General Rotating Compensator Ellipsometer
   date: 2026-11
-  url: https://arxiv.org/abs/2611.05545v1
+  url: https://arxiv.org/abs/2611.05545
   category: technology
   subcategory: euv
   authors:
@@ -34278,20 +34277,20 @@ papers:
   code_url: ''
   project_url: ''
   abstract: This work develops a Mueller matrix decomposition that factors a nondepolarizing
-    Mueller matrix $M$ into three components $M = T_1 D T_2$, where the elements $D$,
-    which correspond to a diagonal Jones matrix, are separated from rotations and
-    circular diattenuation $T_1, T_2$. This decomposition is employed to calibrate
-    a prototype reflective rotating-compensator ellipsometer designed to operate using
-    extreme ultraviolet (EUV) radiation. This decomposition allows for the measurement
-    of the full Mueller matrix of a sample without full knowledge of the compensators
+    Mueller matrix M into three components M = T_1 D T_2, where the elements D, which
+    correspond to a diagonal Jones matrix, are separated from rotations and circular
+    diattenuation T_1, T_2. This decomposition is employed to calibrate a prototype
+    reflective rotating-compensator ellipsometer designed to operate using extreme
+    ultraviolet (EUV) radiation. This decomposition allows for the measurement of
+    the full Mueller matrix of a sample without full knowledge of the compensators
     or the source polarization, while allowing for significant diattenuation and retardance
     for the optics. A generalization of the decomposition is developed for depolarizing
     Mueller matrices, and the technique is tested on reflection data collected on
-    an Au mirror at $266$ nm.
+    an Au mirror at 266 nm.
 - title: Entanglement certification of attosecond light fields with photoelectron
     interferometry
   date: 2026-10
-  url: https://arxiv.org/abs/2610.31187v1
+  url: https://arxiv.org/abs/2610.31187
   category: technology
   subcategory: euv
   authors:
@@ -34300,11 +34299,11 @@ papers:
   code_url: ''
   project_url: ''
   abstract: The emergence of entangled quantum optical states in high-harmonic generation
-    raises a fundamental problem about its characterization, namely, \textit{how can
-    entanglement of extreme-ultraviolet radiation be certified for attosecond light
-    fields?} Here, we provide experimentally accessible separability tests, particularly
-    showing that attosecond photoelectron interferometry provides a direct solution
-    to this problem. This is achieved by a quantum optical treatment of mapping photoelectron
+    raises a fundamental problem about its characterization, namely, how can entanglement
+    of extreme-ultraviolet radiation be certified for attosecond light fields? Here,
+    we provide experimentally accessible separability tests, particularly showing
+    that attosecond photoelectron interferometry provides a direct solution to this
+    problem. This is achieved by a quantum optical treatment of mapping photoelectron
     interferometry to the measurement of optical correlation functions. This yields
     a negative-partial-transpose witness for infrared-XUV entanglement and a sufficient
     witness of genuine multipartite entanglement without auxiliary optical measurements.
@@ -34314,7 +34313,7 @@ papers:
     across a wide range of optical frequencies.
 - title: Bringing Dark States to Light after Frustrated Tunneling Ionization
   date: 2026-11
-  url: https://arxiv.org/abs/2611.07764v1
+  url: https://arxiv.org/abs/2611.07764
   category: technology
   subcategory: euv
   authors:
@@ -34342,7 +34341,7 @@ papers:
 - title: 'PRISM: Photonics-Informed Inverse Lithography for Manufacturable Inverse-Designed
     Photonic Integrated Circuits'
   date: 2026-02
-  url: https://arxiv.org/abs/2602.15762v2
+  url: https://arxiv.org/abs/2602.15762
   category: technology
   subcategory: euv
   authors:
@@ -34380,7 +34379,7 @@ papers:
 - title: Background-free Tracking of Ultrafast Hole and Electron Dynamics with XUV
     Transient Grating Spectroscopy
   date: 2026-02
-  url: https://arxiv.org/abs/2602.09565v1
+  url: https://arxiv.org/abs/2602.09565
   category: technology
   subcategory: euv
   authors:
@@ -34408,7 +34407,7 @@ papers:
     in a variation in reflectivity of around 0.5%.
 - title: Table-top all-attosecond transient absorption spectroscopy
   date: 2025-12
-  url: https://arxiv.org/abs/2512.09585v2
+  url: https://arxiv.org/abs/2512.09585
   category: technology
   subcategory: euv
   authors:
@@ -34438,7 +34437,7 @@ papers:
     potential for replication in numerous laboratories.
 - title: A precision apparatus for high harmonic spectroscopy in bulk solids
   date: 2025-12
-  url: https://arxiv.org/abs/2512.13311v1
+  url: https://arxiv.org/abs/2512.13311
   category: technology
   subcategory: euv
   authors:
@@ -34471,7 +34470,7 @@ papers:
 - title: Moderate-terahertz-induced plateau expansion of high-order harmonic generation
     to soft X-ray region
   date: 2026-01
-  url: https://arxiv.org/abs/2601.16747v2
+  url: https://arxiv.org/abs/2601.16747
   category: technology
   subcategory: euv
   authors:
@@ -34492,7 +34491,7 @@ papers:
     by classical trajectory analysis and Bohmian-based quantum dynamics. By mapping
     the plateau evolution versus THz strength, we show that even weak THz fields can
     extend the cutoff, producing a pronounced ``fish-fin'' structure whose prominent
-    rays saturate near $I_p + 8 U_p$. We trace this extension to long electron excursions
+    rays saturate near I_p + 8 U_p. We trace this extension to long electron excursions
     spanning several optical cycles before recombination, and provide a fully consistent
     explanation using both classical analysis and Bohmian trajectories flow. Our findings
     reveal that this cutoff-extension mechanism is remarkably robust, persisting across
@@ -34503,7 +34502,7 @@ papers:
     real time.
 - title: Burst Intensification by Singularity Emitting Radiation in Laser Plasma
   date: 2026-01
-  url: https://arxiv.org/abs/2601.05468v1
+  url: https://arxiv.org/abs/2601.05468
   category: technology
   subcategory: euv
   authors:
@@ -34536,7 +34535,7 @@ papers:
 - title: Experimental realization of Energy modulation of high-order R-TEM laser modes
     in Radially polarized cylindrical vector beam
   date: 2025-12
-  url: https://arxiv.org/abs/2512.20995v1
+  url: https://arxiv.org/abs/2512.20995
   category: technology
   subcategory: euv
   authors:
@@ -34557,7 +34556,7 @@ papers:
     lithography, and near-field optical data storage.
 - title: Extrinsic Limitations of Stealthy Hyperuniform devices
   date: 2026-02
-  url: https://arxiv.org/abs/2602.02637v2
+  url: https://arxiv.org/abs/2602.02637
   category: technology
   subcategory: euv
   authors:
@@ -34584,7 +34583,7 @@ papers:
 - title: Deterministic exciton confinement in 2D semiconductors via local dielectric
     engineering for scalable quantum light sources
   date: 2025-12
-  url: https://arxiv.org/abs/2512.20208v1
+  url: https://arxiv.org/abs/2512.20208
   category: technology
   subcategory: euv
   authors:
@@ -34609,7 +34608,7 @@ papers:
     paving the way for next-generation quantum optoelectronic devices.
 - title: Optical imaging with only the evanescent fields and without diffraction
   date: 2026-10
-  url: https://arxiv.org/abs/2610.33720v1
+  url: https://arxiv.org/abs/2610.33720
   category: technology
   subcategory: euv
   authors:
@@ -34634,7 +34633,7 @@ papers:
 - title: Polarization Dependent Enhancement of Magnetic Dipolar Emission with Silicon
     Nanodimers
   date: 2025-12
-  url: https://arxiv.org/abs/2512.08546v1
+  url: https://arxiv.org/abs/2512.08546
   category: technology
   subcategory: euv
   authors:
@@ -34662,7 +34661,7 @@ papers:
     interactions as a novel degree of freedom.
 - title: A wafer-scale ultrasensitive programmable chiroptical sensor
   date: 2026-01
-  url: https://arxiv.org/abs/2601.11774v1
+  url: https://arxiv.org/abs/2601.11774
   category: technology
   subcategory: euv
   authors:
@@ -34685,17 +34684,17 @@ papers:
     that are macroscopically assembled by alignment and rotational stacking, yielding
     large ultraviolet circular dichroism (CD). We resolve molecule concentration and
     handedness in a single device without lithography, hotspot delivery, or differential
-    protocols, achieving sub-$μ$M sensitivity for CD-silent glucose and chiral amino
-    acids enabled by $&gt;10^5\,\mathrm{M^{-1}}$ adsorption constants. We validate
-    adsorption using molecular dynamics simulations, reproduce experimental results
-    using chiral transfer matrix simulations, and realize sensor programmability by
-    tuning the PCM layer. This platform enables cost-effective in-situ enantiomer
-    monitoring in aqueous environments.
-- title: Different Rise Times of Atomic Br M$_{4,5}$ 3d$_{3/2,5/2}$ Core Level Absorptions
-    during Br$_{2}$ C $^{1}Π_{u}$ $1_{u}$ State Dissociation via Extreme Ultraviolet
-    Transient Absorption Spectroscopy
+    protocols, achieving sub-μM sensitivity for CD-silent glucose and chiral amino
+    acids enabled by &gt;10^5\,M^{-1} adsorption constants. We validate adsorption
+    using molecular dynamics simulations, reproduce experimental results using chiral
+    transfer matrix simulations, and realize sensor programmability by tuning the
+    PCM layer. This platform enables cost-effective in-situ enantiomer monitoring
+    in aqueous environments.
+- title: Different Rise Times of Atomic Br M_{4,5} 3d_{3/2,5/2} Core Level Absorptions
+    during Br_{2} C ^{1}Π_{u} 1_{u} State Dissociation via Extreme Ultraviolet Transient
+    Absorption Spectroscopy
   date: 2025-11
-  url: https://arxiv.org/abs/2511.21165v1
+  url: https://arxiv.org/abs/2511.21165
   category: technology
   subcategory: euv
   authors:
@@ -34706,33 +34705,33 @@ papers:
   venue: ''
   code_url: ''
   project_url: ''
-  abstract: The reported ''dissociation times'' for the Br$_{2}$ C ($^{1}Π_{u}$ $1_{u}$)
+  abstract: The reported ''dissociation times'' for the Br_{2} C (^{1}Π_{u} 1_{u})
     state by various measurement methods differ widely across the literature (30 to
     340 fs). We consider this issue by investigating attosecond extreme ultraviolet
-    (XUV) transient absorption spectroscopy at the Br M4,5 3d$_{3/2,5/2}$ edges (66
+    (XUV) transient absorption spectroscopy at the Br M4,5 3d_{3/2,5/2} edges (66
     to 80 eV), tracking core-to-valence (3d to 4p) and core-to-Rydberg (3d to ns,
-    np, n $\geq$ 5) transitions from the molecular to atomic limit. The progress of
+    np, n \geq 5) transitions from the molecular to atomic limit. The progress of
     dissociation can be ascertained by the buildup of the atomic absorption in time.
-    Notably, the measured rise times of the 3d$_{3/2,5/2}$ to 4p transitions depend
-    on the probed core level final state, 38 $\pm$ 1 and 20 $\pm$ 5 fs for $^{2}$D$_{5/2}$
-    and $^{2}$D$_{3/2}$ at 64.31 and 65.34 eV, respectively. Simulations by the nuclear
+    Notably, the measured rise times of the 3d_{3/2,5/2} to 4p transitions depend
+    on the probed core level final state, 38 \pm 1 and 20 \pm 5 fs for ^{2}D_{5/2}
+    and ^{2}D_{3/2} at 64.31 and 65.34 eV, respectively. Simulations by the nuclear
     time-dependent Schrödinger equation reproduce the rise-time difference of the
     3d to 4p transitions, and the theory suggests several important factors. One is
     the transition dipole moments of each probe transition have different molecular
-    and atomic values for $^{2}$D$_{5/2}$ versus $^{2}$D$_{3/2}$ that depend on the
-    bond length. The other is the merger of multiple molecular absorptions into the
-    same atomic absorption, creating multiple timescales even for a single probe transition.
-    Unfortunately, the core-to-Rydberg absorptions did not allow accurate atomic Br
-    buildup times to be extracted due to spectral overlaps with ground state bleaching,
-    otherwise an even more comprehensive picture of the role of the probe state transition
-    would be possible. This work shows that the measured probe signals accurately
-    contain the dissociative wavepacket dynamics but also reveal how the specific
-    probe transition affects the apparent progress toward dissociation with bond length.
-    Such potential probe-transition-dependent effects need to be considered when interpreting
-    measured signals and their timescales.
+    and atomic values for ^{2}D_{5/2} versus ^{2}D_{3/2} that depend on the bond length.
+    The other is the merger of multiple molecular absorptions into the same atomic
+    absorption, creating multiple timescales even for a single probe transition. Unfortunately,
+    the core-to-Rydberg absorptions did not allow accurate atomic Br buildup times
+    to be extracted due to spectral overlaps with ground state bleaching, otherwise
+    an even more comprehensive picture of the role of the probe state transition would
+    be possible. This work shows that the measured probe signals accurately contain
+    the dissociative wavepacket dynamics but also reveal how the specific probe transition
+    affects the apparent progress toward dissociation with bond length. Such potential
+    probe-transition-dependent effects need to be considered when interpreting measured
+    signals and their timescales.
 - title: Variable dose slicer for refractive index engineering in two-photon polymerization
   date: 2026-02
-  url: https://arxiv.org/abs/2602.12111v1
+  url: https://arxiv.org/abs/2602.12111
   category: technology
   subcategory: euv
   authors:
@@ -34761,7 +34760,7 @@ papers:
     point-wise dose control.'
 - title: Circuit-free cardiovascular monitoring via skin-interfaced nanophotonics
   date: 2025-12
-  url: https://arxiv.org/abs/2512.24820v2
+  url: https://arxiv.org/abs/2512.24820
   category: technology
   subcategory: nanoimprint
   authors:
@@ -34784,8 +34783,8 @@ papers:
     it in colour-mixing optical simulations. In uniaxial cyclic loading tests, 2%
     strain produces a 9% RGB-intensity modulation, stable over 1000 cycles. Further,
     3D structuring improves adhesive shear strength by 65% on skin over flat PDMS.
-    Hand-held smartphone recordings in humans ($n=13$) resolve sub-beat hemodynamics
-    in agreement with clinical reference (per-beat waveform $ρ=0.94 \pm 0.03$), exceeding
+    Hand-held smartphone recordings in humans (n=13) resolve sub-beat hemodynamics
+    in agreement with clinical reference (per-beat waveform ρ=0.94 \pm 0.03), exceeding
     established non-invasive techniques such as active reflectance photoplethysmography
     (PPG), imaging PPG, and piezoelectric pulse-force sensors in simultaneous recordings.
     Importantly, mechanical transduction at the elastomer--air interface presents
@@ -35296,10 +35295,10 @@ papers:
     total-cost-of-ownership model covering four platforms and five device layers,
     a Monte Carlo yield-risk simulation (N = 10,000 draws per cell, seed 20261022),
     and adoption-stage panel econometrics on a firm-platform-year panel (N = 243,
-    G = 9). At central inputs, a single imprint pass costs $54.73, against $37.24
-    for DUV immersion, $104.22 for Low-NA EUV, and $172.50 for High-NA EUV. Once yield
-    is included, nanoimprint is the low-cost platform in three-dimensional NAND ($312.10
-    per good wafer vs. $585.50 for DUV immersion and $454.63 for Low-NA EUV, winning
+    G = 9). At central inputs, a single imprint pass costs 54.73, against 37.24 for
+    DUV immersion, 104.22 for Low-NA EUV, and 172.50 for High-NA EUV. Once yield is
+    included, nanoimprint is the low-cost platform in three-dimensional NAND (312.10
+    per good wafer vs. 585.50 for DUV immersion and $454.63 for Low-NA EUV, winning
     in 76.99% of draws), back-end damascene, and photonics; it is marginal in advanced
     DRAM and uncompetitive in leading-edge logic. Defect density and template life,
     not tool price, govern the result. Adoption stage tracks accumulated knowledge
@@ -36400,9 +36399,9 @@ papers:
     alignment models during high order corrections per exposure (HOCPE) in BS EUV
     lithography. We demonstrated the overview of the capability of different alignment
     model and its density, metrology density and time, and the achievable overlay
-    (as low as$<4 \ \text{nm}$) with the associated trade-off. Altogether, we exhibited
-    the controllability of BS overlay corrections and feasibility to aid the process
-    to be prepared and possibly ported to HVM.
+    (as low as<4 \ nm) with the associated trade-off. Altogether, we exhibited the
+    controllability of BS overlay corrections and feasibility to aid the process to
+    be prepared and possibly ported to HVM.
   venue: IEEE Electronic Components and Technology Conference (ECTC)
 - title: A novel wavefront modulation approach in the extreme ultraviolet
   date: 2024-10
@@ -36656,8 +36655,8 @@ papers:
     target design, geometry, and laser parameters. Meanwhile, emerging demands for
     beyond EUV (BEUV) light sources for next-generation lithography have led to consideration
     of several targets that provide strong emissions in the shorter wavelength spectral
-    regime$(\leq 7 ~\text{nm})$. One potential target for a BEUV light source is Gd,
-    which emits a strong unresolved transition array (UTA) band around 6.7 nm. Developing
+    regime(\leq 7 ~nm). One potential target for a BEUV light source is Gd, which
+    emits a strong unresolved transition array (UTA) band around 6.7 nm. Developing
     BEUV LPP light sources presents many challenges, including achieving efficient
     laser coupling to produce high CE within a narrow spectral band, addressing opacity
     issues, and mitigating debris. Previous studies have shown promising results when
@@ -37929,8 +37928,8 @@ papers:
     variations of the effective RI of the guide mode and the grating period will cause
     the resonant wavelength shifts under the change of external parameters. Through
     experimental verification, a RI sensitivity of 59.29 nm/RIU and a pressure sensitivity
-    of 0.89 nm/MPa, a copper ion concentration detection sensitivity of 3.40 pm/$\mu
-    $M are achieved, respectively. Furthermore, the chip sensing function is realized,
+    of 0.89 nm/MPa, a copper ion concentration detection sensitivity of 3.40 pm/\mu
+    M are achieved, respectively. Furthermore, the chip sensing function is realized,
     and each arrayed sensing unit is interrogated through optical fiber scanning.
     This kind of optical fiber-coupled waveguide grating chip sensor can not only
     realize array sensing but also measure various physical and chemical parameters.
@@ -39164,13 +39163,13 @@ papers:
     across pitch-dependent unit-cell sizes, and is augmented with periodic positional
     encodings and an explicit normalized pitch-conditioning input to accommodate variable
     periodic domains. On the validation set, the surrogate achieves low prediction
-    error$(\mathbf{L 1}=1.651 \times 10^{-3}\ \text{and MSE} =3.57 \times 10^{-4})$and
-    remains fully differentiable, enabling gradient-based OPC through backpropagation.
-    Across the OPC benchmarks, the mean IoU between the printed resist and the target
-    increases from 0.548 to 0.988, indicating consistent correction of both under-and
-    over-printing across feature scales. RCWA-based device-level evaluation further
-    confirms that OPC-corrected patterns reduce transmission and phase deviations
-    over 400-650 nm, improving agreement with the intended optical responses.
+    error(L 1=1.651 \times 10^{-3}\ and MSE =3.57 \times 10^{-4})and remains fully
+    differentiable, enabling gradient-based OPC through backpropagation. Across the
+    OPC benchmarks, the mean IoU between the printed resist and the target increases
+    from 0.548 to 0.988, indicating consistent correction of both under-and over-printing
+    across feature scales. RCWA-based device-level evaluation further confirms that
+    OPC-corrected patterns reduce transmission and phase deviations over 400-650 nm,
+    improving agreement with the intended optical responses.
   venue: International Symposium of Electronics Design Automation (ISEDA)
 - title: 'VPEvolve: A Self-Evolving Virtual Process Engineer for Computational Lithography'
   date: 2026-09
@@ -39479,7 +39478,7 @@ papers:
   authors:
   - Yoko Hasebe
   abstract: '【日本語】 北朝鮮・豊渓里(プンゲリ)核実験場における反復的な地下核実験が、約114〜140 km離れた白頭山(長白山)のマグマシステムに及ぼす力学的トリガー効果と、それに起因する大規模噴火が韓国・京畿道半導体メガクラスターおよびグローバルな先端AI・デジタル経済インフラに与えるシステミック・リスクを包括的に検証した学術論文です。
-    2026年9月17日付の米科学誌『Science』に掲載された最新解析(2017年第6回核実験以降に約1,400回の地震スウォームが継続・増加)を踏まえ、万塔山の空洞崩落(閉鎖型クラック)による地殻応力の不可逆的再配分と、非均質地殻媒体におけるクーロン破壊応力($\Delta\text{CFS}$)の局所集中メカニズムを定式化しました。さらに、動的歪み波に伴う整流拡散(Rectified
+    2026年9月17日付の米科学誌『Science』に掲載された最新解析(2017年第6回核実験以降に約1,400回の地震スウォームが継続・増加)を踏まえ、万塔山の空洞崩落(閉鎖型クラック)による地殻応力の不可逆的再配分と、非均質地殻媒体におけるクーロン破壊応力(\DeltaCFS)の局所集中メカニズムを定式化しました。さらに、動的歪み波に伴う整流拡散(Rectified
     Diffusion)が白頭山の多層マグマ溜まり(深部・浅部・最浅部コメンダイト質)の過剰圧力を0.4〜4.0 MPa上昇させ、自然界の蓄積タイムスケールを人為的に前倒しするリスクを地球物理学的に実証しています。
     後半では、10世紀千年大噴火(VEI 6〜7)級の噴火が発生した場合の大気拡散モデル(HYSPLIT/FALL3D)に基づき、24時間以内の京畿道降灰が引き起こす物理層の連鎖崩壊を解明:
     送電網がいしフラッシュオーバーによる15 GW級広域ブラックアウト 八堂ダム水源の濁度悪化とイオン交換樹脂ファウリングによる日量150万トンの超純水(UPW)供給途絶
@@ -39496,21 +39495,21 @@ papers:
     stress redistribution associated with Mount Mantap''s cavity implosion and "Tired
     Mountain Syndrome." Utilizing heterogeneous finite-element crustal modeling, we
     demonstrate that dynamic strain waves and localized Coulomb failure stress changes
-    ($\Delta\text{CFS} > 10\text{ bar}$) induce rectified diffusion within the gas-saturated
-    commedite magma reservoir (depth 2–3.5 km), generating overpressures of 0.4–4.0
-    MPa that significantly accelerate natural eruption timescales. Atmospheric dispersion
-    simulations (FALL3D / HYSPLIT) indicate that a VEI 6–7 recurrence would blanket
-    the Gyeonggi semiconductor corridor (Pyeongtaek, Hwaseong, Icheon, Yongin) within
-    24 hours. The resulting multi-hazard collapse encompasses: Widespread insulator
-    flashovers on KEPCO’s 345kV/765kV grid triggering a 15 GW electrical blackout;
-    Paldang Dam turbidity spikes causing irreversible silica/iron fouling of ion-exchange
-    resins and cutting off 1.5 million tons/day of Ultrapure Water (UPW); Collapse
-    of cleanroom positive pressure via HEPA filter clogging; Bragg reflectivity degradation
-    of Mo/Si multilayer mirrors in ASML EUV lithography systems, causing stochastic
-    defects and Gate-All-Around (GAA) nanosheet failures. With Samsung and SK Hynix
-    supplying over 90% of global HBM3E/HBM4 and 70% of DRAM, supply disruptions would
-    halt global AI accelerator deployments for months to years, while colocation datacenter
-    shutdowns and submarine cable landing station outages sever regional communications—rendering
+    (\DeltaCFS > 10 bar) induce rectified diffusion within the gas-saturated commedite
+    magma reservoir (depth 2–3.5 km), generating overpressures of 0.4–4.0 MPa that
+    significantly accelerate natural eruption timescales. Atmospheric dispersion simulations
+    (FALL3D / HYSPLIT) indicate that a VEI 6–7 recurrence would blanket the Gyeonggi
+    semiconductor corridor (Pyeongtaek, Hwaseong, Icheon, Yongin) within 24 hours.
+    The resulting multi-hazard collapse encompasses: Widespread insulator flashovers
+    on KEPCO’s 345kV/765kV grid triggering a 15 GW electrical blackout; Paldang Dam
+    turbidity spikes causing irreversible silica/iron fouling of ion-exchange resins
+    and cutting off 1.5 million tons/day of Ultrapure Water (UPW); Collapse of cleanroom
+    positive pressure via HEPA filter clogging; Bragg reflectivity degradation of
+    Mo/Si multilayer mirrors in ASML EUV lithography systems, causing stochastic defects
+    and Gate-All-Around (GAA) nanosheet failures. With Samsung and SK Hynix supplying
+    over 90% of global HBM3E/HBM4 and 70% of DRAM, supply disruptions would halt global
+    AI accelerator deployments for months to years, while colocation datacenter shutdowns
+    and submarine cable landing station outages sever regional communications—rendering
     logical multi-region BCP failover ineffective against physical-layer common-cause
     failure. ======================================================================
     STRICT NOTICE REGARDING INTELLECTUAL PROPERTY, COMMERCIAL LICENSING, AND PROHIBITION
@@ -39795,7 +39794,7 @@ papers:
   authors:
   - Zachary Jacobs
   abstract: 'The global semiconductor industry is projected to grow exponentially
-    from $775 billion to $1.6 trillion by 2030 which has motivated companies to find
+    from 775 billion to 1.6 trillion by 2030 which has motivated companies to find
     more efficient ways to manufacture semiconductors by reducing costs or reducing
     transistor sizes as proposed by Moore''s Law.Once DUV lithography hit its cap
     at 32 nm node sizes with immersion lithography, a new lithographic technique needed
@@ -41053,12 +41052,12 @@ papers:
   - Dmitry A. Bulakh
   abstract: 'Line edge roughness (LER) and line width roughness (LWR) quantify random
     deviations of lithographically-defined line features from their ideal shapes,
-    and are critical metrics for sub- $\mathbf{1 0 ~ n m}$ manufacturing. In recent
-    years, models have evolved from simple root-mean-square measures to fractal/stochastic
-    descriptions incorporating three parameters: roughness amplitude $(\sigma)$, correlation
-    length $(\xi)$, and roughness exponent ($\alpha$). These models capture spatial
-    variations across scales and link geometric roughness to device behavior. Advanced
-    tools such as virtual fabrication now simulate 3D process flows including roughness
+    and are critical metrics for sub- 1 0 ~ n m manufacturing. In recent years, models
+    have evolved from simple root-mean-square measures to fractal/stochastic descriptions
+    incorporating three parameters: roughness amplitude (\sigma), correlation length
+    (\xi), and roughness exponent (\alpha). These models capture spatial variations
+    across scales and link geometric roughness to device behavior. Advanced tools
+    such as virtual fabrication now simulate 3D process flows including roughness
     evolution, enabling “virtual metrology” and design-of-experiments to optimize
     processes without costly wafer tests. In parallel, metrology has progressed: unbiased
     measurement methods are being developed to remove SEM noise bias, and new 3D techniques
@@ -41203,7 +41202,7 @@ papers:
     Ti) by being nondestructive with greater depth sensitivity for a possible 3-D
     tomographic reconstruction. In the presence of a certain structure below the surface,
     there is a resultant effective change in local stiffness and, thus, contact resonance
-    (usually in megahertz for hard semiconductors and a $40N/m$ nominal probe stiffness).
+    (usually in megahertz for hard semiconductors and a 40N/m nominal probe stiffness).
     In a single frequency excitation scheme, the probe is actuated around the contact
     resonance frequency of the tip in contact with the sample. Upon deflection, there
     is a change in contact resonance of the tip. This change can be attributed as
@@ -43877,20 +43876,19 @@ papers:
     structural stability boundaries. Key Industrial Innovations (ME-4.5-Ind): Rather
     than demanding capital-intensive hardware re-engineering, the framework translates
     theoretical tensor invariants into real-time operational firmware and computational
-    microcode modules: EUV Sub-2nm Lithography (${\mathbf{\Delta}_{\text{EUV}}}$):
-    Utilizes Ricci curvature-driven laser pulse modulation to achieve a 34.2% reduction
-    in Critical Dimension (CD) variation and a 28% decrease in Line-Edge Roughness
-    (LER). AI Silicon Accelerators (${\mathbf{\Delta}_{\text{buff}}}$): Deploys anisotropic
-    diffusion pre-fetching to mitigate Von Neumann memory walls, cutting memory stall
-    cycles by 41.5% and raising FLOPS utilization from 52% to 83% during 70B+ LLM
-    inference. Tokamak Fusion Plasma Control: Forecasts Magnetohydrodynamic (MHD)
-    tear instabilities 15–20 ms in advance, pre-actuating magnetic coils to suppress
-    disruptions within 1.2 ms and extending steady-state plasma pulse stability by
-    3.8x. Mathematical & Structural Rigor: The monograph details strict boundary conditions,
-    covariant derivative formulations ($\nabla_{\alpha}$), anisotropic coupling tensors
-    ($D^{\alpha\beta}_{\mu\nu}$), characteristic relaxation lifetimes ($\tau_c$),
-    and internal entropy generation constraints ($\mathcal{S}_{\mu\nu}$) satisfying
-    the Generalized Second Law of Thermodynamics.'
+    microcode modules: EUV Sub-2nm Lithography ({\Delta_{EUV}}): Utilizes Ricci curvature-driven
+    laser pulse modulation to achieve a 34.2% reduction in Critical Dimension (CD)
+    variation and a 28% decrease in Line-Edge Roughness (LER). AI Silicon Accelerators
+    ({\Delta_{buff}}): Deploys anisotropic diffusion pre-fetching to mitigate Von
+    Neumann memory walls, cutting memory stall cycles by 41.5% and raising FLOPS utilization
+    from 52% to 83% during 70B+ LLM inference. Tokamak Fusion Plasma Control: Forecasts
+    Magnetohydrodynamic (MHD) tear instabilities 15–20 ms in advance, pre-actuating
+    magnetic coils to suppress disruptions within 1.2 ms and extending steady-state
+    plasma pulse stability by 3.8x. Mathematical & Structural Rigor: The monograph
+    details strict boundary conditions, covariant derivative formulations (\nabla_{\alpha}),
+    anisotropic coupling tensors (D^{\alpha\beta}_{\mu\nu}), characteristic relaxation
+    lifetimes (\tau_c), and internal entropy generation constraints (\mathcal{S}_{\mu\nu})
+    satisfying the Generalized Second Law of Thermodynamics.'
   venue: Zenodo (CERN European Organization for Nuclear Research)
 - title: Interlayer 3D-EPE analysis using contour distance from design with high landing
     energy SEM imaging on advanced logic devices
@@ -44031,11 +44029,11 @@ papers:
     all semiconductor manufacturing equipment —from advanced lithography scanners
     to commodity assembly tools and flat-panel-display machinery —and does not distinguish
     controlled from unrestricted technologies. Combined exports from Japan, the Netherlands,
-    and the United States to China under HS 8486 rose from $17.2 billion in 2022 to
-    $28.6 billion in 2024 —an increase of 66%. This aggregate growth, however, cannot
+    and the United States to China under HS 8486 rose from 17.2 billion in 2022 to
+    28.6 billion in 2024 —an increase of 66%. This aggregate growth, however, cannot
     be interpreted as evidence that controls failed to restrict advanced-technology
     access. The aggregate conceals a sharp divergence: U.S. exports fell 39% from
-    their 2021 peak to $4.2 billion in 2024, while Dutch exports surged 322% to $10.1
+    their 2021 peak to 4.2 billion in 2024, while Dutch exports surged 322% to 10.1
     billion, driven by ASML''s pre-restriction order fulfillment and continued sales
     of non-restricted equipment. Japan''s exports, the largest component, rose to
     $14.4 billion in 2024. The HS 8486 category, which lumps together advanced lithography
@@ -44542,7 +44540,7 @@ papers:
 - title: Nanostructuring Semiconductor Surfaces Using Self-Assembled Metal Nanoparticles
     for Optoelectronic Applications
   date: 2026-11
-  url: https://arxiv.org/abs/2611.14292v1
+  url: https://arxiv.org/abs/2611.14292
   category: technology
   subcategory: euv
   authors:
@@ -44576,7 +44574,7 @@ papers:
 - title: Additively manufactured ceramic platforms for miniaturized optical frequency
     references and robust atomic sensor systems
   date: 2026-11
-  url: https://arxiv.org/abs/2611.13800v1
+  url: https://arxiv.org/abs/2611.13800
   category: technology
   subcategory: euv
   authors:
@@ -44599,18 +44597,18 @@ papers:
     system-level demonstrator, we present a micro-integrated optical frequency reference
     based on Doppler-free spectroscopy of the rubidium D2 line, integrated within
     a 6 mL Al2O3 module. A laser stabilized to the reference reaches a fractional
-    frequency instability of $3\times10^{-12}$ at 1 s. We extend the platform to a
-    compact optically pumped magnetometer, exploiting the magnetic cleanliness and
-    tailored thermal properties of high-purity ceramics for a 7 mL sensor head with
-    picotesla sensitivity aimed at space-borne biomagnetometry, and to a micro-integrated
-    optical dipole trap with active MEMS-mirror beam steering for cold-atom manipulation.
+    frequency instability of 3\times10^{-12} at 1 s. We extend the platform to a compact
+    optically pumped magnetometer, exploiting the magnetic cleanliness and tailored
+    thermal properties of high-purity ceramics for a 7 mL sensor head with picotesla
+    sensitivity aimed at space-borne biomagnetometry, and to a micro-integrated optical
+    dipole trap with active MEMS-mirror beam steering for cold-atom manipulation.
     Together, these demonstrators show that ceramic additive manufacturing and optical
     micro-integration form a versatile, robust platform for compact atomic sensor
     systems in field and space applications.'
 - title: Physics-informed Bayesian optimization of high-order harmonic generation
     in gases
   date: 2026-11
-  url: https://arxiv.org/abs/2611.14119v1
+  url: https://arxiv.org/abs/2611.14119
   category: technology
   subcategory: euv
   authors:
@@ -44644,7 +44642,7 @@ papers:
     landscapes, extending its capabilities beyond locating individual optima.
 - title: Optical Representation Neural Networks Enabled by Weakly Supervised Learning
   date: 2026-11
-  url: https://arxiv.org/abs/2611.18045v1
+  url: https://arxiv.org/abs/2611.18045
   category: technology
   subcategory: euv
   authors:
@@ -44678,7 +44676,7 @@ papers:
 - title: BIC-Engineered Silicon Nitride Microring Resonators Enabled by an Etch-Free
     Laser-Writing Approach
   date: 2026-11
-  url: https://arxiv.org/abs/2611.06167v1
+  url: https://arxiv.org/abs/2611.06167
   category: technology
   subcategory: euv
   authors:
@@ -44712,7 +44710,7 @@ papers:
     materials is ongoing.
 - title: Unified design of short mode-evolution couplers
   date: 2026-11
-  url: https://arxiv.org/abs/2611.07729v1
+  url: https://arxiv.org/abs/2611.07729
   category: technology
   subcategory: euv
   authors:
@@ -44730,14 +44728,14 @@ papers:
     two functions only: the coupling strength, set by the spacing, and an effective
     detuning, set by the width difference and the axis curvature. The gauge, bent,
     and mixed realizations of a CD coupler are therefore the same device and have
-    the same bandwidth. The bandwidth is set by the angle $χ$ between the light and
-    the field that steers it on the Bloch sphere, integrated along the device as $\int\sin^2χdz$,
+    the same bandwidth. The bandwidth is set by the angle χ between the light and
+    the field that steers it on the Bloch sphere, integrated along the device as \int\sin^2χdz,
     and for a CD coupler this integral is set by the reference alone. This leads to
     a lithography-aware design rule: make the reference as adiabatic as the minimum
     gap allows, by narrowing its spacing at the anticrossing, and let exact CD suppress
     the remaining nonadiabatic coupling. In beam propagation method (BPM) simulations
     on a polymer platform, a 500\um{} coupler designed this way, without numerical
-    optimization, maintains ${&gt;}99\%$ transfer over 274~nm at a minimum edge gap
+    optimization, maintains {&gt;}99\% transfer over 274~nm at a minimum edge gap
     of 1.05\um, compared with 150~nm for the CD coupler of a fixed-spacing reference
     at nearly the same gap. Particle swarm optimization of the geometry with BPM in
     the loop does not exceed the design rule. Three-dimensional BPM of the BCB channel
@@ -44745,7 +44743,7 @@ papers:
 - title: 'TARANG: an open-source, cost-controlled design workflow for silicon nitride
     microcomb chips'
   date: 2026-11
-  url: https://arxiv.org/abs/2611.16469v1
+  url: https://arxiv.org/abs/2611.16469
   category: technology
   subcategory: euv
   authors:
@@ -44767,18 +44765,18 @@ papers:
     that snapping the grid onto the core''s faces, a common way to steady dispersion
     calculations, leaves the field samples on the faces to floating-point rounding,
     and that averaging solves with the grid just inside and just outside the faces
-    makes the group-velocity dispersion $D$ independent of the computer and steady
-    to about 1 ps/(nm km) from mesh to mesh. Two complete air-clad designs are presented,
-    at 1550 nm ($700\times1000$ nm core, $D = 372.9 \pm 0.6$ ps/(nm km)) and at 780
-    nm ($350\times500$ nm, $D = 196.4 \pm 0.9$ ps/(nm km)), each with a 200 GHz ring,
-    critical and over-coupled gaps, grating couplers, and a fibre-to-fibre budget.
-    The predicted dispersion agrees with two measured devices from the literature
-    to within 1 and 4%, and an independent Lugiato-Lefever solver forms stable single
-    solitons from the exported parameters of both designs, which are ready for fabrication.'
+    makes the group-velocity dispersion D independent of the computer and steady to
+    about 1 ps/(nm km) from mesh to mesh. Two complete air-clad designs are presented,
+    at 1550 nm (700\times1000 nm core, D = 372.9 \pm 0.6 ps/(nm km)) and at 780 nm
+    (350\times500 nm, D = 196.4 \pm 0.9 ps/(nm km)), each with a 200 GHz ring, critical
+    and over-coupled gaps, grating couplers, and a fibre-to-fibre budget. The predicted
+    dispersion agrees with two measured devices from the literature to within 1 and
+    4%, and an independent Lugiato-Lefever solver forms stable single solitons from
+    the exported parameters of both designs, which are ready for fabrication.'
 - title: Bright and Uniform Silicon Carbide Nanophotonic Arrays for Scalable Nanoscale
     Quantum Sensing
   date: 2026-11
-  url: https://arxiv.org/abs/2611.16252v1
+  url: https://arxiv.org/abs/2611.16252
   category: technology
   subcategory: multi-patterning
   authors:
@@ -44798,7 +44796,7 @@ papers:
     SiC quantum nanophotonic arrays. By combining a self-aligned fabrication process
     with localized oxygen ion implantation, we deterministically position PL5 and
     PL6 centers at the exact center of 4H-SiC nanopillars. This architecture yields
-    record-high photon count rates of $\sim$1 Mcps (PL5) and $\sim$2 Mcps (PL6), establishing
+    record-high photon count rates of \sim1 Mcps (PL5) and \sim2 Mcps (PL6), establishing
     a new benchmark for SiC color centers while maintaining near-identical brightness
     across the array. Furthermore, we apply these devices to nuclear magnetic resonance
     (NMR), successfully demonstrating external nanoscale nuclear-spin detection. These
@@ -46994,7 +46992,7 @@ papers:
 - title: 'Wafer-Scale Route to Quantum-Sensitive Graphene: Making Every CVD Graphene
     Surface an Ultrasensitive Quantum Sensor Without Cleaning or Nanostructuring'
   date: 2026-11
-  url: https://arxiv.org/abs/2611.36273v1
+  url: https://arxiv.org/abs/2611.36273
   category: materials
   subcategory: general
   authors:
@@ -47015,13 +47013,13 @@ papers:
     temperatures, so any CVD graphene surface carrying typical residue can host such
     islands. In hourglass-shaped devices, these islands show well-defined Coulomb
     blockade, pseudomagnetic confinement from strain-induced hopping asymmetry, quantized
-    charge-relaxation resistance near $h/2e^2$, and discrete capacitance steps. Coherent
-    transport persists to room temperature, with coherence times up to 50 $μ$s. We
-    further demonstrate reversible, catalyst-free hydrogen detection to 20 $\pm$ 4
-    ppb in dry air via RF resonance shifts, matching platinum-group-metal sensitivity
-    with no catalyst, improving on prior catalyst-free graphene sensors by three orders
-    of magnitude. Since the mechanism depends only on residue thickness and a mild
-    anneal step common to graphene processing, we propose this as a route to quantum-sensitive
+    charge-relaxation resistance near h/2e^2, and discrete capacitance steps. Coherent
+    transport persists to room temperature, with coherence times up to 50 μs. We further
+    demonstrate reversible, catalyst-free hydrogen detection to 20 \pm 4 ppb in dry
+    air via RF resonance shifts, matching platinum-group-metal sensitivity with no
+    catalyst, improving on prior catalyst-free graphene sensors by three orders of
+    magnitude. Since the mechanism depends only on residue thickness and a mild anneal
+    step common to graphene processing, we propose this as a route to quantum-sensitive
     graphene: contamination need not be removed but can serve as a built-in resource
     turning any CVD graphene surface into a room-temperature quantum sensor without
     added nanofabrication.'

@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "total_papers": 1589,
+    "total_papers": 1658,
     "generated_date": "2026-11",
     "taxonomy": {
       "categories": 7,
@@ -11,65 +11,69 @@
       "empty_cells": 19
     },
     "analysis_window": {
-      "last_12m_start": "2025-11"
+      "last_12m_start": "2025-12"
     }
   },
   "by_category": {
-    "equipment": 58,
-    "geopolitics": 25,
-    "manufacturing": 263,
+    "equipment": 62,
+    "geopolitics": 27,
+    "manufacturing": 277,
     "market": 1,
-    "materials": 259,
-    "survey": 63,
-    "technology": 920
+    "materials": 268,
+    "survey": 71,
+    "technology": 952
   },
   "by_subcategory": {
-    "china": 11,
-    "duv": 15,
-    "euv": 892,
-    "general": 379,
-    "high-na": 11,
-    "multi-patterning": 23,
-    "nanoimprint": 258
+    "china": 14,
+    "duv": 17,
+    "euv": 925,
+    "general": 400,
+    "high-na": 13,
+    "multi-patterning": 25,
+    "nanoimprint": 264
   },
   "by_year": {
     "1996": 2,
-    "2002": 2,
+    "2002": 4,
     "2005": 1,
     "2006": 2,
     "2007": 2,
+    "2009": 1,
     "2010": 1,
-    "2015": 3,
+    "2012": 1,
+    "2015": 4,
     "2016": 1,
+    "2018": 1,
     "2019": 2,
-    "2020": 7,
-    "2023": 97,
-    "2024": 366,
-    "2025": 464,
-    "2026": 633
+    "2020": 8,
+    "2022": 1,
+    "2023": 98,
+    "2024": 379,
+    "2025": 477,
+    "2026": 673
   },
   "by_cell": {
-    "technology/euv": 576,
-    "technology/nanoimprint": 249,
-    "manufacturing/general": 191,
-    "materials/euv": 159,
-    "materials/general": 94,
-    "technology/general": 67,
-    "survey/euv": 57,
-    "manufacturing/euv": 51,
-    "equipment/euv": 38,
-    "equipment/general": 14,
-    "technology/multi-patterning": 12,
-    "technology/high-na": 11,
+    "technology/euv": 591,
+    "technology/nanoimprint": 255,
+    "manufacturing/general": 200,
+    "materials/euv": 164,
+    "materials/general": 97,
+    "technology/general": 74,
+    "survey/euv": 64,
+    "manufacturing/euv": 54,
+    "equipment/euv": 41,
+    "equipment/general": 15,
+    "technology/multi-patterning": 14,
+    "technology/high-na": 13,
     "geopolitics/euv": 10,
     "manufacturing/multi-patterning": 9,
+    "geopolitics/china": 8,
     "geopolitics/general": 7,
-    "survey/general": 6,
-    "geopolitics/china": 6,
-    "manufacturing/china": 5,
+    "survey/general": 7,
+    "manufacturing/china": 6,
+    "manufacturing/duv": 5,
     "technology/duv": 5,
-    "manufacturing/duv": 4,
-    "materials/duv": 4,
+    "materials/duv": 5,
     "equipment/nanoimprint": 4,
     "manufacturing/nanoimprint": 3,
     "equipment/duv": 1,
@@ -87,15 +91,15 @@
     },
     {
       "keyword": "export control",
-      "papers": 15
+      "papers": 17
     },
     {
       "keyword": "multi-patterning",
-      "papers": 5
+      "papers": 6
     },
     {
       "keyword": "nanoimprint",
-      "papers": 149
+      "papers": 145
     },
     {
       "keyword": "immersion",
@@ -103,87 +107,87 @@
     },
     {
       "keyword": "photoresist",
-      "papers": 119
+      "papers": 115
     },
     {
       "keyword": "optical proximity correction",
       "papers": 29
     },
     {
-      "keyword": "anamorphic",
-      "papers": 16
+      "keyword": "line edge roughness",
+      "papers": 33
     },
     {
-      "keyword": "line edge roughness",
-      "papers": 36
+      "keyword": "anamorphic",
+      "papers": 13
     }
   ],
   "momentum": [
     {
       "id": "geopolitics",
       "name": "Geopolitics",
-      "total": 25,
-      "recent": 20,
+      "total": 27,
+      "recent": 22,
       "prior": 1,
-      "growth_pct": 1900.0,
-      "recent_share": 0.8,
-      "papers_per_month": 1.7,
-      "score": 1980.0
-    },
-    {
-      "id": "survey",
-      "name": "Survey",
-      "total": 63,
-      "recent": 30,
-      "prior": 14,
-      "growth_pct": 114.3,
-      "recent_share": 0.476,
-      "papers_per_month": 2.5,
-      "score": 161.9
+      "growth_pct": 2100.0,
+      "recent_share": 0.815,
+      "papers_per_month": 1.8,
+      "score": 2181.5
     },
     {
       "id": "technology",
       "name": "Technology",
-      "total": 920,
-      "recent": 428,
-      "prior": 235,
-      "growth_pct": 82.1,
-      "recent_share": 0.465,
-      "papers_per_month": 35.7,
-      "score": 128.6
+      "total": 952,
+      "recent": 423,
+      "prior": 236,
+      "growth_pct": 79.2,
+      "recent_share": 0.444,
+      "papers_per_month": 35.2,
+      "score": 123.6
+    },
+    {
+      "id": "survey",
+      "name": "Survey",
+      "total": 71,
+      "recent": 28,
+      "prior": 19,
+      "growth_pct": 47.4,
+      "recent_share": 0.394,
+      "papers_per_month": 2.3,
+      "score": 86.8
     },
     {
       "id": "equipment",
       "name": "Equipment",
-      "total": 58,
+      "total": 62,
       "recent": 27,
       "prior": 19,
       "growth_pct": 42.1,
-      "recent_share": 0.466,
+      "recent_share": 0.435,
       "papers_per_month": 2.2,
-      "score": 88.7
-    },
-    {
-      "id": "materials",
-      "name": "Materials",
-      "total": 259,
-      "recent": 107,
-      "prior": 74,
-      "growth_pct": 44.6,
-      "recent_share": 0.413,
-      "papers_per_month": 8.9,
-      "score": 85.9
+      "score": 85.6
     },
     {
       "id": "manufacturing",
       "name": "Manufacturing",
-      "total": 263,
-      "recent": 115,
-      "prior": 88,
-      "growth_pct": 30.7,
+      "total": 277,
+      "recent": 121,
+      "prior": 93,
+      "growth_pct": 30.1,
       "recent_share": 0.437,
-      "papers_per_month": 9.6,
-      "score": 74.4
+      "papers_per_month": 10.1,
+      "score": 73.8
+    },
+    {
+      "id": "materials",
+      "name": "Materials",
+      "total": 268,
+      "recent": 100,
+      "prior": 82,
+      "growth_pct": 22.0,
+      "recent_share": 0.373,
+      "papers_per_month": 8.3,
+      "score": 59.3
     },
     {
       "id": "market",
@@ -200,23 +204,24 @@
   "category_trajectory": {
     "equipment": {
       "2023": 5,
-      "2024": 10,
-      "2025": 19,
-      "2026": 24
+      "2024": 11,
+      "2025": 20,
+      "2026": 26
     },
     "geopolitics": {
       "2023": 1,
       "2024": 3,
       "2025": 3,
-      "2026": 18
+      "2026": 20
     },
     "manufacturing": {
+      "2002": 2,
       "2006": 2,
       "2007": 1,
       "2023": 9,
       "2024": 58,
-      "2025": 90,
-      "2026": 101
+      "2025": 93,
+      "2026": 112
     },
     "market": {
       "2025": 1
@@ -226,29 +231,34 @@
       "2005": 1,
       "2007": 1,
       "2010": 1,
+      "2012": 1,
       "2015": 3,
       "2019": 1,
       "2020": 1,
       "2023": 15,
-      "2024": 58,
-      "2025": 88,
-      "2026": 88
+      "2024": 61,
+      "2025": 89,
+      "2026": 92
     },
     "survey": {
       "2023": 11,
-      "2024": 10,
-      "2025": 16,
-      "2026": 26
+      "2024": 13,
+      "2025": 19,
+      "2026": 28
     },
     "technology": {
       "1996": 2,
+      "2009": 1,
+      "2015": 1,
       "2016": 1,
+      "2018": 1,
       "2019": 1,
-      "2020": 6,
-      "2023": 56,
-      "2024": 227,
-      "2025": 247,
-      "2026": 376
+      "2020": 7,
+      "2022": 1,
+      "2023": 57,
+      "2024": 233,
+      "2025": 252,
+      "2026": 395
     }
   },
   "keyword_bursts": [
@@ -256,79 +266,79 @@
       "keyword": "self-sufficiency",
       "recent": 3,
       "total": 3,
-      "burst_score": 2.19,
-      "recent_share": 0.0041
+      "burst_score": 2.3,
+      "recent_share": 0.0042
     },
     {
       "keyword": "export control",
-      "recent": 15,
-      "total": 18,
-      "burst_score": 1.82,
-      "recent_share": 0.0206
+      "recent": 17,
+      "total": 20,
+      "burst_score": 1.95,
+      "recent_share": 0.0236
     },
     {
       "keyword": "multi-patterning",
-      "recent": 5,
-      "total": 9,
-      "burst_score": 1.21,
-      "recent_share": 0.0069
+      "recent": 6,
+      "total": 11,
+      "burst_score": 1.25,
+      "recent_share": 0.0083
     },
     {
       "keyword": "nanoimprint",
-      "recent": 149,
-      "total": 280,
+      "recent": 145,
+      "total": 288,
       "burst_score": 1.16,
-      "recent_share": 0.205
+      "recent_share": 0.2011
     },
     {
       "keyword": "immersion",
       "recent": 14,
-      "total": 27,
-      "burst_score": 1.13,
-      "recent_share": 0.0193
+      "total": 29,
+      "burst_score": 1.11,
+      "recent_share": 0.0194
     },
     {
       "keyword": "photoresist",
-      "recent": 119,
-      "total": 265,
-      "burst_score": 0.98,
-      "recent_share": 0.1637
+      "recent": 115,
+      "total": 281,
+      "burst_score": 0.94,
+      "recent_share": 0.1595
     },
     {
       "keyword": "optical proximity correction",
       "recent": 29,
-      "total": 83,
-      "burst_score": 0.76,
-      "recent_share": 0.0399
-    },
-    {
-      "keyword": "anamorphic",
-      "recent": 16,
-      "total": 48,
-      "burst_score": 0.73,
-      "recent_share": 0.022
+      "total": 93,
+      "burst_score": 0.72,
+      "recent_share": 0.0402
     },
     {
       "keyword": "line edge roughness",
-      "recent": 36,
-      "total": 110,
-      "burst_score": 0.72,
-      "recent_share": 0.0495
+      "recent": 33,
+      "total": 115,
+      "burst_score": 0.66,
+      "recent_share": 0.0458
+    },
+    {
+      "keyword": "anamorphic",
+      "recent": 13,
+      "total": 49,
+      "burst_score": 0.61,
+      "recent_share": 0.018
     }
   ],
   "source_breakdown": {
-    "arxiv": 340,
-    "doi": 1214,
-    "other": 35
+    "arxiv": 349,
+    "doi": 1270,
+    "other": 39
   },
   "venues": [
     {
       "name": "Journal of Micro/Nanopatterning Materials and Metrology",
-      "papers": 59
+      "papers": 62
     },
     {
       "name": "Zenodo (CERN European Organization for Nuclear Research)",
-      "papers": 45
+      "papers": 48
     },
     {
       "name": "Japanese Journal of Applied Physics",
@@ -336,7 +346,11 @@
     },
     {
       "name": "SSRN Electronic Journal",
-      "papers": 20
+      "papers": 22
+    },
+    {
+      "name": "Optics Express",
+      "papers": 16
     },
     {
       "name": "Advances in Patterning Materials and Processes",
@@ -344,10 +358,6 @@
     },
     {
       "name": "Micromachines",
-      "papers": 15
-    },
-    {
-      "name": "Optics Express",
       "papers": 15
     },
     {
@@ -359,24 +369,24 @@
       "papers": 14
     },
     {
+      "name": "MED",
+      "papers": 13
+    },
+    {
       "name": "Figshare",
       "papers": 13
     },
     {
-      "name": "MED",
-      "papers": 12
-    },
-    {
       "name": "Advanced Functional Materials",
-      "papers": 12
+      "papers": 13
     },
     {
       "name": "European Mask and Lithography Conference (EMLC)",
-      "papers": 12
+      "papers": 13
     },
     {
       "name": "Applied Optics",
-      "papers": 11
+      "papers": 12
     },
     {
       "name": "Journal of Photopolymer Science and Technology",
@@ -418,12 +428,12 @@
         "papers": 3
       },
       {
-        "cell": "manufacturing/duv",
+        "cell": "equipment/nanoimprint",
         "papers": 4
       },
       {
-        "cell": "materials/duv",
-        "papers": 4
+        "cell": "manufacturing/duv",
+        "papers": 5
       }
     ],
     "white_space": [
@@ -435,8 +445,8 @@
       },
       {
         "cell": "manufacturing/duv",
-        "total": 4,
-        "recent": 4,
+        "total": 5,
+        "recent": 5,
         "recent_share": 1.0
       },
       {
@@ -447,27 +457,33 @@
       },
       {
         "cell": "survey/general",
-        "total": 6,
-        "recent": 5,
-        "recent_share": 0.83
+        "total": 7,
+        "recent": 6,
+        "recent_share": 0.86
       },
       {
-        "cell": "technology/multi-patterning",
-        "total": 12,
-        "recent": 6,
+        "cell": "geopolitics/china",
+        "total": 8,
+        "recent": 4,
         "recent_share": 0.5
       },
       {
-        "cell": "equipment/general",
+        "cell": "technology/multi-patterning",
         "total": 14,
-        "recent": 5,
-        "recent_share": 0.36
+        "recent": 6,
+        "recent_share": 0.43
+      },
+      {
+        "cell": "equipment/general",
+        "total": 15,
+        "recent": 6,
+        "recent_share": 0.4
       },
       {
         "cell": "technology/high-na",
-        "total": 11,
-        "recent": 3,
-        "recent_share": 0.27
+        "total": 13,
+        "recent": 5,
+        "recent_share": 0.38
       }
     ]
   },
@@ -501,6 +517,10 @@
       "papers": 6
     },
     {
+      "name": "Jinping Chen",
+      "papers": 6
+    },
+    {
       "name": "Qi Wang",
       "papers": 6
     },
@@ -526,10 +546,6 @@
     },
     {
       "name": "Iacopo Mochi",
-      "papers": 5
-    },
-    {
-      "name": "Vicky Philipsen",
       "papers": 5
     }
   ]
