@@ -4,108 +4,108 @@
       "id": 0,
       "term": "Lithography Technology",
       "kind": "taxonomy",
-      "df": 946
+      "df": 684
     },
     {
       "id": 1,
-      "term": "Semiconductor Manufacturing",
+      "term": "Materials & Optics",
       "kind": "taxonomy",
-      "df": 277
+      "df": 180
     },
     {
       "id": 2,
-      "term": "Materials & Optics",
+      "term": "Semiconductor Manufacturing",
       "kind": "taxonomy",
-      "df": 267
+      "df": 169
     },
     {
       "id": 3,
       "term": "framework",
       "kind": "curated",
-      "df": 173
+      "df": 121
     },
     {
       "id": 4,
       "term": "Surveys & Reviews",
       "kind": "taxonomy",
-      "df": 71
+      "df": 56
     },
     {
       "id": 5,
       "term": "Lithography Equipment",
       "kind": "taxonomy",
-      "df": 62
+      "df": 47
     },
     {
       "id": 6,
       "term": "quantitative",
       "kind": "curated",
-      "df": 48
+      "df": 32
     },
     {
       "id": 7,
-      "term": "dataset",
-      "kind": "curated",
-      "df": 31
-    },
-    {
-      "id": 8,
       "term": "Geopolitics & Export Controls",
       "kind": "taxonomy",
-      "df": 26
-    },
-    {
-      "id": 9,
-      "term": "experiment",
-      "kind": "curated",
-      "df": 19
-    },
-    {
-      "id": 10,
-      "term": "reproducibility",
-      "kind": "curated",
       "df": 18
     },
     {
-      "id": 11,
-      "term": "benchmark",
+      "id": 8,
+      "term": "dataset",
       "kind": "curated",
       "df": 16
+    },
+    {
+      "id": 9,
+      "term": "reproducibility",
+      "kind": "curated",
+      "df": 13
+    },
+    {
+      "id": 10,
+      "term": "benchmark",
+      "kind": "curated",
+      "df": 12
+    },
+    {
+      "id": 11,
+      "term": "experiment",
+      "kind": "curated",
+      "df": 9
     },
     {
       "id": 12,
       "term": "case study",
       "kind": "curated",
-      "df": 11
+      "df": 6
     },
     {
       "id": 13,
       "term": "survey",
       "kind": "curated",
-      "df": 8
+      "df": 6
     },
     {
       "id": 14,
       "term": "literature review",
       "kind": "curated",
-      "df": 5
+      "df": 4
     },
     {
       "id": 15,
       "term": "qualitative",
       "kind": "curated",
-      "df": 4
-    },
-    {
-      "id": 16,
-      "term": "systematic review",
-      "kind": "curated",
       "df": 3
     },
     {
-      "id": 17,
+      "id": 16,
       "term": "Market & Economics",
       "kind": "taxonomy",
+      "df": 1
+    },
+    {
+      "id": 17,
+      "term": "systematic review",
+      "kind": "curated",
       "df": 1
     },
     {
@@ -167,72 +167,47 @@
     {
       "source": 0,
       "target": 3,
-      "weight": 85
+      "weight": 62
+    },
+    {
+      "source": 0,
+      "target": 6,
+      "weight": 19
     },
     {
       "source": 0,
       "target": 10,
-      "weight": 14
+      "weight": 7
+    },
+    {
+      "source": 3,
+      "target": 10,
+      "weight": 4
     },
     {
       "source": 0,
       "target": 11,
-      "weight": 10
-    },
-    {
-      "source": 3,
-      "target": 11,
-      "weight": 5
+      "weight": 7
     },
     {
       "source": 0,
-      "target": 6,
-      "weight": 28
+      "target": 8,
+      "weight": 8
+    },
+    {
+      "source": 3,
+      "target": 8,
+      "weight": 8
     },
     {
       "source": 3,
       "target": 6,
-      "weight": 17
+      "weight": 9
     },
     {
       "source": 0,
       "target": 9,
-      "weight": 12
-    },
-    {
-      "source": 0,
-      "target": 7,
-      "weight": 12
-    },
-    {
-      "source": 3,
-      "target": 7,
-      "weight": 16
-    },
-    {
-      "source": 0,
-      "target": 13,
-      "weight": 3
-    },
-    {
-      "source": 3,
-      "target": 10,
-      "weight": 2
-    },
-    {
-      "source": 0,
-      "target": 12,
-      "weight": 2
-    },
-    {
-      "source": 3,
-      "target": 12,
-      "weight": 5
-    },
-    {
-      "source": 9,
-      "target": 11,
-      "weight": 2
+      "weight": 10
     },
     {
       "source": 6,
@@ -240,24 +215,24 @@
       "weight": 2
     },
     {
-      "source": 1,
-      "target": 3,
-      "weight": 53
+      "source": 3,
+      "target": 12,
+      "weight": 2
     },
     {
-      "source": 1,
-      "target": 7,
-      "weight": 17
+      "source": 0,
+      "target": 13,
+      "weight": 2
     },
     {
       "source": 1,
       "target": 6,
-      "weight": 7
+      "weight": 6
     },
     {
       "source": 1,
-      "target": 12,
-      "weight": 4
+      "target": 3,
+      "weight": 11
     },
     {
       "source": 1,
@@ -265,108 +240,68 @@
       "weight": 3
     },
     {
-      "source": 1,
+      "source": 2,
+      "target": 3,
+      "weight": 35
+    },
+    {
+      "source": 2,
+      "target": 10,
+      "weight": 2
+    },
+    {
+      "source": 2,
+      "target": 9,
+      "weight": 2
+    },
+    {
+      "source": 2,
+      "target": 8,
+      "weight": 8
+    },
+    {
+      "source": 2,
       "target": 13,
       "weight": 2
     },
     {
-      "source": 1,
-      "target": 11,
+      "source": 2,
+      "target": 6,
       "weight": 2
     },
     {
-      "source": 1,
-      "target": 9,
+      "source": 3,
+      "target": 7,
       "weight": 4
     },
     {
-      "source": 6,
-      "target": 7,
+      "source": 3,
+      "target": 15,
       "weight": 2
     },
     {
       "source": 7,
-      "target": 9,
-      "weight": 2
-    },
-    {
-      "source": 2,
-      "target": 9,
-      "weight": 2
-    },
-    {
-      "source": 2,
-      "target": 6,
-      "weight": 7
-    },
-    {
-      "source": 2,
-      "target": 11,
-      "weight": 4
-    },
-    {
-      "source": 2,
-      "target": 3,
-      "weight": 17
-    },
-    {
-      "source": 3,
-      "target": 16,
-      "weight": 2
-    },
-    {
-      "source": 3,
-      "target": 8,
-      "weight": 5
-    },
-    {
-      "source": 3,
       "target": 15,
-      "weight": 3
-    },
-    {
-      "source": 8,
-      "target": 12,
-      "weight": 2
-    },
-    {
-      "source": 8,
-      "target": 15,
-      "weight": 3
-    },
-    {
-      "source": 12,
-      "target": 15,
-      "weight": 2
-    },
-    {
-      "source": 3,
-      "target": 5,
-      "weight": 7
-    },
-    {
-      "source": 3,
-      "target": 4,
-      "weight": 6
-    },
-    {
-      "source": 5,
-      "target": 6,
       "weight": 2
     },
     {
       "source": 6,
-      "target": 8,
+      "target": 7,
       "weight": 2
+    },
+    {
+      "source": 3,
+      "target": 4,
+      "weight": 4
+    },
+    {
+      "source": 3,
+      "target": 5,
+      "weight": 5
     },
     {
       "source": 4,
       "target": 6,
-      "weight": 2
-    },
-    {
-      "source": 4,
-      "target": 13,
       "weight": 2
     },
     {
@@ -377,7 +312,7 @@
   ],
   "stats": {
     "concepts": 27,
-    "edges": 42,
-    "papers": 1650
+    "edges": 29,
+    "papers": 1155
   }
 }

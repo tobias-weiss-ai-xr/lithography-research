@@ -1,7 +1,7 @@
 # Literature Review
 
-**Generated:** 2026-12-05  
-**Corpus:** 1,658 papers across 7 categories
+**Generated:** 2026-12-12  
+**Corpus:** 1,454 papers across 7 categories
 
 > Synthesis of the corpus. Category insights are grounded in title/abstract analysis of the papers themselves.
 
@@ -11,16 +11,16 @@
 
 | Rank | Category | Papers |
 |------|----------|--------|
-| 1 | Lithography Technology | 952 |
-| 2 | Semiconductor Manufacturing | 277 |
-| 3 | Materials & Optics | 268 |
-| 4 | Surveys & Reviews | 71 |
-| 5 | Lithography Equipment | 62 |
-| 6 | Geopolitics & Export Controls | 27 |
+| 1 | Lithography Technology | 908 |
+| 2 | Materials & Optics | 216 |
+| 3 | Semiconductor Manufacturing | 200 |
+| 4 | Surveys & Reviews | 60 |
+| 5 | Lithography Equipment | 49 |
+| 6 | Geopolitics & Export Controls | 20 |
 | 7 | Market & Economics | 1 |
 
-**Time span:** 1996–2026 (median year 2016)
-**Dominant aspects:** EUV Lithography (925), General (400), Nanoimprint Lithography (264)
+**Time span:** 1996–2026 (median year 2015)
+**Dominant aspects:** EUV Lithography (837), General (323), Nanoimprint Lithography (231)
 
 ---
 
@@ -28,12 +28,12 @@
 
 | Category | Total | Last 12m | Prior 12m | Growth | 12-m share | Papers/mo |
 |----------|------:|---------:|----------:|-------:|----------:|----------:|
-| Geopolitics | 27 | 22 | 1 | +2100% | 82% | 1.8 |
-| Technology | 952 | 423 | 236 | +79% | 44% | 35.2 |
-| Survey | 71 | 28 | 19 | +47% | 39% | 2.3 |
-| Equipment | 62 | 27 | 19 | +42% | 44% | 2.2 |
-| Manufacturing | 277 | 121 | 93 | +30% | 44% | 10.1 |
-| Materials | 268 | 100 | 82 | +22% | 37% | 8.3 |
+| Technology | 908 | 485 | 175 | +177% | 53% | 40.4 |
+| Manufacturing | 200 | 98 | 54 | +82% | 49% | 8.2 |
+| Survey | 60 | 23 | 16 | +44% | 38% | 1.9 |
+| Geopolitics | 20 | 16 | 0 | — | 80% | 1.3 |
+| Materials | 216 | 77 | 63 | +22% | 36% | 6.4 |
+| Equipment | 49 | 18 | 17 | +6% | 37% | 1.5 |
 | Market | 1 | 0 | 1 | -100% | 0% | 0.0 |
 
 ---
@@ -42,14 +42,14 @@
 
 | Cell | Papers |
 |------|--------:|
-| `equipment/duv` | 1 |
-| `market/euv` | 1 |
-| `materials/multi-patterning` | 1 |
 | `equipment/multi-patterning` | 1 |
+| `equipment/duv` | 1 |
+| `materials/multi-patterning` | 1 |
 | `materials/nanoimprint` | 1 |
 | `geopolitics/nanoimprint` | 1 |
+| `market/euv` | 1 |
 | `geopolitics/duv` | 1 |
-| `manufacturing/nanoimprint` | 3 |
+| `equipment/nanoimprint` | 2 |
 
 ---
 
@@ -58,31 +58,19 @@
 
 ### Lithography Technology (`technology`)
 
-**Corpus size:** 952 papers
+**Corpus size:** 908 papers
 
 **Recent papers:**
 
-- [2026-11] Mueller Matrix Decomposition for a General Rotating Compensator Ellipsometer — https://arxiv.org/abs/2611.05545
-- [2026-11] Bringing Dark States to Light after Frustrated Tunneling Ionization — https://arxiv.org/abs/2611.07764
-- [2026-11] Tape-assisted subtractive nanoimprint lithography of aluminum nanohole metasurfaces for chip-sc — https://doi.org/10.1016/j.snb.2026.141174
-
----
-
-### Semiconductor Manufacturing (`manufacturing`)
-
-**Corpus size:** 277 papers
-
-**Recent papers:**
-
-- [2026-11] Why Is IC Manufacturing so Difficult? — https://doi.org/10.1201/9781003767091-3
-- [2026-11] A Comprehensive Review of Statistical Process Control in Semiconductor Manufacturing: From Clas — https://doi.org/10.3390/asi9110240
-- [2026-11] Applications of Directed Self-Assembly Lithography in Advanced Semiconductor Devices — https://doi.org/10.3390/ma19214749
+- [2026-12] In situ extreme-ultraviolet pulse characterization via momentum-resolved Volkov sidebands — https://arxiv.org/abs/2612.04115v1
+- [2026-12] An analytical fluid model and a semi-analytical extension for EUV-induced hydrogen plasma near  — https://arxiv.org/abs/2612.01003
+- [2026-12] 3D Printing of Crystalline Silicon Nanostructures — https://arxiv.org/abs/2612.05706v1
 
 ---
 
 ### Materials & Optics (`materials`)
 
-**Corpus size:** 268 papers
+**Corpus size:** 216 papers
 
 **Recent papers:**
 
@@ -92,33 +80,45 @@
 
 ---
 
-### Surveys & Reviews (`survey`)
+### Semiconductor Manufacturing (`manufacturing`)
 
-**Corpus size:** 71 papers
+**Corpus size:** 200 papers
 
 **Recent papers:**
 
-- [2026-11] Deep learning-augmented ADC: a hybrid approach to automatic defect classification for EUV masks — https://doi.org/10.1117/12.3116716
+- [2026-11] Why Is IC Manufacturing so Difficult? — https://doi.org/10.1201/9781003767091-3
+- [2026-11] Physics-informed simulation and attention-augmented deep learning for nanoscale defect detectio — https://doi.org/10.1007/s10845-026-03007-x
+- [2026-11] A Comprehensive Review of Statistical Process Control in Semiconductor Manufacturing: From Clas — https://doi.org/10.3390/asi9110240
+
+---
+
+### Surveys & Reviews (`survey`)
+
+**Corpus size:** 60 papers
+
+**Recent papers:**
+
 - [2026-11] Architecting the intelligent fab: Machine learning frameworks for next-generation semiconductor — https://doi.org/10.1016/j.rcim.2026.103462
-- [2026-11] Electron‐beam versus EUV resist sensitivity: Correlations, limitations, and implications for re — https://doi.org/10.1002/bkcs.70281
+- [2026-10] AIMS AutoAnalysis: the highly utilized standard for automated defect review on aerial images — https://doi.org/10.1117/12.3114536
+- [2026-10] Managing DCA Architectural Violations in Large-Scale Industrial Software — https://doi.org/10.1007/978-3-032-39236-7_28
 
 ---
 
 ### Lithography Equipment (`equipment`)
 
-**Corpus size:** 62 papers
+**Corpus size:** 49 papers
 
 **Recent papers:**
 
-- [2026-11] Breaking the kilowatt barrier: evidence for scalability beyond ASML’s 1 kW EUV power milestone — https://doi.org/10.1117/1.jmm.25.4.041808
-- [2026-10] High-NA EUV capabilities for volume manufacturing — https://doi.org/10.1117/12.3119664
 - [2026-10] The Willow Quantum-Photonic Regime Shift and the CMOS Semiconductor CapEx Cliff: Structural Fra — https://doi.org/10.5281/zenodo.23353508
+- [2026-09] Mechanical Excitation of the Changbaishan/Paektu Magma System by Punggye-ri Underground Nuclear — https://doi.org/10.5281/zenodo.22819197
+- [2026-08] Sub-Nanometer Lithography Alignment and Zero-Entropy Thermal Cancellation via 4D Spatiotemporal — https://doi.org/10.5281/zenodo.21884869
 
 ---
 
 ### Geopolitics & Export Controls (`geopolitics`)
 
-**Corpus size:** 27 papers
+**Corpus size:** 20 papers
 
 **Recent papers:**
 
