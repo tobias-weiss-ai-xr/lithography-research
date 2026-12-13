@@ -17332,19 +17332,6 @@
       "venue": "SPIE Newsroom"
     },
     {
-      "title": "A review of nanoimprint lithography for high-volume semiconductor device manufacturing",
-      "date": "",
-      "url": "https://doi.org/10.1515/nano.0069.00006",
-      "category": "technology",
-      "subcategory": "nanoimprint",
-      "authors": [
-        "Douglas J. Resnick",
-        "Jin Choi"
-      ],
-      "doi": "10.1515/nano.0069.00006",
-      "venue": "nano Online"
-    },
-    {
       "title": "Capillary-Driven Flow in Triangular Nanofluidic Channel Fabricated via Nanoimprint Lithography with Heterogeneous Semiconductor Materials",
       "date": "",
       "url": "https://doi.org/10.1021/acsomega.6c07925.s005",
@@ -17941,20 +17928,6 @@
       "venue": "Photomask and next-generation lithography mask technology. Conference"
     },
     {
-      "title": "High conversion efficiency of extreme ultraviolet light generation at 11 nm from a laser-produced Xe plasma",
-      "date": "2026-10",
-      "url": "https://doi.org/10.1088/1361-6455/aeb082",
-      "category": "technology",
-      "subcategory": "euv",
-      "authors": [
-        "Chaohui Wang",
-        "Zhuo Xie",
-        "Yinping Dou"
-      ],
-      "abstract": "Abstract Laser-produced xenon (Xe) plasma can emit extreme ultraviolet (EUV) radiation around 11.2 nm, which is regarded as a promising candidate for next EUV lithography due to its debris-free, long-term stable fuel supply and easy operation. However, the inherent free expansion of gas targets in vacuum distorts the gas density distribution, thereby lowering the EUV conversion efficiency (CE). This study simulates the CE of 11.2 nm EUV emitted from laser-produced Xe plasmas at axial positions of 0.50–1.50 mm away from the nozzle exit, under gas pressures ranging from 4–100 bar. The gas density distributions obtained from simulations are experimentally verified with a Nomarski interferometer, while the calculated EUV spectra were validated via EUV experimental spectroscopy. The results indicate that increasing the Xe pressure and positioning the laser focus closer to the nozzle exit improve both the laser absorption fraction and radiative conversion ratio, while slightly degrading the spectral purity. A maximum CE of approximately 7.8% is obtained at 11.2 nm within a 2% bandwidth. Furthermore, it is found that the emission region becomes smaller closer to the nozzle exit , offering a means to control source size. This work establishes, for the first time, a comprehensive theoretical framework for predicting and optimizing the CE of Xe-based EUV sources, and demonstrates its application potential for next-generation high-volume manufacturing lithography.",
-      "venue": "Journal of Physics B Atomic Molecular and Optical Physics"
-    },
-    {
       "title": "Imaging near the resolution limit: from Abbe’s theory on microscopy to high-NA EUV lithography",
       "date": "2026-10",
       "url": "https://doi.org/10.1117/12.3135538",
@@ -17993,20 +17966,6 @@
       ],
       "abstract": "",
       "venue": "Vacuum"
-    },
-    {
-      "title": "Parameter optimization of extreme ultraviolet radiation from lithium targets driven by short-wavelength solid-state lasers",
-      "date": "2026-09",
-      "url": "https://doi.org/10.1088/1674-1056/aeab59",
-      "category": "technology",
-      "subcategory": "euv",
-      "authors": [
-        "Jie Lin",
-        "Wen-Jing Fei",
-        "Yun Yuan"
-      ],
-      "abstract": "Abstract Short-wavelength solid-state lasers are considered promising drivers for next-generation extreme ultraviolet (EUV) lithography sources owing to their compact architecture and high electro-optical conversion effciency. Using a one-dimensional radiation-hydrodynamic model, the EUV emission characteristics of laser-driven Li plasmas were investigated, and the dependence of the in-band conversion effciency (CE) within a 2% bandwidth centered at 13.5 nm on laser wavelength and intensity was analyzed. The results show that the optimal laser intensity increases with decreasing wavelength, while the CE exhibits a nonmonotonic dependence on wavelength. A maximum CE of 2.5% was obtained at a wavelength of 0.5 μm and an intensity of 6 × 10 10 W/cm 2 , accompanied by a relatively high spectral purity (SP) of 22.4%. Further analysis reveals that shorter wavelengths shift laser energy deposition toward denser plasma regions, thereby increasing the radiation effciency. However, the resulting increase in plasma optical depth enhances radiation self-absorption and re-emission processes, leading to spectral broadening and a reduction in SP. The evolution of the CE is therefore governed by the competition between radiation enhancement and spectral broadening. To boost optimization effciency, the enhanced Bayesian optimization framework identified the reference global optimum within 25 total objective-function evaluations in a representative run, compared with 272 simulations required for exhaustive grid scanning. Additional comparisons with available Li-target experiments show good agreement in the CE-intensity trends and major EUV spectral features. These results provide physical insight into short-wavelength laser-driven Li-plasma EUV emission and demonstrate the potential of Bayesian optimization for effcient parameter optimization of laser-driven EUV sources.",
-      "venue": "Chinese Physics B"
     },
     {
       "title": "Technology readiness of PFAS-free lithography materials: an anonymized survey of resist and ancillary material maturity",
@@ -20602,20 +20561,6 @@
       ],
       "abstract": "Photocurable vinyl esters (VEs) are attractive alternatives to (meth)acrylates for biomedical applications due to their low cytotoxicity and biocompatible degradation products. However, their extreme brittleness and slow degradation under physiological conditions limit their use in load-bearing and drug-delivery applications. Here, we developed valine-derived phosphoramidate vinyl esters (Val-APdA-VEs) that combine tunable mechanical performance with controlled hydrolytic degradation. Copolymerization with divinyl adipate and multifunctional thiols produced photoreactive resins with adjustable network properties. Rapid photopolymerization yielded tough, highly crosslinked polymer networks with adjustable mechanical properties. Under physiological conditions, the materials exhibited steady mass loss, consistent with predominantly surface-controlled degradation. The resins were readily processed by digital light processing (DLP) and extrusion-based printing to produce complex 3D structures, and were additionally patterned by nanoimprint lithography (NIL) to generate microstructured surfaces. In vitro, the materials were non-cytotoxic to chondrocytes and supported strong cell attachment and viability. These results establish amino acid-derived phosphoramidate vinyl esters as a molecular design platform for biodegradable photocurable networks in which degradation behaviour and mechanical performance can be systematically tailored without compromising processability or cytocompatibility.",
       "venue": "Journal of Materials Chemistry B"
-    },
-    {
-      "title": "Template-Assisted Fabrication and Interfacial Nanowelding of 3D Silver Nanowire Networks for Tunable Polarization-Dependent Optical Response",
-      "date": "2026-11",
-      "url": "https://doi.org/10.1088/1361-6528/aec608",
-      "category": "technology",
-      "subcategory": "nanoimprint",
-      "authors": [
-        "Yangdong Wen",
-        "Ran Xiong",
-        "Yuanping Zhang"
-      ],
-      "abstract": "Three-dimensional (3D) metallic nanostructures hold unparalleled promise for revolutionary optoelectronic devices, yet their deterministic and defect-free fabrication at the nanoscale remains a formidable challenge. Here, we demonstrate a robust and versatile fabrication strategy for 3D silver (Ag) nanowire networks by synergistically integrating ultraviolet nanoimprint lithography (UV-NIL), nanotransfer printing, and thermal nanowelding. Utilizing two distinct polymer templates, we successfully engineered six archetypal configurations of multilayered 3D Ag nanowire networks. Scanning electron microscopy (SEM) characterization reveals exceptional structural integrity and long-range periodicity, demonstrating that template geometry can precisely manipulate the stacked morphology of the nanowires. Notably, transmission electron microscopy (TEM) and high-resolution TEM (HRTEM) analyses confirm the formation of metallurgically stable, atomic-scale bonded junctions at the crossed nanowire interfaces, verifying that thermal nanowelding significantly enhances the interfacial bonding quality. Consequently, these 3D networks exhibit highly tunable, polarization-dependent optical transmission spectra and distinct CIE 1931 chromaticity profiles. We show that the spectral resonance, peak intensity, and coloristic output can be precisely tailored by modulating the stacking configurations, template geometries, and metal deposition thicknesses. This work provides a powerful platform for the deterministic manufacturing of multilayered 3D metallic nanostructures, holding immense potential for advanced applications in polarization-selective optics, structural color filtering, optical encryption, and high-security anti-counterfeiting.",
-      "venue": "Nanotechnology"
     },
     {
       "title": "High-numerical-aperture extreme ultraviolet flat optics via a cascaded momentum relay.",

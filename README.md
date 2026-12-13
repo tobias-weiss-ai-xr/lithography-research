@@ -398,7 +398,6 @@ Full paper list: [GitHub Pages site](https://tobias-weiss-ai-xr.github.io/lithog
 - [2026] **Screening of Deep Ultraviolet Plasmonic Materials for Enhanced High-Order Harmonic Generation in the Extreme Ultraviolet** *ACS Applied Optical Materials* [[paper](https://doi.org/10.1021/acsaom.6c00527)]
 - [2026] **Analysis of pattern-dependent variation transfer in dry and wet metal oxide resist processes for EUV lithography** *International Conference on Extreme Ultraviolet Lithography* [[paper](https://doi.org/10.1117/12.3117432)]
 - [2026] **Sequential functionalization of poly(4-hydroxystyrene) with trimethylstannoxy and tert-butoxycarbonyl groups as a design strategy for polymers with potential applicability in EUV lithography** *Polymer* [[paper](https://doi.org/10.1016/j.polymer.2026.131017)]
-- [2026] **High conversion efficiency of extreme ultraviolet light generation at 11 nm from a laser-produced Xe plasma** *Journal of Physics B Atomic Molecular and Optical Physics* [[paper](https://doi.org/10.1088/1361-6455/aeb082)]
 - [2026] **Imaging near the resolution limit: from Abbe’s theory on microscopy to high-NA EUV lithography** *European Mask and Lithography Conference (EMLC)* [[paper](https://doi.org/10.1117/12.3135538)]
 - [2026] **Technology readiness of PFAS-free lithography materials: an anonymized survey of resist and ancillary material maturity** *Journal of Micro/Nanopatterning Materials and Metrology* [[paper](https://doi.org/10.1117/1.jmm.25.4.040901)]
 - [2026] **Enhancements of EUV optics at ZEISS and future developments** *European Mask and Lithography Conference (EMLC)* [[paper](https://doi.org/10.1117/12.3111154)]
@@ -452,7 +451,6 @@ Full paper list: [GitHub Pages site](https://tobias-weiss-ai-xr.github.io/lithog
 - [2026] **The ASML Monopoly: Platform and Ecosystem Leadership in EUV Lithography** *Communications of the ACM* [[paper](https://doi.org/10.1145/3838602)]
 - [2026] **Optical components for lithography systems using cordierite ceramics** *Photomask and next-generation lithography mask technology. Conference* [[paper](https://doi.org/10.1117/12.3118544)]
 - [2026] **Laboratory-scale dual-pulse laser-produced plasma extreme ultraviolet source with continuous target replenishment using a tin-coated rotating disk** *Vacuum* [[paper](https://doi.org/10.1016/j.vacuum.2026.115811)]
-- [2026] **Parameter optimization of extreme ultraviolet radiation from lithium targets driven by short-wavelength solid-state lasers** *Chinese Physics B* [[paper](https://doi.org/10.1088/1674-1056/aeab59)]
 - [2026] **Advantages and challenges of actinic inspection systems in EUV mask technology** *Photomask and next-generation lithography mask technology. Conference* [[paper](https://doi.org/10.1117/12.3118583)]
 - [2026] **Development of inspection conditions for phase-shift EUV masks and curvilinear patterns** *Photomask and next-generation lithography mask technology. Conference* [[paper](https://doi.org/10.1117/12.3118073)]
 - [2026] **More is not always better: Dissociative photoionization limits the EUV absorbing photoacid generator pentafluorophenyl triflate in photolithography** *AIP Publishing* [[paper](https://doi.org/10.60893/figshare.jcp.c.8692498)]
@@ -1030,7 +1028,6 @@ Full paper list: [GitHub Pages site](https://tobias-weiss-ai-xr.github.io/lithog
 - [2026] **Experimental demonstration of a large-scale polymer-based guided-mode resonant metagrating for trichromatic reflection** *Photonics Research* [[paper](https://doi.org/10.1364/prj.607747)]
 - [2026] **Self-Limiting Diffusion Governs the Formation of Iridium Oxide Electrocatalysts** *Chemistry of Materials* [[paper](https://doi.org/10.1021/acs.chemmater.6c01690)]
 - [2026] **Interpreting Mechano‐Virucidal Activity: Comment on “Designing Scalable Mechano‐Virucidal Nanostructured Acrylic Surfaces for Enhanced Viral Inactivation”** *Advanced Science* [[paper](https://doi.org/10.1002/advs.78946)]
-- [2026] **Template-Assisted Fabrication and Interfacial Nanowelding of 3D Silver Nanowire Networks for Tunable Polarization-Dependent Optical Response** *Nanotechnology* [[paper](https://doi.org/10.1088/1361-6528/aec608)]
 - [2026] **Engineering performant SERS-active platforms: the evolution of thermal nanoimprint lithography in plasmonics** *Frontiers in Nanotechnology* [[paper](https://doi.org/10.3389/fnano.2026.2013827)]
 - [2026] **Surrogate-driven end-to-end fabrication optimization for nanoimprinted free-form micro-optics in MicroLED HUDs** *Research Square* [[paper](https://doi.org/10.21203/rs.3.rs-11604421/v1)]
 - [2026] **Parameter Investigation for Stamp Manufacturing of Complex 3D Geometries Using Nanoimprint Lithography** *Advanced Materials Technologies* [[paper](https://doi.org/10.1002/admt.71426)]
@@ -1256,7 +1253,6 @@ Full paper list: [GitHub Pages site](https://tobias-weiss-ai-xr.github.io/lithog
 
 ##### 
 
-- [] **A review of nanoimprint lithography for high-volume semiconductor device manufacturing** *nano Online* [[paper](https://doi.org/10.1515/nano.0069.00006)]
 - [] **Capillary-Driven Flow in Triangular Nanofluidic Channel Fabricated via Nanoimprint Lithography with Heterogeneous Semiconductor Materials** [[paper](https://doi.org/10.1021/acsomega.6c07925.s005)]
 
 [⬆ Back to top](#paper-list)

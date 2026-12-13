@@ -1,7 +1,7 @@
 # Trends (12-Month View)
 
 **Generated:** 2026-12-13  
-**Window:** since 2025-12 — 717 of 1454 papers
+**Window:** since 2025-12 — 714 of 1450 papers
 
 ## 🔥 Keyword Bursts
 
@@ -9,7 +9,7 @@
 |---------|--------|-------|-------|
 | self-sufficiency | 2 | 2 | 2.0× |
 | export control | 15 | 17 | 1.8× |
-| nanoimprint | 159 | 258 | 1.2× |
+| nanoimprint | 158 | 256 | 1.3× |
 | immersion | 13 | 22 | 1.2× |
 | multi-patterning | 6 | 10 | 1.2× |
 | photoresist | 108 | 240 | 0.9× |
@@ -28,9 +28,9 @@
 | `geopolitics/duv` | 1 | 1 | 100% |
 | `survey/general` | 6 | 7 | 86% |
 | `geopolitics/general` | 4 | 5 | 80% |
-| `technology/nanoimprint` | 146 | 227 | 64% |
+| `technology/nanoimprint` | 145 | 225 | 64% |
 | `manufacturing/general` | 79 | 148 | 53% |
-| `technology/euv` | 300 | 579 | 52% |
+| `technology/euv` | 298 | 577 | 52% |
 | `technology/duv` | 3 | 6 | 50% |
 | `geopolitics/china` | 3 | 6 | 50% |
 | `technology/multi-patterning` | 6 | 13 | 46% |
