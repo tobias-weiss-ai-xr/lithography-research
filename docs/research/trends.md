@@ -1,6 +1,6 @@
 # Trends (12-Month View)
 
-**Generated:** 2026-12-12  
+**Generated:** 2026-12-13  
 **Window:** since 2025-12 — 717 of 1454 papers
 
 ## 🔥 Keyword Bursts
