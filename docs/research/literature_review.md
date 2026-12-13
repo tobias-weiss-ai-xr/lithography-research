@@ -62,9 +62,9 @@
 
 **Recent papers:**
 
-- [2026-12] In situ extreme-ultraviolet pulse characterization via momentum-resolved Volkov sidebands — https://arxiv.org/abs/2612.04115v1
+- [2026-12] In situ extreme-ultraviolet pulse characterization via momentum-resolved Volkov sidebands — https://arxiv.org/abs/2612.04115
 - [2026-12] An analytical fluid model and a semi-analytical extension for EUV-induced hydrogen plasma near  — https://arxiv.org/abs/2612.01003
-- [2026-12] 3D Printing of Crystalline Silicon Nanostructures — https://arxiv.org/abs/2612.05706v1
+- [2026-12] 3D Printing of Crystalline Silicon Nanostructures — https://arxiv.org/abs/2612.05706
 
 ---
 

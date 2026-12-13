@@ -5,7 +5,7 @@
       "term": "Lithography Technology",
       "kind": "taxonomy",
       "seed": true,
-      "df": 684,
+      "df": 904,
       "match": {
         "type": "field",
         "field": "category",
@@ -17,13 +17,13 @@
         "technology/general",
         "technology/multi-patterning"
       ],
-      "papers": 684
+      "papers": 904
     },
     {
       "term": "Materials & Optics",
       "kind": "taxonomy",
       "seed": true,
-      "df": 180,
+      "df": 216,
       "match": {
         "type": "field",
         "field": "category",
@@ -32,16 +32,16 @@
       "top_cells": [
         "materials/euv",
         "materials/general",
-        "materials/multi-patterning",
-        "materials/nanoimprint"
+        "materials/duv",
+        "materials/multi-patterning"
       ],
-      "papers": 180
+      "papers": 216
     },
     {
       "term": "Semiconductor Manufacturing",
       "kind": "taxonomy",
       "seed": true,
-      "df": 169,
+      "df": 200,
       "match": {
         "type": "field",
         "field": "category",
@@ -50,23 +50,23 @@
       "top_cells": [
         "manufacturing/general",
         "manufacturing/euv",
-        "manufacturing/china",
-        "manufacturing/duv"
+        "manufacturing/multi-patterning",
+        "manufacturing/china"
       ],
-      "papers": 169
+      "papers": 200
     },
     {
       "term": "framework",
       "kind": "curated",
       "seed": true,
-      "df": 121,
+      "df": 160,
       "match": {
         "type": "text",
         "forms": [
           "framework"
         ]
       },
-      "papers": 121,
+      "papers": 160,
       "top_cells": [
         "technology/euv",
         "manufacturing/general",
@@ -78,7 +78,7 @@
       "term": "Surveys & Reviews",
       "kind": "taxonomy",
       "seed": true,
-      "df": 56,
+      "df": 60,
       "match": {
         "type": "field",
         "field": "category",
@@ -88,13 +88,13 @@
         "survey/euv",
         "survey/general"
       ],
-      "papers": 56
+      "papers": 60
     },
     {
       "term": "Lithography Equipment",
       "kind": "taxonomy",
       "seed": true,
-      "df": 47,
+      "df": 49,
       "match": {
         "type": "field",
         "field": "category",
@@ -106,32 +106,70 @@
         "equipment/nanoimprint",
         "equipment/multi-patterning"
       ],
-      "papers": 47
+      "papers": 49
     },
     {
       "term": "quantitative",
       "kind": "curated",
       "seed": true,
-      "df": 32,
+      "df": 42,
       "match": {
         "type": "text",
         "forms": [
           "quantitative"
         ]
       },
-      "papers": 32,
+      "papers": 42,
       "top_cells": [
         "technology/euv",
         "technology/nanoimprint",
+        "manufacturing/euv",
+        "materials/euv"
+      ]
+    },
+    {
+      "term": "dataset",
+      "kind": "curated",
+      "seed": true,
+      "df": 24,
+      "match": {
+        "type": "text",
+        "forms": [
+          "dataset"
+        ]
+      },
+      "papers": 24,
+      "top_cells": [
+        "manufacturing/general",
+        "technology/euv",
+        "technology/general",
+        "manufacturing/euv"
+      ]
+    },
+    {
+      "term": "benchmark",
+      "kind": "curated",
+      "seed": true,
+      "df": 22,
+      "match": {
+        "type": "text",
+        "forms": [
+          "benchmark"
+        ]
+      },
+      "papers": 22,
+      "top_cells": [
+        "technology/euv",
+        "technology/general",
         "materials/euv",
-        "materials/general"
+        "manufacturing/general"
       ]
     },
     {
       "term": "Geopolitics & Export Controls",
       "kind": "taxonomy",
       "seed": true,
-      "df": 18,
+      "df": 20,
       "match": {
         "type": "field",
         "field": "category",
@@ -143,77 +181,39 @@
         "geopolitics/general",
         "geopolitics/nanoimprint"
       ],
-      "papers": 18
-    },
-    {
-      "term": "dataset",
-      "kind": "curated",
-      "seed": true,
-      "df": 16,
-      "match": {
-        "type": "text",
-        "forms": [
-          "dataset"
-        ]
-      },
-      "papers": 16,
-      "top_cells": [
-        "manufacturing/general",
-        "technology/general",
-        "technology/euv",
-        "technology/nanoimprint"
-      ]
+      "papers": 20
     },
     {
       "term": "reproducibility",
       "kind": "curated",
       "seed": true,
-      "df": 13,
+      "df": 19,
       "match": {
         "type": "text",
         "forms": [
           "reproducibility"
         ]
       },
-      "papers": 13,
+      "papers": 19,
       "top_cells": [
-        "technology/euv",
         "technology/nanoimprint",
+        "technology/euv",
         "manufacturing/general",
         "materials/euv"
-      ]
-    },
-    {
-      "term": "benchmark",
-      "kind": "curated",
-      "seed": true,
-      "df": 12,
-      "match": {
-        "type": "text",
-        "forms": [
-          "benchmark"
-        ]
-      },
-      "papers": 12,
-      "top_cells": [
-        "technology/euv",
-        "technology/general",
-        "materials/euv",
-        "manufacturing/general"
       ]
     },
     {
       "term": "experiment",
       "kind": "curated",
       "seed": true,
-      "df": 9,
+      "df": 13,
       "match": {
         "type": "text",
         "forms": [
           "experiment"
         ]
       },
-      "papers": 9,
+      "papers": 13,
       "top_cells": [
         "technology/euv",
         "technology/nanoimprint",
@@ -222,40 +222,40 @@
       ]
     },
     {
-      "term": "case study",
-      "kind": "curated",
-      "seed": true,
-      "df": 6,
-      "match": {
-        "type": "text",
-        "forms": [
-          "case study"
-        ]
-      },
-      "papers": 6,
-      "top_cells": [
-        "equipment/general",
-        "geopolitics/euv",
-        "technology/general",
-        "manufacturing/general"
-      ]
-    },
-    {
       "term": "survey",
       "kind": "curated",
       "seed": true,
-      "df": 6,
+      "df": 9,
       "match": {
         "type": "text",
         "forms": [
           "survey"
         ]
       },
-      "papers": 6,
+      "papers": 9,
       "top_cells": [
+        "technology/euv",
         "manufacturing/general",
-        "materials/euv",
         "survey/general",
+        "materials/euv"
+      ]
+    },
+    {
+      "term": "case study",
+      "kind": "curated",
+      "seed": true,
+      "df": 7,
+      "match": {
+        "type": "text",
+        "forms": [
+          "case study"
+        ]
+      },
+      "papers": 7,
+      "top_cells": [
+        "equipment/general",
+        "manufacturing/general",
+        "geopolitics/euv",
         "technology/general"
       ]
     },
@@ -282,14 +282,14 @@
       "term": "qualitative",
       "kind": "curated",
       "seed": true,
-      "df": 3,
+      "df": 4,
       "match": {
         "type": "text",
         "forms": [
           "qualitative"
         ]
       },
-      "papers": 3,
+      "papers": 4,
       "top_cells": [
         "technology/nanoimprint",
         "geopolitics/nanoimprint",
