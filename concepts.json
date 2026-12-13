@@ -5,7 +5,7 @@
       "term": "Lithography Technology",
       "kind": "taxonomy",
       "seed": true,
-      "df": 904,
+      "df": 901,
       "match": {
         "type": "field",
         "field": "category",
@@ -17,7 +17,7 @@
         "technology/general",
         "technology/multi-patterning"
       ],
-      "papers": 904
+      "papers": 901
     },
     {
       "term": "Materials & Optics",
@@ -41,7 +41,7 @@
       "term": "Semiconductor Manufacturing",
       "kind": "taxonomy",
       "seed": true,
-      "df": 200,
+      "df": 198,
       "match": {
         "type": "field",
         "field": "category",
@@ -53,7 +53,7 @@
         "manufacturing/multi-patterning",
         "manufacturing/china"
       ],
-      "papers": 200
+      "papers": 198
     },
     {
       "term": "framework",

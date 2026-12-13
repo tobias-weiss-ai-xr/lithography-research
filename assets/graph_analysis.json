@@ -47,7 +47,7 @@
   {
    "id": "manufacturing",
    "name": "Semiconductor Manufacturing",
-   "count": 200,
+   "count": 198,
    "trajectory": {
     "2006": 2,
     "2007": 1,
@@ -59,13 +59,13 @@
    "momentum": {
     "id": "manufacturing",
     "name": "Manufacturing",
-    "total": 200,
+    "total": 198,
     "recent": 98,
     "prior": 54,
     "growth_pct": 81.5,
-    "recent_share": 0.49,
+    "recent_share": 0.495,
     "papers_per_month": 8.2,
-    "score": 130.5
+    "score": 131.0
    }
   },
   {
@@ -143,7 +143,7 @@
   {
    "id": "technology",
    "name": "Lithography Technology",
-   "count": 904,
+   "count": 901,
    "trajectory": {
     "1996": 2,
     "2016": 1,
@@ -158,13 +158,13 @@
    "momentum": {
     "id": "technology",
     "name": "Technology",
-    "total": 904,
+    "total": 901,
     "recent": 482,
     "prior": 175,
     "growth_pct": 175.4,
-    "recent_share": 0.533,
+    "recent_share": 0.535,
     "papers_per_month": 40.2,
-    "score": 228.7
+    "score": 228.9
    }
   }
  ],
@@ -182,7 +182,7 @@
   {
    "id": "euv",
    "name": "EUV Lithography",
-   "count": 835
+   "count": 833
   },
   {
    "id": "general",
@@ -197,12 +197,12 @@
   {
    "id": "multi-patterning",
    "name": "Multi-Patterning",
-   "count": 25
+   "count": 23
   },
   {
    "id": "nanoimprint",
    "name": "Nanoimprint Lithography",
-   "count": 229
+   "count": 228
   }
  ],
  "timeline": [
@@ -7499,7 +7499,7 @@
    "keyword": "self-sufficiency",
    "recent": 2,
    "total": 2,
-   "burst_score": 2.03,
+   "burst_score": 2.02,
    "recent_share": 0.0028
   },
   {
@@ -7512,7 +7512,7 @@
   {
    "keyword": "nanoimprint",
    "recent": 158,
-   "total": 256,
+   "total": 255,
    "burst_score": 1.25,
    "recent_share": 0.2213
   },
@@ -7520,7 +7520,7 @@
    "keyword": "multi-patterning",
    "recent": 6,
    "total": 10,
-   "burst_score": 1.22,
+   "burst_score": 1.21,
    "recent_share": 0.0084
   },
   {
@@ -7533,7 +7533,7 @@
   {
    "keyword": "photoresist",
    "recent": 108,
-   "total": 240,
+   "total": 239,
    "burst_score": 0.91,
    "recent_share": 0.1513
   },
@@ -7555,7 +7555,7 @@
    "keyword": "anamorphic",
    "recent": 11,
    "total": 47,
-   "burst_score": 0.48,
+   "burst_score": 0.47,
    "recent_share": 0.0154
   }
  ]

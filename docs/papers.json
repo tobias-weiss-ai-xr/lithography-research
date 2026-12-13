@@ -17138,16 +17138,6 @@
       "venue": "Extreme Ultraviolet Lithography (TOPS)"
     },
     {
-      "title": "Extreme-ultraviolet lithography",
-      "date": "",
-      "url": "https://doi.org/10.1036/1097-8542.yb040505",
-      "category": "technology",
-      "subcategory": "euv",
-      "authors": [],
-      "doi": "10.1036/1097-8542.yb040505",
-      "venue": "AccessScience"
-    },
-    {
       "title": "Extending EUV Lithography",
       "date": "2020-10",
       "url": "https://doi.org/10.1117/3.2581446.ch10",
@@ -17219,18 +17209,6 @@
       "abstract": "A theoretical examination has been undertaken to evaluate the performance of reflective coatings at normal incidence in the spectral region 40-70nm for applications in lithographic imaging systems. Aluminium based multilayer structures were found to offer the highest theoretical reflectance values i",
       "doi": "10.1364/eul.1996.rmc173",
       "venue": "Extreme Ultraviolet Lithography (TOPS)"
-    },
-    {
-      "title": "Photoresists for Extreme Ultraviolet Lithography",
-      "date": "",
-      "url": "https://doi.org/10.1117/3.769214.ch8",
-      "category": "technology",
-      "subcategory": "euv",
-      "authors": [
-        "Robert Brainard"
-      ],
-      "doi": "10.1117/3.769214.ch8",
-      "venue": "EUV Lithography"
     },
     {
       "title": "Tunable Positive/Negative Tone Switching in Sn-Based Extreme Ultraviolet Lithography Dry Resists: Mechanism and Sub-7 nm Patterning.",
@@ -17330,15 +17308,6 @@
       ],
       "doi": "10.1117/2.1201603.006371",
       "venue": "SPIE Newsroom"
-    },
-    {
-      "title": "Capillary-Driven Flow in Triangular Nanofluidic Channel Fabricated via Nanoimprint Lithography with Heterogeneous Semiconductor Materials",
-      "date": "",
-      "url": "https://doi.org/10.1021/acsomega.6c07925.s005",
-      "category": "technology",
-      "subcategory": "nanoimprint",
-      "authors": [],
-      "doi": "10.1021/acsomega.6c07925.s005"
     },
     {
       "title": "Dielectric Response Spectroscopy as Means to Investigate Interfacial Effects for Ultra-Thin Film Polymer-Based High NA EUV Lithography.",
@@ -17443,18 +17412,6 @@
       "venue": "2007 International Symposium on Semiconductor Manufacturing"
     },
     {
-      "title": "Implementation of CMP-based design rules and patterning practices",
-      "date": "",
-      "url": "https://doi.org/10.1109/asmc.1995.484326",
-      "category": "manufacturing",
-      "subcategory": "multi-patterning",
-      "authors": [
-        "L.E. Camilletti"
-      ],
-      "doi": "10.1109/asmc.1995.484326",
-      "venue": "Proceedings of SEMI Advanced Semiconductor Manufacturing Conference and Workshop"
-    },
-    {
       "title": "Enabling Double Patterning at the 32nm Node",
       "date": "2006-09",
       "url": "https://doi.org/10.1109/issm.2006.4493040",
@@ -17465,20 +17422,6 @@
       ],
       "doi": "10.1109/issm.2006.4493040",
       "venue": "2006 IEEE International Symposium on Semiconductor Manufacturing"
-    },
-    {
-      "title": "Performance analysis of multi-process semiconductor manufacturing equipment",
-      "date": "",
-      "url": "https://doi.org/10.1109/asmc.1990.111237",
-      "category": "manufacturing",
-      "subcategory": "multi-patterning",
-      "authors": [
-        "R.W. Atherton",
-        "F.T. Turner",
-        "L.F. Atherton"
-      ],
-      "doi": "10.1109/asmc.1990.111237",
-      "venue": "IEEE/SEMI Conference on Advanced Semiconductor Manufacturing Workshop"
     },
     {
       "title": "Non-PFAS biomass EUV resist for sustainable semiconductor manufacturing",

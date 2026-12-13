@@ -4,7 +4,7 @@
       "id": 0,
       "term": "Lithography Technology",
       "kind": "taxonomy",
-      "df": 904
+      "df": 901
     },
     {
       "id": 1,
@@ -16,7 +16,7 @@
       "id": 2,
       "term": "Semiconductor Manufacturing",
       "kind": "taxonomy",
-      "df": 200
+      "df": 198
     },
     {
       "id": 3,
@@ -266,13 +266,13 @@
     },
     {
       "source": 2,
-      "target": 8,
-      "weight": 3
+      "target": 6,
+      "weight": 4
     },
     {
       "source": 2,
-      "target": 6,
-      "weight": 4
+      "target": 8,
+      "weight": 3
     },
     {
       "source": 2,
@@ -343,6 +343,6 @@
   "stats": {
     "concepts": 27,
     "edges": 35,
-    "papers": 1450
+    "papers": 1445
   }
 }

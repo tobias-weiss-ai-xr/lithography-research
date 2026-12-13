@@ -5,8 +5,8 @@
 ## Top hubs (by PageRank)
 
 - **framework** — PR 0.2650, degree 12, df 160
-- **Lithography Technology** — PR 0.2335, degree 8, df 904
-- **Semiconductor Manufacturing** — PR 0.0907, degree 7, df 200
+- **Lithography Technology** — PR 0.2335, degree 8, df 901
+- **Semiconductor Manufacturing** — PR 0.0907, degree 7, df 198
 - **quantitative** — PR 0.0848, degree 8, df 42
 - **benchmark** — PR 0.0501, degree 6, df 22
 - **dataset** — PR 0.0499, degree 3, df 24

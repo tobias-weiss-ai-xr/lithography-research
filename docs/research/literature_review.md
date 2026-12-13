@@ -1,7 +1,7 @@
 # Literature Review
 
 **Generated:** 2026-12-13  
-**Corpus:** 1,450 papers across 7 categories
+**Corpus:** 1,445 papers across 7 categories
 
 > Synthesis of the corpus. Category insights are grounded in title/abstract analysis of the papers themselves.
 
@@ -11,16 +11,16 @@
 
 | Rank | Category | Papers |
 |------|----------|--------|
-| 1 | Lithography Technology | 904 |
+| 1 | Lithography Technology | 901 |
 | 2 | Materials & Optics | 216 |
-| 3 | Semiconductor Manufacturing | 200 |
+| 3 | Semiconductor Manufacturing | 198 |
 | 4 | Surveys & Reviews | 60 |
 | 5 | Lithography Equipment | 49 |
 | 6 | Geopolitics & Export Controls | 20 |
 | 7 | Market & Economics | 1 |
 
 **Time span:** 1996–2026 (median year 2015)
-**Dominant aspects:** EUV Lithography (835), General (323), Nanoimprint Lithography (229)
+**Dominant aspects:** EUV Lithography (833), General (323), Nanoimprint Lithography (228)
 
 ---
 
@@ -28,8 +28,8 @@
 
 | Category | Total | Last 12m | Prior 12m | Growth | 12-m share | Papers/mo |
 |----------|------:|---------:|----------:|-------:|----------:|----------:|
-| Technology | 904 | 482 | 175 | +175% | 53% | 40.2 |
-| Manufacturing | 200 | 98 | 54 | +82% | 49% | 8.2 |
+| Technology | 901 | 482 | 175 | +175% | 54% | 40.2 |
+| Manufacturing | 198 | 98 | 54 | +82% | 50% | 8.2 |
 | Survey | 60 | 23 | 16 | +44% | 38% | 1.9 |
 | Geopolitics | 20 | 16 | 0 | — | 80% | 1.3 |
 | Materials | 216 | 77 | 63 | +22% | 36% | 6.4 |
@@ -58,7 +58,7 @@
 
 ### Lithography Technology (`technology`)
 
-**Corpus size:** 904 papers
+**Corpus size:** 901 papers
 
 **Recent papers:**
 
@@ -82,7 +82,7 @@
 
 ### Semiconductor Manufacturing (`manufacturing`)
 
-**Corpus size:** 200 papers
+**Corpus size:** 198 papers
 
 **Recent papers:**
 
