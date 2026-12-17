@@ -1256,7 +1256,7 @@ Full paper list: [GitHub Pages site](https://tobias-weiss-ai-xr.github.io/lithog
 
 ##### 
 
-- [] **A review of nanoimprint lithography for high-volume semiconductor device manufacturing** *nano Online* [[paper](https://doi.org/10.1515/nano.0069.00006)]
+- [] **A review of nanoimprint lithography for high-volume semiconductor device manufacturing** *nano Online* [[paper](https://doi.org/10.1515/aot-2017-0020)]
 - [] **Capillary-Driven Flow in Triangular Nanofluidic Channel Fabricated via Nanoimprint Lithography with Heterogeneous Semiconductor Materials** [[paper](https://doi.org/10.1021/acsomega.6c07925.s005)]
 
 [⬆ Back to top](#paper-list)
