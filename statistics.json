@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "total_papers": 1454,
+    "total_papers": 1451,
     "generated_date": "2026-12",
     "taxonomy": {
       "categories": 7,
@@ -21,19 +21,20 @@
     "market": 1,
     "materials": 216,
     "survey": 60,
-    "technology": 908
+    "technology": 905
   },
   "by_subcategory": {
     "china": 11,
     "duv": 14,
-    "euv": 837,
+    "euv": 835,
     "general": 323,
     "high-na": 13,
     "multi-patterning": 25,
-    "nanoimprint": 231
+    "nanoimprint": 230
   },
   "by_year": {
     "1990": 1,
+    "1995": 1,
     "1996": 2,
     "1998": 1,
     "2002": 2,
@@ -44,6 +45,7 @@
     "2012": 1,
     "2015": 3,
     "2016": 1,
+    "2017": 1,
     "2019": 2,
     "2020": 8,
     "2022": 1,
@@ -53,8 +55,8 @@
     "2026": 690
   },
   "by_cell": {
-    "technology/euv": 579,
-    "technology/nanoimprint": 227,
+    "technology/euv": 577,
+    "technology/nanoimprint": 226,
     "manufacturing/general": 148,
     "materials/euv": 131,
     "materials/general": 81,
@@ -125,13 +127,13 @@
     {
       "id": "technology",
       "name": "Technology",
-      "total": 908,
+      "total": 905,
       "recent": 485,
       "prior": 175,
       "growth_pct": 177.1,
-      "recent_share": 0.534,
+      "recent_share": 0.536,
       "papers_per_month": 40.4,
-      "score": 230.5
+      "score": 230.7
     },
     {
       "id": "manufacturing",
@@ -215,6 +217,7 @@
     },
     "manufacturing": {
       "1990": 1,
+      "1995": 1,
       "2006": 2,
       "2007": 1,
       "2023": 9,
@@ -249,6 +252,7 @@
     "technology": {
       "1996": 2,
       "2016": 1,
+      "2017": 1,
       "2019": 1,
       "2020": 7,
       "2022": 1,
@@ -263,7 +267,7 @@
       "keyword": "self-sufficiency",
       "recent": 2,
       "total": 2,
-      "burst_score": 2.03,
+      "burst_score": 2.02,
       "recent_share": 0.0028
     },
     {
@@ -276,7 +280,7 @@
     {
       "keyword": "nanoimprint",
       "recent": 159,
-      "total": 258,
+      "total": 257,
       "burst_score": 1.25,
       "recent_share": 0.2218
     },
@@ -284,7 +288,7 @@
       "keyword": "multi-patterning",
       "recent": 6,
       "total": 10,
-      "burst_score": 1.22,
+      "burst_score": 1.21,
       "recent_share": 0.0084
     },
     {
@@ -297,7 +301,7 @@
     {
       "keyword": "photoresist",
       "recent": 108,
-      "total": 240,
+      "total": 239,
       "burst_score": 0.91,
       "recent_share": 0.1506
     },
@@ -325,7 +329,7 @@
   ],
   "source_breakdown": {
     "arxiv": 340,
-    "doi": 1088,
+    "doi": 1085,
     "other": 26
   },
   "venues": [

@@ -925,11 +925,6 @@ Full paper list: [GitHub Pages site](https://tobias-weiss-ai-xr.github.io/lithog
 - [1996] **Development of Extreme Ultraviolet Lithography along the European route** *Extreme Ultraviolet Lithography (TOPS)* [[paper](https://doi.org/10.1364/eul.1996.eww13)]
 - [1996] **Reflectance coatings for the vacuum/extreme ultraviolet region** *Extreme Ultraviolet Lithography (TOPS)* [[paper](https://doi.org/10.1364/eul.1996.rmc173)]
 
-##### 
-
-- [] **Extreme-ultraviolet lithography** *AccessScience* [[paper](https://doi.org/10.1036/1097-8542.yb040505)]
-- [] **Photoresists for Extreme Ultraviolet Lithography** *EUV Lithography* [[paper](https://doi.org/10.1117/3.769214.ch8)]
-
 [⬆ Back to top](#paper-list)
 
 #### DUV Lithography
@@ -1250,14 +1245,13 @@ Full paper list: [GitHub Pages site](https://tobias-weiss-ai-xr.github.io/lithog
 
 - [2019] **High Volume Semiconductor Manufacturing Using Nanoimprint Lithography** *2019 China Semiconductor Technology International Conference (CSTIC)* [[paper](https://doi.org/10.1109/cstic.2019.8755746)]
 
+##### 2017
+
+- [2017] **A review of nanoimprint lithography for high-volume semiconductor device manufacturing** *nano Online* [[paper](https://doi.org/10.1515/aot-2017-0020)]
+
 ##### 2016
 
 - [2016] **Nanoimprint lithography and nanodefect management for semiconductor fabrication** *SPIE Newsroom* [[paper](https://doi.org/10.1117/2.1201603.006371)]
-
-##### 
-
-- [] **A review of nanoimprint lithography for high-volume semiconductor device manufacturing** *nano Online* [[paper](https://doi.org/10.1515/aot-2017-0020)]
-- [] **Capillary-Driven Flow in Triangular Nanofluidic Channel Fabricated via Nanoimprint Lithography with Heterogeneous Semiconductor Materials** [[paper](https://doi.org/10.1021/acsomega.6c07925.s005)]
 
 [⬆ Back to top](#paper-list)
 
@@ -1437,13 +1431,13 @@ Full paper list: [GitHub Pages site](https://tobias-weiss-ai-xr.github.io/lithog
 - [2006] **Manufacturing Challenges in Double Patterning Lithography** *2006 IEEE International Symposium on Semiconductor Manufacturing* [[paper](https://doi.org/10.1109/issm.2006.4493084)]
 - [2006] **Enabling Double Patterning at the 32nm Node** *2006 IEEE International Symposium on Semiconductor Manufacturing* [[paper](https://doi.org/10.1109/issm.2006.4493040)]
 
+##### 1995
+
+- [1995] **Implementation of CMP-based design rules and patterning practices** *Proceedings of SEMI Advanced Semiconductor Manufacturing Conference and Workshop* [[paper](https://doi.org/10.1109/asmc.1995.484326)]
+
 ##### 1990
 
 - [1990] **Performance analysis of multi-process semiconductor manufacturing equipment** *IEEE/SEMI Conference on Advanced Semiconductor Manufacturing Workshop* [[paper](https://doi.org/10.1109/asmc.1990.111237)]
-
-##### 
-
-- [] **Implementation of CMP-based design rules and patterning practices** *Proceedings of SEMI Advanced Semiconductor Manufacturing Conference and Workshop* [[paper](https://doi.org/10.1109/asmc.1995.484326)]
 
 [⬆ Back to top](#paper-list)
 

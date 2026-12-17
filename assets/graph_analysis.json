@@ -50,6 +50,7 @@
    "count": 200,
    "trajectory": {
     "1990": 1,
+    "1995": 1,
     "2006": 2,
     "2007": 1,
     "2023": 9,
@@ -144,10 +145,11 @@
   {
    "id": "technology",
    "name": "Lithography Technology",
-   "count": 908,
+   "count": 905,
    "trajectory": {
     "1996": 2,
     "2016": 1,
+    "2017": 1,
     "2019": 1,
     "2020": 7,
     "2022": 1,
@@ -159,13 +161,13 @@
    "momentum": {
     "id": "technology",
     "name": "Technology",
-    "total": 908,
+    "total": 905,
     "recent": 485,
     "prior": 175,
     "growth_pct": 177.1,
-    "recent_share": 0.534,
+    "recent_share": 0.536,
     "papers_per_month": 40.4,
-    "score": 230.5
+    "score": 230.7
    }
   }
  ],
@@ -183,7 +185,7 @@
   {
    "id": "euv",
    "name": "EUV Lithography",
-   "count": 837
+   "count": 835
   },
   {
    "id": "general",
@@ -203,12 +205,17 @@
   {
    "id": "nanoimprint",
    "name": "Nanoimprint Lithography",
-   "count": 231
+   "count": 230
   }
  ],
  "timeline": [
   [
-   "1990-05",
+   "1990-09",
+   "manufacturing",
+   "multi-patterning"
+  ],
+  [
+   "1995-11",
    "manufacturing",
    "multi-patterning"
   ],
@@ -289,6 +296,11 @@
   ],
   [
    "2016-04",
+   "technology",
+   "nanoimprint"
+  ],
+  [
+   "2017-06",
    "technology",
    "nanoimprint"
   ],
@@ -7520,7 +7532,7 @@
    "keyword": "self-sufficiency",
    "recent": 2,
    "total": 2,
-   "burst_score": 2.03,
+   "burst_score": 2.02,
    "recent_share": 0.0028
   },
   {
@@ -7533,7 +7545,7 @@
   {
    "keyword": "nanoimprint",
    "recent": 159,
-   "total": 258,
+   "total": 257,
    "burst_score": 1.25,
    "recent_share": 0.2218
   },
@@ -7541,7 +7553,7 @@
    "keyword": "multi-patterning",
    "recent": 6,
    "total": 10,
-   "burst_score": 1.22,
+   "burst_score": 1.21,
    "recent_share": 0.0084
   },
   {
@@ -7554,7 +7566,7 @@
   {
    "keyword": "photoresist",
    "recent": 108,
-   "total": 240,
+   "total": 239,
    "burst_score": 0.91,
    "recent_share": 0.1506
   },

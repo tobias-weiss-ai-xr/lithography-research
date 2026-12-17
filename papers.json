@@ -20011,6 +20011,19 @@
   "venue": "International Conference on Extreme Ultraviolet Lithography"
  },
  {
+  "title": "A review of nanoimprint lithography for high-volume semiconductor device manufacturing",
+  "date": "2017-06",
+  "url": "https://doi.org/10.1515/aot-2017-0020",
+  "category": "technology",
+  "subcategory": "nanoimprint",
+  "authors": [
+   "Douglas J. Resnick",
+   "Jin Choi"
+  ],
+  "abstract": "",
+  "venue": "nano Online"
+ },
+ {
   "title": "Nanoimprint lithography and nanodefect management for semiconductor fabrication",
   "date": "2016-04",
   "url": "https://doi.org/10.1117/2.1201603.006371",
@@ -20222,8 +20235,20 @@
   "venue": "Extreme Ultraviolet Lithography (TOPS)"
  },
  {
+  "title": "Implementation of CMP-based design rules and patterning practices",
+  "date": "1995-11",
+  "url": "https://doi.org/10.1109/asmc.1995.484326",
+  "category": "manufacturing",
+  "subcategory": "multi-patterning",
+  "authors": [
+   "L.E. Camilletti"
+  ],
+  "abstract": "",
+  "venue": "Proceedings of SEMI Advanced Semiconductor Manufacturing Conference and Workshop"
+ },
+ {
   "title": "Performance analysis of multi-process semiconductor manufacturing equipment",
-  "date": "1990-05",
+  "date": "1990-09",
   "url": "https://doi.org/10.1109/asmc.1990.111237",
   "category": "manufacturing",
   "subcategory": "multi-patterning",
@@ -20234,62 +20259,5 @@
   ],
   "abstract": "",
   "venue": "IEEE/SEMI Conference on Advanced Semiconductor Manufacturing Workshop"
- },
- {
-  "title": "Extreme-ultraviolet lithography",
-  "date": "",
-  "url": "https://doi.org/10.1036/1097-8542.yb040505",
-  "category": "technology",
-  "subcategory": "euv",
-  "authors": [],
-  "abstract": "",
-  "venue": "AccessScience"
- },
- {
-  "title": "Photoresists for Extreme Ultraviolet Lithography",
-  "date": "",
-  "url": "https://doi.org/10.1117/3.769214.ch8",
-  "category": "technology",
-  "subcategory": "euv",
-  "authors": [
-   "Robert Brainard"
-  ],
-  "abstract": "",
-  "venue": "EUV Lithography"
- },
- {
-  "title": "A review of nanoimprint lithography for high-volume semiconductor device manufacturing",
-  "date": "",
-  "url": "https://doi.org/10.1515/aot-2017-0020",
-  "category": "technology",
-  "subcategory": "nanoimprint",
-  "authors": [
-   "Douglas J. Resnick",
-   "Jin Choi"
-  ],
-  "abstract": "",
-  "venue": "nano Online"
- },
- {
-  "title": "Capillary-Driven Flow in Triangular Nanofluidic Channel Fabricated via Nanoimprint Lithography with Heterogeneous Semiconductor Materials",
-  "date": "",
-  "url": "https://doi.org/10.1021/acsomega.6c07925.s005",
-  "category": "technology",
-  "subcategory": "nanoimprint",
-  "authors": [],
-  "abstract": "",
-  "venue": ""
- },
- {
-  "title": "Implementation of CMP-based design rules and patterning practices",
-  "date": "",
-  "url": "https://doi.org/10.1109/asmc.1995.484326",
-  "category": "manufacturing",
-  "subcategory": "multi-patterning",
-  "authors": [
-   "L.E. Camilletti"
-  ],
-  "abstract": "",
-  "venue": "Proceedings of SEMI Advanced Semiconductor Manufacturing Conference and Workshop"
  }
 ]
