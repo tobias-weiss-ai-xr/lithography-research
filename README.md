@@ -432,6 +432,7 @@ Full paper list: [GitHub Pages site](https://tobias-weiss-ai-xr.github.io/lithog
 - [2026] **Development and performance of a university-scale extreme ultraviolet (EUV) lithography source** *Review of Scientific Instruments* [[paper](https://doi.org/10.1063/5.0314577)]
 - [2026] **Irradiation-Source-Dependent Tone Conversion in Dry-Deposited Halogenated Amorphous Zeolitic Imidazolate Framework Resistsfor Electron-Beam and Extreme Ultraviolet Lithography** *ACS Applied Materials & Interfaces* [[paper](https://doi.org/10.1021/acsami.6c16414)]
 - [2026] **Charged Boundaries: Semiconductor Plasma and Quantum Devices** *IGI Global eBooks* [[paper](https://doi.org/10.4018/979-8-2600-0423-4.ch001)]
+- [2026] **High conversion efficiency of extreme ultraviolet light generation at 11 nm from a laser-produced Xe plasma** *Journal of Physics B Atomic Molecular and Optical Physics* [[paper](https://doi.org/10.1088/1361-6455/aeb082)]
 - [2026] **A Two-Mirror Faceted Projection System for EUV Lithography** [[paper](https://arxiv.org/abs/2609.11299)]
 - [2026] **Adaptive Substrate Support Based on Thin-Film Piezoelectric Actuators** [[paper](https://arxiv.org/abs/2609.18653)]
 - [2026] **Quantitative Fabrication-Error Reduction in Optomechanical Crystal using Proximity Error Correction** [[paper](https://arxiv.org/abs/2609.10741)]
@@ -462,6 +463,7 @@ Full paper list: [GitHub Pages site](https://tobias-weiss-ai-xr.github.io/lithog
 - [2026] **Ellipsometric Detection of Hydrogen Permeation Through Ultrathin Al2O3 and Y2O3 Layers** [[paper](https://doi.org/10.3990/1.9789036574396)]
 - [2026] **Molecular dynamics simulations for atomic-scale surface engineering toward intelligent adaptive manufacturing** *Journal of Manufacturing Processes* [[paper](https://doi.org/10.1016/j.jmapro.2026.09.011)]
 - [2026] **Tunable Positive/Negative Tone Switching in Sn-Based Extreme Ultraviolet Lithography Dry Resists: Mechanism and Sub-7 nm Patterning** *ACS Applied Materials & Interfaces* [[paper](https://doi.org/10.1021/acsami.6c17078)]
+- [2026] **Parameter optimization of extreme ultraviolet radiation from lithium targets driven by short-wavelength solid-state lasers** *Chinese Physics B* [[paper](https://doi.org/10.1088/1674-1056/aeab59)]
 - [2026] **Pulse-Duration Control of Subcycle Multiband Electron Dynamics Extends the High-Harmonic Cutoff in a Light-Driven Insulator** [[paper](https://arxiv.org/abs/2608.06129)]
 - [2026] **Vertical Gallium Oxide Isolated Source Electrode Field Effect Transistors (ISEFET) Without Planarization or Mid-Gap Acceptor Blocking Layers** [[paper](https://arxiv.org/abs/2608.12797)]
 - [2026] **A Passive Daytime Colored Radiative Cooler with DBR-Engineered Color Selectivity** [[paper](https://arxiv.org/abs/2608.15566)]
@@ -923,6 +925,11 @@ Full paper list: [GitHub Pages site](https://tobias-weiss-ai-xr.github.io/lithog
 - [1996] **Development of Extreme Ultraviolet Lithography along the European route** *Extreme Ultraviolet Lithography (TOPS)* [[paper](https://doi.org/10.1364/eul.1996.eww13)]
 - [1996] **Reflectance coatings for the vacuum/extreme ultraviolet region** *Extreme Ultraviolet Lithography (TOPS)* [[paper](https://doi.org/10.1364/eul.1996.rmc173)]
 
+##### 
+
+- [] **Extreme-ultraviolet lithography** *AccessScience* [[paper](https://doi.org/10.1036/1097-8542.yb040505)]
+- [] **Photoresists for Extreme Ultraviolet Lithography** *EUV Lithography* [[paper](https://doi.org/10.1117/3.769214.ch8)]
+
 [⬆ Back to top](#paper-list)
 
 #### DUV Lithography
@@ -1025,6 +1032,7 @@ Full paper list: [GitHub Pages site](https://tobias-weiss-ai-xr.github.io/lithog
 - [2026] **Interpreting Mechano‐Virucidal Activity: Comment on “Designing Scalable Mechano‐Virucidal Nanostructured Acrylic Surfaces for Enhanced Viral Inactivation”** *Advanced Science* [[paper](https://doi.org/10.1002/advs.78946)]
 - [2026] **Engineering performant SERS-active platforms: the evolution of thermal nanoimprint lithography in plasmonics** *Frontiers in Nanotechnology* [[paper](https://doi.org/10.3389/fnano.2026.2013827)]
 - [2026] **Surrogate-driven end-to-end fabrication optimization for nanoimprinted free-form micro-optics in MicroLED HUDs** *Research Square* [[paper](https://doi.org/10.21203/rs.3.rs-11604421/v1)]
+- [2026] **Template-Assisted Fabrication and Interfacial Nanowelding of 3D Silver Nanowire Networks for Tunable Polarization-Dependent Optical Response** *Nanotechnology* [[paper](https://doi.org/10.1088/1361-6528/aec608)]
 - [2026] **Parameter Investigation for Stamp Manufacturing of Complex 3D Geometries Using Nanoimprint Lithography** *Advanced Materials Technologies* [[paper](https://doi.org/10.1002/admt.71426)]
 - [2026] **Designing Stable Photoresists Using Polymers With Photoinduced Reversible Solid‐to‐Liquid Transitions for Nanoimprint Lithography** *Small* [[paper](https://doi.org/10.1002/smll.76466)]
 - [2026] **Wavefront distortion in AR waveguide combiners induced by nanoimprint lithography surface relief grating deformation** *Industrial Optical Devices and Systems (ODS)* [[paper](https://doi.org/10.1117/12.3113111)]
@@ -1246,6 +1254,11 @@ Full paper list: [GitHub Pages site](https://tobias-weiss-ai-xr.github.io/lithog
 
 - [2016] **Nanoimprint lithography and nanodefect management for semiconductor fabrication** *SPIE Newsroom* [[paper](https://doi.org/10.1117/2.1201603.006371)]
 
+##### 
+
+- [] **A review of nanoimprint lithography for high-volume semiconductor device manufacturing** *nano Online* [[paper](https://doi.org/10.1515/nano.0069.00006)]
+- [] **Capillary-Driven Flow in Triangular Nanofluidic Channel Fabricated via Nanoimprint Lithography with Heterogeneous Semiconductor Materials** [[paper](https://doi.org/10.1021/acsomega.6c07925.s005)]
+
 [⬆ Back to top](#paper-list)
 
 #### General
@@ -1423,6 +1436,14 @@ Full paper list: [GitHub Pages site](https://tobias-weiss-ai-xr.github.io/lithog
 
 - [2006] **Manufacturing Challenges in Double Patterning Lithography** *2006 IEEE International Symposium on Semiconductor Manufacturing* [[paper](https://doi.org/10.1109/issm.2006.4493084)]
 - [2006] **Enabling Double Patterning at the 32nm Node** *2006 IEEE International Symposium on Semiconductor Manufacturing* [[paper](https://doi.org/10.1109/issm.2006.4493040)]
+
+##### 1990
+
+- [1990] **Performance analysis of multi-process semiconductor manufacturing equipment** *IEEE/SEMI Conference on Advanced Semiconductor Manufacturing Workshop* [[paper](https://doi.org/10.1109/asmc.1990.111237)]
+
+##### 
+
+- [] **Implementation of CMP-based design rules and patterning practices** *Proceedings of SEMI Advanced Semiconductor Manufacturing Conference and Workshop* [[paper](https://doi.org/10.1109/asmc.1995.484326)]
 
 [⬆ Back to top](#paper-list)
 

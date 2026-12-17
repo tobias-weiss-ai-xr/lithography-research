@@ -1172,6 +1172,20 @@
   "venue": "Zenodo (CERN European Organization for Nuclear Research)"
  },
  {
+  "title": "Template-Assisted Fabrication and Interfacial Nanowelding of 3D Silver Nanowire Networks for Tunable Polarization-Dependent Optical Response",
+  "date": "2026-11",
+  "url": "https://doi.org/10.1088/1361-6528/aec608",
+  "category": "technology",
+  "subcategory": "nanoimprint",
+  "authors": [
+   "Yangdong Wen",
+   "Ran Xiong",
+   "Yuanping Zhang"
+  ],
+  "abstract": "Three-dimensional (3D) metallic nanostructures hold unparalleled promise for revolutionary optoelectronic devices, yet their deterministic and defect-free fabrication at the nanoscale remains a formidable challenge. Here, we demonstrate a robust and versatile fabrication strategy for 3D silver (Ag) nanowire networks by synergistically integrating ultraviolet nanoimprint lithography (UV-NIL), nanotransfer printing, and thermal nanowelding. Utilizing two distinct polymer templates, we successfully engineered six archetypal configurations of multilayered 3D Ag nanowire networks. Scanning electron microscopy (SEM) characterization reveals exceptional structural integrity and long-range periodicity, demonstrating that template geometry can precisely manipulate the stacked morphology of the nanowires. Notably, transmission electron microscopy (TEM) and high-resolution TEM (HRTEM) analyses confirm the formation of metallurgically stable, atomic-scale bonded junctions at the crossed nanowire interfaces, verifying that thermal nanowelding significantly enhances the interfacial bonding quality. Consequently, these 3D networks exhibit highly tunable, polarization-dependent optical transmission spectra and distinct CIE 1931 chromaticity profiles. We show that the spectral resonance, peak intensity, and coloristic output can be precisely tailored by modulating the stacking configurations, template geometries, and metal deposition thicknesses. This work provides a powerful platform for the deterministic manufacturing of multilayered 3D metallic nanostructures, holding immense potential for advanced applications in polarization-selective optics, structural color filtering, optical encryption, and high-security anti-counterfeiting.",
+  "venue": "Nanotechnology"
+ },
+ {
   "title": "Digital twin for full field-of-view Fraunhofer holographic patterning",
   "date": "2026-10",
   "url": "https://arxiv.org/abs/2610.02518",
@@ -2464,6 +2478,20 @@
   "venue": "RECERCAT (Consorci de Serveis Universitaris de Catalunya)"
  },
  {
+  "title": "High conversion efficiency of extreme ultraviolet light generation at 11 nm from a laser-produced Xe plasma",
+  "date": "2026-10",
+  "url": "https://doi.org/10.1088/1361-6455/aeb082",
+  "category": "technology",
+  "subcategory": "euv",
+  "authors": [
+   "Chaohui Wang",
+   "Zhuo Xie",
+   "Yinping Dou"
+  ],
+  "abstract": "Abstract Laser-produced xenon (Xe) plasma can emit extreme ultraviolet (EUV) radiation around 11.2 nm, which is regarded as a promising candidate for next EUV lithography due to its debris-free, long-term stable fuel supply and easy operation. However, the inherent free expansion of gas targets in vacuum distorts the gas density distribution, thereby lowering the EUV conversion efficiency (CE). This study simulates the CE of 11.2 nm EUV emitted from laser-produced Xe plasmas at axial positions of 0.50\u20131.50 mm away from the nozzle exit, under gas pressures ranging from 4\u2013100 bar. The gas density distributions obtained from simulations are experimentally verified with a Nomarski interferometer, while the calculated EUV spectra were validated via EUV experimental spectroscopy. The results indicate that increasing the Xe pressure and positioning the laser focus closer to the nozzle exit improve both the laser absorption fraction and radiative conversion ratio, while slightly degrading the spectral purity. A maximum CE of approximately 7.8% is obtained at 11.2 nm within a 2% bandwidth. Furthermore, it is found that the emission region becomes smaller closer to the nozzle exit , offering a means to control source size. This work establishes, for the first time, a comprehensive theoretical framework for predicting and optimizing the CE of Xe-based EUV sources, and demonstrates its application potential for next-generation high-volume manufacturing lithography.",
+  "venue": "Journal of Physics B Atomic Molecular and Optical Physics"
+ },
+ {
   "title": "A Two-Mirror Faceted Projection System for EUV Lithography",
   "date": "2026-09",
   "url": "https://arxiv.org/abs/2609.11299",
@@ -3277,6 +3305,20 @@
   ],
   "abstract": "As integrated circuit technology scales toward the Angstrom era, the limitations of traditional spin-coated wet photoresists-specifically regarding stochastic defects and pattern collapse-have become critical bottlenecks for high-numerical-aperture extreme ultraviolet (high-NA EUV) lithography. Consequently, dry photoresists deposited via molecular layer deposition (MLD) have emerged as a transformative solution, offering atomic-level thickness control and superior uniformity. Here, we report a tin-based hybrid dry photoresist synthesized via MLD using tetrakis(dimethylamino)tin and 2-butene-1,4-diol. A distinctive feature of this material is its tunable polarity, governed by the development modality: wet development in an ammonia solution yields a positive-tone resist, while dry development using fluorine-based inductively coupled plasma (ICP) etching results in a negative-tone profile. Under 50 keV electron beam exposure (wet development) conditions, we achieved an outstanding resolution limit of 7 nm for a single line, whilst under EUV exposure conditions, we achieved a resolution limit of 18 nm for a single line. To decode the underlying physics of this dual-tone behavior, we employed a rigorous multiscale approach combining in-situ characterization (XPS, TEM, EDS, and EUV-irradiated mass spectrometry) with density functional theory (DFT) calculations. These theoretical and experimental insights elucidate the specific bond-breaking and reorganization mechanisms driving the polarity switch. This work not only presents a high-performance candidate for next-generation lithography but also establishes a fundamental framework for the mechanistic design of advanced dry photoresists.",
   "venue": "ACS Applied Materials & Interfaces"
+ },
+ {
+  "title": "Parameter optimization of extreme ultraviolet radiation from lithium targets driven by short-wavelength solid-state lasers",
+  "date": "2026-09",
+  "url": "https://doi.org/10.1088/1674-1056/aeab59",
+  "category": "technology",
+  "subcategory": "euv",
+  "authors": [
+   "Jie Lin",
+   "Wen-Jing Fei",
+   "Yun Yuan"
+  ],
+  "abstract": "Abstract Short-wavelength solid-state lasers are considered promising drivers for next-generation extreme ultraviolet (EUV) lithography sources owing to their compact architecture and high electro-optical conversion effciency. Using a one-dimensional radiation-hydrodynamic model, the EUV emission characteristics of laser-driven Li plasmas were investigated, and the dependence of the in-band conversion effciency (CE) within a 2% bandwidth centered at 13.5 nm on laser wavelength and intensity was analyzed. The results show that the optimal laser intensity increases with decreasing wavelength, while the CE exhibits a nonmonotonic dependence on wavelength. A maximum CE of 2.5% was obtained at a wavelength of 0.5 \u03bcm and an intensity of 6 \u00d7 10 10 W/cm 2 , accompanied by a relatively high spectral purity (SP) of 22.4%. Further analysis reveals that shorter wavelengths shift laser energy deposition toward denser plasma regions, thereby increasing the radiation effciency. However, the resulting increase in plasma optical depth enhances radiation self-absorption and re-emission processes, leading to spectral broadening and a reduction in SP. The evolution of the CE is therefore governed by the competition between radiation enhancement and spectral broadening. To boost optimization effciency, the enhanced Bayesian optimization framework identified the reference global optimum within 25 total objective-function evaluations in a representative run, compared with 272 simulations required for exhaustive grid scanning. Additional comparisons with available Li-target experiments show good agreement in the CE-intensity trends and major EUV spectral features. These results provide physical insight into short-wavelength laser-driven Li-plasma EUV emission and demonstrate the potential of Bayesian optimization for effcient parameter optimization of laser-driven EUV sources.",
+  "venue": "Chinese Physics B"
  },
  {
   "title": "Sub-Nanometer Lithography Alignment and Zero-Entropy Thermal Cancellation via 4D Spatiotemporal Phonon Phase Resonance",
@@ -20178,5 +20220,76 @@
   ],
   "abstract": "A theoretical examination has been undertaken to evaluate the performance of reflective coatings at normal incidence in the spectral region 40-70nm for applications in lithographic imaging systems. Aluminium based multilayer structures were found to offer the highest theoretical reflectance values i",
   "venue": "Extreme Ultraviolet Lithography (TOPS)"
+ },
+ {
+  "title": "Performance analysis of multi-process semiconductor manufacturing equipment",
+  "date": "1990-05",
+  "url": "https://doi.org/10.1109/asmc.1990.111237",
+  "category": "manufacturing",
+  "subcategory": "multi-patterning",
+  "authors": [
+   "R.W. Atherton",
+   "F.T. Turner",
+   "L.F. Atherton"
+  ],
+  "abstract": "",
+  "venue": "IEEE/SEMI Conference on Advanced Semiconductor Manufacturing Workshop"
+ },
+ {
+  "title": "Extreme-ultraviolet lithography",
+  "date": "",
+  "url": "https://doi.org/10.1036/1097-8542.yb040505",
+  "category": "technology",
+  "subcategory": "euv",
+  "authors": [],
+  "abstract": "",
+  "venue": "AccessScience"
+ },
+ {
+  "title": "Photoresists for Extreme Ultraviolet Lithography",
+  "date": "",
+  "url": "https://doi.org/10.1117/3.769214.ch8",
+  "category": "technology",
+  "subcategory": "euv",
+  "authors": [
+   "Robert Brainard"
+  ],
+  "abstract": "",
+  "venue": "EUV Lithography"
+ },
+ {
+  "title": "A review of nanoimprint lithography for high-volume semiconductor device manufacturing",
+  "date": "",
+  "url": "https://doi.org/10.1515/nano.0069.00006",
+  "category": "technology",
+  "subcategory": "nanoimprint",
+  "authors": [
+   "Douglas J. Resnick",
+   "Jin Choi"
+  ],
+  "abstract": "",
+  "venue": "nano Online"
+ },
+ {
+  "title": "Capillary-Driven Flow in Triangular Nanofluidic Channel Fabricated via Nanoimprint Lithography with Heterogeneous Semiconductor Materials",
+  "date": "",
+  "url": "https://doi.org/10.1021/acsomega.6c07925.s005",
+  "category": "technology",
+  "subcategory": "nanoimprint",
+  "authors": [],
+  "abstract": "",
+  "venue": ""
+ },
+ {
+  "title": "Implementation of CMP-based design rules and patterning practices",
+  "date": "",
+  "url": "https://doi.org/10.1109/asmc.1995.484326",
+  "category": "manufacturing",
+  "subcategory": "multi-patterning",
+  "authors": [
+   "L.E. Camilletti"
+  ],
+  "abstract": "",
+  "venue": "Proceedings of SEMI Advanced Semiconductor Manufacturing Conference and Workshop"
  }
 ]

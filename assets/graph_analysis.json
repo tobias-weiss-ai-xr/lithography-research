@@ -47,8 +47,9 @@
   {
    "id": "manufacturing",
    "name": "Semiconductor Manufacturing",
-   "count": 198,
+   "count": 200,
    "trajectory": {
+    "1990": 1,
     "2006": 2,
     "2007": 1,
     "2023": 9,
@@ -59,13 +60,13 @@
    "momentum": {
     "id": "manufacturing",
     "name": "Manufacturing",
-    "total": 198,
+    "total": 200,
     "recent": 98,
     "prior": 54,
     "growth_pct": 81.5,
-    "recent_share": 0.495,
+    "recent_share": 0.49,
     "papers_per_month": 8.2,
-    "score": 131.0
+    "score": 130.5
    }
   },
   {
@@ -143,7 +144,7 @@
   {
    "id": "technology",
    "name": "Lithography Technology",
-   "count": 901,
+   "count": 908,
    "trajectory": {
     "1996": 2,
     "2016": 1,
@@ -153,18 +154,18 @@
     "2023": 55,
     "2024": 187,
     "2025": 181,
-    "2026": 466
+    "2026": 469
    },
    "momentum": {
     "id": "technology",
     "name": "Technology",
-    "total": 901,
-    "recent": 482,
+    "total": 908,
+    "recent": 485,
     "prior": 175,
-    "growth_pct": 175.4,
-    "recent_share": 0.535,
-    "papers_per_month": 40.2,
-    "score": 228.9
+    "growth_pct": 177.1,
+    "recent_share": 0.534,
+    "papers_per_month": 40.4,
+    "score": 230.5
    }
   }
  ],
@@ -182,7 +183,7 @@
   {
    "id": "euv",
    "name": "EUV Lithography",
-   "count": 833
+   "count": 837
   },
   {
    "id": "general",
@@ -197,15 +198,20 @@
   {
    "id": "multi-patterning",
    "name": "Multi-Patterning",
-   "count": 23
+   "count": 25
   },
   {
    "id": "nanoimprint",
    "name": "Nanoimprint Lithography",
-   "count": 228
+   "count": 231
   }
  ],
  "timeline": [
+  [
+   "1990-05",
+   "manufacturing",
+   "multi-patterning"
+  ],
   [
    "1996-01",
    "technology",
@@ -6449,6 +6455,11 @@
   [
    "2026-09",
    "technology",
+   "euv"
+  ],
+  [
+   "2026-09",
+   "technology",
    "general"
   ],
   [
@@ -6894,6 +6905,11 @@
   [
    "2026-10",
    "technology",
+   "euv"
+  ],
+  [
+   "2026-10",
+   "technology",
    "general"
   ],
   [
@@ -7387,6 +7403,11 @@
    "nanoimprint"
   ],
   [
+   "2026-11",
+   "technology",
+   "nanoimprint"
+  ],
+  [
    "2026-12",
    "technology",
    "euv"
@@ -7482,16 +7503,16 @@
    "papers": 12
   },
   {
+   "name": "Nanotechnology",
+   "papers": 11
+  },
+  {
    "name": "Applied Optics",
    "papers": 11
   },
   {
    "name": "Small",
    "papers": 11
-  },
-  {
-   "name": "ACS Applied Materials & Interfaces",
-   "papers": 10
   }
  ],
  "keyword_bursts": [
@@ -7499,7 +7520,7 @@
    "keyword": "self-sufficiency",
    "recent": 2,
    "total": 2,
-   "burst_score": 2.02,
+   "burst_score": 2.03,
    "recent_share": 0.0028
   },
   {
@@ -7507,20 +7528,20 @@
    "recent": 15,
    "total": 17,
    "burst_score": 1.79,
-   "recent_share": 0.021
+   "recent_share": 0.0209
   },
   {
    "keyword": "nanoimprint",
-   "recent": 158,
-   "total": 255,
+   "recent": 159,
+   "total": 258,
    "burst_score": 1.25,
-   "recent_share": 0.2213
+   "recent_share": 0.2218
   },
   {
    "keyword": "multi-patterning",
    "recent": 6,
    "total": 10,
-   "burst_score": 1.21,
+   "burst_score": 1.22,
    "recent_share": 0.0084
   },
   {
@@ -7528,35 +7549,35 @@
    "recent": 13,
    "total": 22,
    "burst_score": 1.2,
-   "recent_share": 0.0182
+   "recent_share": 0.0181
   },
   {
    "keyword": "photoresist",
    "recent": 108,
-   "total": 239,
+   "total": 240,
    "burst_score": 0.91,
-   "recent_share": 0.1513
+   "recent_share": 0.1506
   },
   {
    "keyword": "optical proximity correction",
    "recent": 27,
    "total": 86,
    "burst_score": 0.64,
-   "recent_share": 0.0378
+   "recent_share": 0.0377
   },
   {
    "keyword": "line edge roughness",
    "recent": 25,
    "total": 82,
    "burst_score": 0.62,
-   "recent_share": 0.035
+   "recent_share": 0.0349
   },
   {
    "keyword": "anamorphic",
    "recent": 11,
    "total": 47,
    "burst_score": 0.47,
-   "recent_share": 0.0154
+   "recent_share": 0.0153
   }
  ]
 }
