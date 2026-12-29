@@ -199,6 +199,7 @@ Full paper list: [GitHub Pages site](https://tobias-weiss-ai-xr.github.io/lithog
   - [EUV Lithography](#euv-lithography)
   - [DUV Lithography](#duv-lithography)
   - [Multi-Patterning](#multi-patterning)
+  - [Nanoimprint Lithography](#nanoimprint-lithography)
   - [China-Specific](#china-specific)
   - [General](#general)
 - [📚 Geopolitics & Export Controls](#geopolitics-&-export-controls)
@@ -228,9 +229,13 @@ Full paper list: [GitHub Pages site](https://tobias-weiss-ai-xr.github.io/lithog
 - [2026] **Mechanical Excitation of the Changbaishan/Paektu Magma System by Punggye-ri Underground Nuclear Testing and Systemic Risk Assessment for the Korean Semiconductor Mega-Cluster** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.22819197)]
 - [2026] **Sub-Nanometer Lithography Alignment and Zero-Entropy Thermal Cancellation via 4D Spatiotemporal Phonon Phase Resonance** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.21884869)]
 - [2026] **Tecnología y Guerra: un apunte sobre la lucha del silicio** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.21643329)]
+- [2026] **World-First Realization of Dynamical Quasi-Superconductivity in Phase-Engineered Active Conductors Bypassing Ambient Thermal Dissipation Limits** *Research Square* [[paper](https://doi.org/10.21203/rs.3.rs-10741245/v1)]
+- [2026] **Evolution of Photolithography in Semiconductor Manufacturing** *Wiley eBooks* [[paper](https://doi.org/10.1002/9781394406517.ch16)]
 - [2026] **When the Light Source Is the Bottleneck: Subsystem Innovation and Production-Regime Readiness in EUV Lithography** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.21272343)]
 - [2026] **The Silicon Shield and Global Tech's Most Exploitable Slaves: Deconstructing Taiwan's Vanishing Discourse Power and the Delusion of Semiconductor Complacency** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.21650250)]
 - [2026] **Impedance Analyzer and Triggering System for Microfluidic Cell Sorting; The History of Photolithography** *Libra* [[paper](https://doi.org/10.18130/agqt-tr55)]
+- [2026] **Tin and lead particle ejection in the presence of hydrogen radicals tin & lead cold spitting** *Illinois Digital Environment for Access to Learning and Scholarship (University of Illinois at Urbana-Champaign)* [[paper](https://hdl.handle.net/2142/134711)]
+- [2026] **Sn-H2 diffusion and vapor transport from the fluid flow regime into the transition flow regime.** *Illinois Digital Environment for Access to Learning and Scholarship (University of Illinois at Urbana-Champaign)* [[paper](https://hdl.handle.net/2142/134705)]
 - [2026] **LA RIVOLUZIONE HIGH-NA EUV Guida pratica ai sistemi ASML di nuova generazione** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.19914082)]
 - [2026] **3-pitch cDBO a novel overlay mark with process robustness for advanced logic devices** [[paper](https://doi.org/10.1117/12.3088399)]
 - [2026] **Time-resolved spectroscopic investigation of N2/H2 nanosecond pulsed discharges and EUV-induced low-temperature plasmas** *Institutional Research Information System (Università degli Studi di Trento)* [[paper](https://hdl.handle.net/11572/476010)]
@@ -245,6 +250,7 @@ Full paper list: [GitHub Pages site](https://tobias-weiss-ai-xr.github.io/lithog
 - [2025] **Priced for perfection: an equity research analysis of ASML amidst structural dominance and the limits of ai Euphoria - historical financial analysis, financial projections, multiple valuation & valuation aggregation** *New University of Lisbon's Repository (New University of Lisbon)* [[paper](https://hdl.handle.net/10362/203273)]
 - [2025] **Pixelated source polarization optimization for hyper-NA EUV lithography** [[paper](https://doi.org/10.1117/12.3073013)]
 - [2025] **Real-time observation of EUV-induced blister formation at various sample temperatures in pellicle-like materials** [[paper](https://doi.org/10.1117/12.3067954)]
+- [2025] **Wafer alignment measurement in lithography systems based on vortex beam interference** *Optics Express* [[paper](https://doi.org/10.1364/oe.573583)]
 - [2025] **The performance evaluation of at-resolution stitching on NXE** [[paper](https://doi.org/10.1117/12.3066067)]
 - [2025] **Analysis of patent activity in the field of lithographic equipment manufacturing** *Proceedings of the Russian higher school Academy of sciences* [[paper](https://doi.org/10.17212/1727-2769-2025-3-62-75)]
 - [2025] **The application advances of cordierite materials in photolithography** [[paper](https://doi.org/10.1117/12.3069977)]
@@ -253,14 +259,17 @@ Full paper list: [GitHub Pages site](https://tobias-weiss-ai-xr.github.io/lithog
 - [2025] **Scaling EUV and holistic lithography to support Moore’s Law through the AI era** [[paper](https://doi.org/10.1117/12.3059296)]
 - [2025] **EUV optics portfolio extended: first high-NA systems delivered and showing excellent imaging results** [[paper](https://doi.org/10.1117/12.3051098)]
 - [2025] **The Era of High-NA EUV Lithography Has Arrived!** *Journal of Micro/Nanopatterning Materials and Metrology* [[paper](https://doi.org/10.1117/1.jmm.24.1.010101)]
+- [2025] **光刻技术与光刻胶材料的进展与未来趋势** *Chinese Journal of Lasers* [[paper](https://doi.org/10.3788/cjl241363)]
 
 ##### 2024
 
 - [2024] **Unveiling the individual impact of hydrogen radicals and vacuum EUV photons on pellicle-like materials under varying thermal conditions** [[paper](https://doi.org/10.1117/12.3034549)]
 - [2024] **Addressing Moore's law challenges to unleash AI opportunities** [[paper](https://doi.org/10.1117/12.3039297)]
+- [2024] **Substantial dose reduction using dry deposited underlayer for EUV lithography while maintaining roughness and minimizing defects** *International Conference on Extreme Ultraviolet Lithography* [[paper](https://doi.org/10.1117/12.3034575)]
 - [2024] **Spin-on Metal Oxide Hard Mask as Underlayer for EUV Lithography with Chemically Amplified Resist** *Journal of Photopolymer Science and Technology* [[paper](https://doi.org/10.2494/photopolymer.37.327)]
 - [2024] **EUV lithography: LER design, mask, and wafer impact** [[paper](https://dx.doi.org/10.1117/12.3011038)]
 - [2024] **Robust Spare Parts Inventory Management with Emergency Shipments** *SSRN Electronic Journal* [[paper](https://dx.doi.org/10.2139/ssrn.4899665)]
+- [2024] **超快极紫外光源产生及其在半导体检测中的应用（特邀）** *Acta Optica Sinica* [[paper](https://doi.org/10.3788/aos241119)]
 
 ##### 2023
 
@@ -288,6 +297,10 @@ Full paper list: [GitHub Pages site](https://tobias-weiss-ai-xr.github.io/lithog
 
 #### Nanoimprint Lithography
 
+##### 2026
+
+- [2026] **Topography control using inkjet adaptive planarization: results and challenges** *SPIE Novel Patterning Technologies* [[paper](https://doi.org/10.1117/12.3092728)]
+
 ##### 2025
 
 - [2025] **Nanoimprint Lithography Performance Advances for Nanofabrication** [[paper](https://doi.org/10.23919/moc65514.2025.11269294)]
@@ -303,8 +316,11 @@ Full paper list: [GitHub Pages site](https://tobias-weiss-ai-xr.github.io/lithog
 ##### 2026
 
 - [2026] **The Willow Quantum-Photonic Regime Shift and the CMOS Semiconductor CapEx Cliff: Structural Fragility of the Nikkei 225 at the 70,000-Yen Ceiling — Sub-Threshold AlphaQubit Scaling, Price-Weighted Index Concentration Contagion, and Deterministic QFS-zkVM Sovereign Portfolio Rebalancing** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.23353508)]
+- [2026] **Learning-to-Wait for Interpretable Dynamic Matching** *TU/e Research Portal* [[paper](https://research.tue.nl/en/studenttheses/162c81be-a5cf-4e40-8ea1-0b592f5ca996)]
 - [2026] **Structure without a threat; ASML as the limiting case of Katz (1987)** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.21461193)]
 - [2026] **Lithography** *Synthesis lectures on engineering, science, and technology* [[paper](https://doi.org/10.1007/978-3-032-04000-8_5)]
+- [2026] **Towards design space exploration of industrial distributed cyber-physical systems** *Leiden Repository (Leiden University)* [[paper](https://hdl.handle.net/1887/4310251)]
+- [2026] **Chokepoint Analysis of the Global Semiconductor Supply Chain and Its Geopolitical Implications for Technology Security** *SSRN Electronic Journal* [[paper](https://doi.org/10.2139/ssrn.7587480)]
 
 ##### 2025
 
@@ -339,6 +355,9 @@ Full paper list: [GitHub Pages site](https://tobias-weiss-ai-xr.github.io/lithog
 - [2026] **Reliability and Automation Engineering of Semiconductor Process Equipment** *International Journal of Recent Advances in Science and Technology* [[paper](https://ijrast.in/index.php/ijrast/article/view/200)]
 - [2026] **Mirrorless EUV Exposure Using Seeded Superfluorescence: A Basic Concept of the "Mask-in-Amplifier" Lithography** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.24831080)]
 - [2026] **Glucose-embedded carbon-dot solid-state emitters coupled to periodically nanostructured indium tin oxide for narrowband violet emission** *Optics & Laser Technology* [[paper](https://doi.org/10.1016/j.optlastec.2026.117312)]
+- [2026] **Photolithography Fundamentals: DUV, EUV & High-NA Scaling** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.24989726)]
+- [2026] **Proximal Siloxane Hybridization of Tin–Oxo Clusters for Improved Nanopatterning Performance in Electron-Beam and Extreme Ultraviolet Lithography** *Nano Letters* [[paper](https://doi.org/10.1021/acs.nanolett.6c05646)]
+- [2026] **Metaoptics for extreme ultraviolet light** *TUGraz OPEN Library (Graz University of Technology)* [[paper](https://doi.org/10.3217/025zs-7zj50)]
 - [2026] **Mueller Matrix Decomposition for a General Rotating Compensator Ellipsometer** [[paper](https://arxiv.org/abs/2611.05545)]
 - [2026] **Bringing Dark States to Light after Frustrated Tunneling Ionization** [[paper](https://arxiv.org/abs/2611.07764)]
 - [2026] **BIC-Engineered Silicon Nitride Microring Resonators Enabled by an Etch-Free Laser-Writing Approach** [[paper](https://arxiv.org/abs/2611.06167)]
@@ -464,6 +483,11 @@ Full paper list: [GitHub Pages site](https://tobias-weiss-ai-xr.github.io/lithog
 - [2026] **Molecular dynamics simulations for atomic-scale surface engineering toward intelligent adaptive manufacturing** *Journal of Manufacturing Processes* [[paper](https://doi.org/10.1016/j.jmapro.2026.09.011)]
 - [2026] **Tunable Positive/Negative Tone Switching in Sn-Based Extreme Ultraviolet Lithography Dry Resists: Mechanism and Sub-7 nm Patterning** *ACS Applied Materials & Interfaces* [[paper](https://doi.org/10.1021/acsami.6c17078)]
 - [2026] **Parameter optimization of extreme ultraviolet radiation from lithium targets driven by short-wavelength solid-state lasers** *Chinese Physics B* [[paper](https://doi.org/10.1088/1674-1056/aeab59)]
+- [2026] **Optimization of hydrogen buffer gas on tin transport for extreme ultraviolet lithography** *Physics of Fluids* [[paper](https://doi.org/10.1063/5.0323520)]
+- [2026] **Revealing Structure-Driven Performance of Molecular-Atomic Layer Deposited Resists for Extreme Ultraviolet Lithography through In Situ Analysis** *ACS Nano* [[paper](https://doi.org/10.1021/acsnano.6c10856)]
+- [2026] **Enhanced durability of carbon nanotube pellicles for EUV lithography** *International Conference on Extreme Ultraviolet Lithography* [[paper](https://doi.org/10.1117/12.3118212)]
+- [2026] **Interpretable Grey Box AI for Plasma Deposited Thin Films in the Era of EUV Lithography** *IEEE International Conference Nanomaterials: Applications & Properties (NAP)* [[paper](https://doi.org/10.1109/nap71892.2026.11768698)]
+- [2026] **Comprehensive patterning and correction assessments for high-NA EUV masks to meet next-generation technical needs** *SPIE Photomask Technology Conference* [[paper](https://doi.org/10.1117/12.3118022)]
 - [2026] **Pulse-Duration Control of Subcycle Multiband Electron Dynamics Extends the High-Harmonic Cutoff in a Light-Driven Insulator** [[paper](https://arxiv.org/abs/2608.06129)]
 - [2026] **Vertical Gallium Oxide Isolated Source Electrode Field Effect Transistors (ISEFET) Without Planarization or Mid-Gap Acceptor Blocking Layers** [[paper](https://arxiv.org/abs/2608.12797)]
 - [2026] **A Passive Daytime Colored Radiative Cooler with DBR-Engineered Color Selectivity** [[paper](https://arxiv.org/abs/2608.15566)]
@@ -479,6 +503,8 @@ Full paper list: [GitHub Pages site](https://tobias-weiss-ai-xr.github.io/lithog
 - [2026] **Electric-Field-Induced Second Harmonic Generation at a Reconfigurable LaAlO_3/SrTiO_3 Nanojunction** [[paper](https://arxiv.org/abs/2608.21065)]
 - [2026] **Density-gradient effect in high-harmonic generation in gases** [[paper](https://arxiv.org/abs/2608.28032)]
 - [2026] **Strong suppression of the photonic density of states in three-dimensional disordered silicon networks** [[paper](https://arxiv.org/abs/2609.00432)]
+- [2026] **Metasurfaces for deep and extreme ultraviolet optics: a review** *Moore and More* [[paper](https://doi.org/10.1007/s44275-026-00050-x)]
+- [2026] **Evaluation of next generation EUV lithography wavelengths from material property perspectives** *Journal of Micro/Nanopatterning Materials and Metrology* [[paper](https://doi.org/10.1117/1.jmm.25.4.041804)]
 - [2026] **The High-NA EUV Lithography: Architecture and Operation in ASML TwinScan EXE:5000 Systems** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.21485922)]
 - [2026] **From Lithography to Nanoimprint: Physics-Based, Data-Driven, and Hybrid Frameworks for Defect Prediction in Advanced Patterning Technologies** *Electronics* [[paper](https://doi.org/10.3390/electronics15153355)]
 - [2026] **Physics-Informed Neural Operator for Warm-Starting Background-Decomposed and Preconditioned PSFD: Enabling Scalable 3-D EUV Mask Simulation** [[paper](https://arxiv.org/abs/2607.25330)]
@@ -503,6 +529,7 @@ Full paper list: [GitHub Pages site](https://tobias-weiss-ai-xr.github.io/lithog
 - [2026] **Top-profile-prior-constrained inversion for bottom-parameter reconstruction of extreme ultraviolet mask phase defects** *Applied Optics* [[paper](https://doi.org/10.1364/ao.609068)]
 - [2026] **An exit transmission window for mirrorless EUV and soft-x-ray lithography: hermetically separating a dense superfluorescent gain medium from the vacuum while transmitting the amplified beam** [[paper](https://doi.org/10.31224/7628)]
 - [2026] **Optical study of beyond EUV mask and mirrors** [[paper](https://doi.org/10.31224/7648)]
+- [2026] **Tin-coordinated hybrid photoresists for dose-efficient EUV lithography** *Chemical Engineering Journal* [[paper](https://doi.org/10.1016/j.cej.2026.179809)]
 - [2026] **High-NA EUV Lithography** [[paper](https://doi.org/10.31224/7350)]
 - [2026] **Dynamic Topological Light Control in Reconfigurable Non-Hermitian Metastacks** [[paper](https://arxiv.org/abs/2606.29996)]
 - [2026] **Precise one-dimensional nanochannels in transition metal dichalcogenides as building blocks for advanced nanophotonics** [[paper](https://arxiv.org/abs/2606.24252)]
@@ -528,6 +555,7 @@ Full paper list: [GitHub Pages site](https://tobias-weiss-ai-xr.github.io/lithog
 - [2026] **Hydrogen Radical Permeation Dynamics through Ultrathin ALD Al <sub>2</sub> O <sub>3</sub> Layers Revealed by In Situ Ellipsometry** *The Journal of Physical Chemistry C* [[paper](https://doi.org/10.1021/acs.jpcc.6c00522)]
 - [2026] **Illumination coherence-controlled power-spectral-density of roughness-induced scattering determines the detectability of phase defects in EUV lithography** *Japanese Journal of Applied Physics* [[paper](https://doi.org/10.35848/1347-4065/ae8065)]
 - [2026] **Shadow‐Free Back‐Contact Perovskite Thin‐Film Detectors for Direct Extreme‐Ultraviolet and Soft X‐Ray Sensing** *Advanced Materials Interfaces* [[paper](https://doi.org/10.1002/admi.70578)]
+- [2026] **Impact of Laser Pulse Duration on EUV and BEUV Laser-Produced Plasma Sources for Lithography** *IEEE International Conference on Plasma Science (ICOPS)* [[paper](https://doi.org/10.1109/icops53334.2026.11660307)]
 - [2026] **Wideband Balanced Photodetectors for Classical and Quantum Light Detection from Optical, EUV, to X-rays** [[paper](https://arxiv.org/abs/2605.24199)]
 - [2026] **Holographic EUV Lithography at 40 nm Resolution** [[paper](https://arxiv.org/abs/2605.21430)]
 - [2026] **Toroidal pulse enhanced XUV generation** [[paper](https://arxiv.org/abs/2605.31428)]
@@ -585,6 +613,8 @@ Full paper list: [GitHub Pages site](https://tobias-weiss-ai-xr.github.io/lithog
 - [2026] **EUV mask patterning by using MBMW for memory** [[paper](https://doi.org/10.1117/12.3093360)]
 - [2026] **Plasma‐Sequence‐Engineered Atomic Layer Deposition of Ultra‐Thin SiN <sub>x</sub> for Enhanced Etching Resistance in Extreme Ultraviolet Pellicles** *Advanced Materials Interfaces* [[paper](https://doi.org/10.1002/admi.202501045)]
 - [2026] **From phase engineering to system implementation: A review on the design, fabrication, and applications of metalenses** *Sensors and Actuators A Physical* [[paper](https://doi.org/10.1016/j.sna.2026.117847)]
+- [2026] **Characterizing underlayer properties for EUV lithography via resonant soft x-ray reflectivity** *Advances in Patterning Materials and Processes* [[paper](https://doi.org/10.1117/12.3090179)]
+- [2026] **Patterning technology for nanoimprint templates in the angstrom era** *SPIE Novel Patterning Technologies* [[paper](https://doi.org/10.1117/12.3093468)]
 - [2026] **Physics-Informed Neural Systems for the Simulation of EUV Electromagnetic Wave Diffraction from a Lithography Mask** [[paper](https://arxiv.org/abs/2603.15584)]
 - [2026] **A Dual-Sideband Attosecond Interferometry Setup** [[paper](https://arxiv.org/abs/2603.27477)]
 - [2026] **Technical design report of a complete and compact broadband high-harmonics femtosecond beamline based on a modular hollow waveguide for photons generation centered on the upper region of the extreme ultraviolet spectral range** [[paper](https://arxiv.org/abs/2603.05431)]
@@ -609,6 +639,7 @@ Full paper list: [GitHub Pages site](https://tobias-weiss-ai-xr.github.io/lithog
 - [2026] **Dynamic manipulation of Mid-IR Light with plasmonic metasurfaces through programmable nanostructures** *Applied Physics A* [[paper](https://doi.org/10.1007/s00339-026-09437-x)]
 - [2026] **Dynamics of EUV-induced plasma adjacent to an electrostatic chuck** *Plasma Sources Science and Technology* [[paper](https://doi.org/10.1088/1361-6595/ae59b4)]
 - [2026] **Characterizing tip-sample interaction dynamics on extreme ultraviolet nanostructures using atomic force microscopy with a high-aspect ratio tip** *Measurement Science and Technology* [[paper](https://doi.org/10.1088/1361-6501/ae59a3)]
+- [2026] **Extreme-ultraviolet emission originating outside the focal spot of laser-induced discharge in a high-pressure xenon jet** *Physical Review Applied* [[paper](https://doi.org/10.1103/ppyp-rwns)]
 - [2026] **Single-shot imaging with randomized structured illumination at a free electron laser** [[paper](https://arxiv.org/abs/2602.23873)]
 - [2026] **Ligand Regulation and Mechanism Study of Organotin Carboxylate Resists in DUV Lithography** *Inorganic Chemistry* [[paper](https://doi.org/10.1021/acs.inorgchem.5c05912)]
 - [2026] **Development and Outlook of Extr eme Ultraviolet (EUV) Lithography Technology** *Science and Technology of Engineering Chemistry and Environmental Protection* [[paper](https://doi.org/10.61173/vz229f32)]
@@ -617,6 +648,8 @@ Full paper list: [GitHub Pages site](https://tobias-weiss-ai-xr.github.io/lithog
 - [2026] **Hybrid fluid particle-in-cell simulations of extreme-ultraviolet induced discharge** *Journal of Applied Physics* [[paper](https://doi.org/10.1063/5.0309779)]
 - [2026] **A bulk acoustic resonator with vertical electrodes for wideband filters** [[paper](https://arxiv.org/abs/2602.02782)]
 - [2026] **Impact of interference between two infrared pulses driving high harmonic generation** [[paper](https://arxiv.org/abs/2602.02407)]
+- [2026] **Enhancement of the two-dimensional corner sharpness in extreme ultraviolet lithography with rigorous imaging analysis** *Optics Express* [[paper](https://doi.org/10.1364/oe.579981)]
+- [2026] **Three-dimensional cliff analysis method for defining patterning resolution in EUV lithography** *Journal of Micro/Nanopatterning Materials and Metrology* [[paper](https://doi.org/10.1117/1.jmm.25.2.021203)]
 - [2026] **Inverse Lithography Technology (ILT) Under Chip Manufacture Context** *Micromachines* [[paper](https://doi.org/10.3390/mi17010117)]
 - [2026] **Interference-governed electromagnetic-thermal coupling and heat transport in pulse EUV-irradiated multilayer nanofilms** [[paper](https://arxiv.org/abs/2601.10069)]
 - [2026] **Transforming Computational Lithography with AC and AI -- Faster, More Accurate, and Energy-efficient** [[paper](https://arxiv.org/abs/2602.15036)]
@@ -625,6 +658,11 @@ Full paper list: [GitHub Pages site](https://tobias-weiss-ai-xr.github.io/lithog
 - [2026] **Multilayer Q-BIC-like Optical Filters with High Throughput Direct-Write Multilayer Lithography** [[paper](https://arxiv.org/abs/2601.13241)]
 - [2026] **Coherent Mode Decoupling: A Versatile Framework for High-Throughput Partially Coherent Light Transport** [[paper](https://arxiv.org/abs/2601.15776)]
 - [2026] **Carrier-Envelope-Offset Frequency Stabilization of a High Peak and Average Power Thin-Disk Oscillator** [[paper](https://arxiv.org/abs/2601.13821)]
+- [2026] **Tabletop extreme ultraviolet test platform for optical property evaluation of lithography materials** *Journal of Vacuum Science & Technology B Nanotechnology and Microelectronics Materials Processing Measurement and Phenomena* [[paper](https://doi.org/10.1116/6.0004988)]
+- [2026] **Global warming impact assessment of abatement systems for extreme ultraviolet lithography in wafer production: effect of hydrogen recycling and electricity sourcing** *Journal of Micro/Nanopatterning Materials and Metrology* [[paper](https://doi.org/10.1117/1.jmm.25.3.031403)]
+- [2026] **Limits on Resolution and Possibilities for Optimized Imaging of EUV Lithography in Connection with Advanced AI Chips** *International Journal of Engineering and Technology* [[paper](https://doi.org/10.7763/ijet.2026.v18.1370)]
+- [2026] **Lithography at the end of scaling** *Japanese Journal of Applied Physics* [[paper](https://doi.org/10.35848/1347-4065/ae361a)]
+- [2026] **基于纳米压印和热调控转印的高分辨率量子点发光二极管** *Chinese Journal of Luminescence* [[paper](https://doi.org/10.37188/cjl.20260021)]
 
 ##### 2025
 
@@ -635,6 +673,8 @@ Full paper list: [GitHub Pages site](https://tobias-weiss-ai-xr.github.io/lithog
 - [2025] **Phase Space Modeling of Extended Sources Based on Wigner Distribution and Hamiltonian Optics** [[paper](https://arxiv.org/abs/2512.07161)]
 - [2025] **Microfluidic gratings for X-ray Phase Contrast Imaging** [[paper](https://arxiv.org/abs/2512.07598)]
 - [2025] **Transient laser-induced periodic surface structures revealed by time-resolved EUV diffuse scattering** [[paper](https://arxiv.org/abs/2512.01696)]
+- [2025] **Fabrication of Solid-State Nanopores with EUV Lithography** *Technical digest - International Electron Devices Meeting/Technical digest* [[paper](https://doi.org/10.1109/iedm50572.2025.11353639)]
+- [2025] **Optimization of dynamic gas lock inlet channel for clean gas in extreme ultraviolet lithography machines** *Journal of Micro/Nanopatterning Materials and Metrology* [[paper](https://doi.org/10.1117/1.jmm.24.4.044601)]
 - [2025] **Tin‐Oxo Nanocluster Extreme UV Photoresists Equipped with Chemical Features for Atmospheric Stability and High EUV Sensitivity** *Advanced Functional Materials* [[paper](https://doi.org/10.1002/adfm.202525300)]
 - [2025] **Impact of anamorphic scaling on orientational dependence of high-NA EUV lithography** [[paper](https://doi.org/10.1117/12.3072131)]
 - [2025] **High-NA EUV optical proximity correction modeling flow: from data preparation to model validation** [[paper](https://doi.org/10.1117/12.3072706)]
@@ -645,6 +685,11 @@ Full paper list: [GitHub Pages site](https://tobias-weiss-ai-xr.github.io/lithog
 - [2025] **Wafer-scale conformal metasurface optics** [[paper](https://arxiv.org/abs/2511.10447)]
 - [2025] **Bayesian Optimization and Convolutional Neural Networks for Zernike-Based Wavefront Correction in High Harmonic Generation** [[paper](https://arxiv.org/abs/2512.05127)]
 - [2025] **Video-rate gigapixel ptychography via space-time neural field representations** [[paper](https://arxiv.org/abs/2511.06126)]
+- [2025] **Novel Organic-Inorganic Hybrid Photoresists Derived from Atomic Layer Deposition Techniques for Extreme Ultraviolet (EUV) Lithography** *ECS Meeting Abstracts* [[paper](https://doi.org/10.1149/ma2025-02311615mtgabs)]
+- [2025] **Extreme ultraviolet interference lithography based on table-top HHG light source** *Asia Communications and Photonics Conference* [[paper](https://doi.org/10.1109/acp66871.2025.11350857)]
+- [2025] **Optimization of EUV mask multilayers for high-NA and hyper-NA lithography** *SPIE Photomask Technology Conference* [[paper](https://doi.org/10.1117/12.3072115)]
+- [2025] **Photoresist characterization using a tabletop extreme ultraviolet source at 30 nm wavelength** *Journal of Vacuum Science & Technology B Nanotechnology and Microelectronics Materials Processing Measurement and Phenomena* [[paper](https://doi.org/10.1116/6.0004950)]
+- [2025] **Mitigation of pattern collapse in EUV lithography using SCREEN’s novel rinse technology for metal oxide resist** *International Conference on Extreme Ultraviolet Lithography* [[paper](https://doi.org/10.1117/12.3072132)]
 - [2025] **Extreme Ultraviolet and Beyond Extreme Ultraviolet Lithography Using Amorphous Zeolitic Imidazolate Resists Deposited by Atomic/Molecular Layer Deposition** *Chemistry of Materials* [[paper](https://doi.org/10.1021/acs.chemmater.5c01476)]
 - [2025] **Directed self-assembly of block copolymers for high-precision patterning in the era of extreme ultraviolet lithography** *MRS Communications* [[paper](https://doi.org/10.1557/s43579-025-00841-7)]
 - [2025] **Halogenated Metal‐Organic Clusters for High‐Resolution Extreme Ultraviolet Lithography Resists <sup>†</sup>** *Chinese Journal of Chemistry* [[paper](https://doi.org/10.1002/cjoc.70264)]
@@ -657,6 +702,7 @@ Full paper list: [GitHub Pages site](https://tobias-weiss-ai-xr.github.io/lithog
 - [2025] **All-optical logic gates for extreme ultraviolet switching via attosecond four-wave mixing** [[paper](https://arxiv.org/abs/2510.00699)]
 - [2025] **Wafer-Scale All-Dielectric quasi-BIC Metasurfaces: Bridging High-throughput Deep-UV Lithography with Nanophotonic Applications** [[paper](https://arxiv.org/abs/2510.15135)]
 - [2025] **Spatial and temporal study of the post-compressed high-power laser pulses for coherent extreme ultraviolet source development** [[paper](https://arxiv.org/abs/2510.26472)]
+- [2025] **Hydrogen Uptake in Extreme Ultraviolet Mirrors** *TU/e Research Portal* [[paper](https://research.tue.nl/en/publications/34a6efff-13fd-41f1-a18a-54b779590400)]
 - [2025] **Transport and diffusion properties of tin–hydrogen plasmas in extreme ultraviolet lithography reactor** *Plasma Sources Science and Technology* [[paper](https://doi.org/10.1088/1361-6595/ae0660)]
 - [2025] **Effect of Networking Density on the Patterning Performance of Molecular Layer Deposited Alucone Electron Beam/EUV Resists** *ACS Applied Materials & Interfaces* [[paper](https://doi.org/10.1021/acsami.5c13361)]
 - [2025] **Patterning Fidelity Enhancement and Aberration Mitigation in EUV Lithography Through Source-Mask Optimization** *Preprints.org* [[paper](https://doi.org/10.20944/preprints202509.0754.v1)]
@@ -664,6 +710,11 @@ Full paper list: [GitHub Pages site](https://tobias-weiss-ai-xr.github.io/lithog
 - [2025] **Versatile, open-source program for simulating high-harmonic generation** [[paper](https://arxiv.org/abs/2509.02867)]
 - [2025] **Attosecond Light Skyrmion Pulses via High Harmonic Generation** [[paper](https://arxiv.org/abs/2509.19113)]
 - [2025] **Broadband femtosecond lasers enable efficient two-photon excitation of the ultranarrow linewidth singlet 1s2s state in helium** [[paper](https://arxiv.org/abs/2509.13619)]
+- [2025] **Multiple distinct plasmas in extreme ultraviolet lithography sources** *Journal of Micro/Nanopatterning Materials and Metrology* [[paper](https://doi.org/10.1117/1.jmm.24.3.033801)]
+- [2025] **Principles and implications of shadow effect in EUV lithography** *International Conference on Mechatronics and Artificial Intelligence (MAI)* [[paper](https://doi.org/10.1117/12.3086272)]
+- [2025] **Binary pseudo random array standard for EUV lithography tool characterization** *Advances in X-Ray/EUV Sources, Optics, and Components* [[paper](https://doi.org/10.1117/12.3064672)]
+- [2025] **Mechanistic Insights into Acid Generation from Nonionic Photoacid Generators for Extreme Ultraviolet and Electron Beam Lithography** *The Journal of Physical Chemistry A* [[paper](https://doi.org/10.1021/acs.jpca.5c05089)]
+- [2025] **Numerical characterization of argon plasma under repetitive pulsed extreme ultraviolet irradiation** *Physica Scripta* [[paper](https://doi.org/10.1088/1402-4896/adfd93)]
 - [2025] **Pt–W alloy absorbers for high-NA EUV lithography: tunable optical and etching performance** *Nanotechnology* [[paper](https://doi.org/10.1088/1361-6528/adf8f5)]
 - [2025] **OPC and modeling solution to support 0.55 NA EUV stitching** *Journal of Micro/Nanopatterning Materials and Metrology* [[paper](https://doi.org/10.1117/1.jmm.24.4.041203)]
 - [2025] **Extreme-ultraviolet laser generation at 118 nm via adaptive random additional periodic-phase engineering in a LiF crystal** [[paper](https://arxiv.org/abs/2508.05412)]
@@ -673,6 +724,8 @@ Full paper list: [GitHub Pages site](https://tobias-weiss-ai-xr.github.io/lithog
 - [2025] **Enhancing Cutoff Energy of Solid High-Harmonic Generation from Bonding Length Perspective** [[paper](https://arxiv.org/abs/2508.12563)]
 - [2025] **Ultrafast Nonequilibrium Enhancement of Electron-Phonon Interaction in 2H-MoTe_2** [[paper](https://arxiv.org/abs/2508.12239)]
 - [2025] **Attosecond Transient Absorption Study of Coherent Hole Oscillation in Ar+** [[paper](https://arxiv.org/abs/2508.10261)]
+- [2025] **Research and Applications of EUV Lithography in Silicon Photonics** *Transactions on Computer Science and Intelligent Systems Research* [[paper](https://doi.org/10.62051/9j6m2m55)]
+- [2025] **Proposals of a two-mask stage scanner for high-numerical-aperture extreme ultraviolet lithography** *Journal of Micro/Nanopatterning Materials and Metrology* [[paper](https://doi.org/10.1117/1.jmm.24.4.041202)]
 - [2025] **Polytelluoxane as the ideal formulation for EUV photoresist** *Science Advances* [[paper](https://doi.org/10.1126/sciadv.adx1918)]
 - [2025] **Thermal Control Systems in Projection Lithography Tools: A Comprehensive Review** *Micromachines* [[paper](https://doi.org/10.3390/mi16080880)]
 - [2025] **A Review of Extreme Ultraviolet Lithography and Its Future Development Trends** *Advances in Engineering Technology Research* [[paper](https://doi.org/10.56028/aetr.14.1.1608.2025)]
@@ -683,6 +736,8 @@ Full paper list: [GitHub Pages site](https://tobias-weiss-ai-xr.github.io/lithog
 - [2025] **Single attosecond XUV pulse source via light-wave controlled relativistic laser-plasma interaction: Thomson Back Scattering Scheme** [[paper](https://arxiv.org/abs/2507.16949)]
 - [2025] **Phase mask fabrication for multi-plane light conversion using grayscale lithography** [[paper](https://arxiv.org/abs/2507.10405)]
 - [2025] **Physics-informed neural networks and neural operators for a study of EUV electromagnetic wave diffraction from a lithography mask** [[paper](https://arxiv.org/abs/2507.04153)]
+- [2025] **Aberration model in extreme ultraviolet lithography for device reliability** *Optics Express* [[paper](https://doi.org/10.1364/oe.569274)]
+- [2025] **Optimizing dual-function underlayers for minimal defectivity of directed self-assembly rectified extreme ultraviolet lithography patterns** *Journal of Micro/Nanopatterning Materials and Metrology* [[paper](https://doi.org/10.1117/1.jmm.24.3.033001)]
 - [2025] **Key Challenges and Opportunities for Advanced Extreme Ultraviolet Lithography Photoresist Materials** *Advanced Functional Materials* [[paper](https://doi.org/10.1002/adfm.202420962)]
 - [2025] **Trinuclear Tin Complexes for Advanced Lithography: Sensitivity Enhancement via the Synergistic Effect in Dual Cross-Linking Systems** *Inorganic Chemistry* [[paper](https://doi.org/10.1021/acs.inorgchem.5c00501)]
 - [2025] **A high -quality and -throughput colloidal lithography by mechanical assembly and ice-based transfer** [[paper](https://arxiv.org/abs/2506.06385)]
@@ -695,6 +750,7 @@ Full paper list: [GitHub Pages site](https://tobias-weiss-ai-xr.github.io/lithog
 - [2025] **Multi-wavelength ghost imaging: a review** [[paper](https://arxiv.org/abs/2506.13423)]
 - [2025] **Reaching extreme fields in laser-electron beam collisions with XUV laser light** [[paper](https://arxiv.org/abs/2506.01727)]
 - [2025] **Isolated attosecond spatio-temporal optical vortices: Interplay between the topological charge and orbital angular momentum scaling in high harmonic generation** [[paper](https://arxiv.org/abs/2506.07465)]
+- [2025] **University-Scale Extreme-Ultraviolet Lithography Source** *IEEE International Conference on Plasma Science (ICOPS)* [[paper](https://doi.org/10.1109/ppps56198.2025.11248659)]
 - [2025] **Review of Directed Self-Assembly Material, Processing, and Application in Advanced Lithography and Patterning** *Micromachines* [[paper](https://doi.org/10.3390/mi16060667)]
 - [2025] **Composition-dependent properties of ultra-thin MoSi<i> <sub>x</sub> </i> based extreme ultraviolet pellicle** *Nanotechnology* [[paper](https://doi.org/10.1088/1361-6528/add305)]
 - [2025] **Rigorous electromagnetic simulator for extreme ultraviolet lithography and convolutional neural network reproducing electromagnetic simulations** *Journal of Micro/Nanopatterning Materials and Metrology* [[paper](https://doi.org/10.1117/1.jmm.24.2.024201)]
@@ -704,6 +760,7 @@ Full paper list: [GitHub Pages site](https://tobias-weiss-ai-xr.github.io/lithog
 - [2025] **Direct integration of atomic precision advanced manufacturing into middle-of-line silicon fabrication** [[paper](https://arxiv.org/abs/2505.03622)]
 - [2025] **Resonant Self-Diffraction of Femtosecond Extreme Ultraviolet Pulses in Cobalt** [[paper](https://arxiv.org/abs/2505.07168)]
 - [2025] **Tabletop Lensless Imaging in the Extreme Ultraviolet with Reduced Radiation Dose** [[paper](https://arxiv.org/abs/2505.13075)]
+- [2025] **Optimization of Alignment Model and Metrology During Backside EUV Lithography Patterning for CFET Technology** *IEEE Electronic Components and Technology Conference (ECTC)* [[paper](https://doi.org/10.1109/ectc51687.2025.00153)]
 - [2025] **Vapor-phase metal infiltration for inorganic-organic hybrid extreme ultraviolet lithography resists** [[paper](https://doi.org/10.1117/12.3051154)]
 - [2025] **Design of a grazing incidence illumination system for anamorphic extreme ultraviolet lithography** *Applied Optics* [[paper](https://doi.org/10.1364/ao.557104)]
 - [2025] **Design enablement of low-cost stitching in high-NA EUV patterning** [[paper](https://doi.org/10.1117/12.3051566)]
@@ -711,6 +768,16 @@ Full paper list: [GitHub Pages site](https://tobias-weiss-ai-xr.github.io/lithog
 - [2025] **Optimization of EUV patterning using computational lithography for large-area stochastic hot spot prediction** [[paper](https://doi.org/10.1117/12.3051180)]
 - [2025] **Plasma lens for focusing attosecond pulses** [[paper](https://arxiv.org/abs/2504.11272)]
 - [2025] **Active stabilization for ultralong acquisitions in an attosecond pump-probe beamline** [[paper](https://arxiv.org/abs/2504.08448)]
+- [2025] **Impact of plasma vacuum ultraviolet photons on ultrathin resists for EUV lithography** *Advances in Patterning Materials and Processes* [[paper](https://doi.org/10.1117/12.3048729)]
+- [2025] **Extreme Ultraviolet Light Source Based on Xenon Plasma: Fundamentals, Recent Results, and Prospects for Lithography** *Radiophysics and Quantum Electronics* [[paper](https://doi.org/10.1007/s11141-025-10430-2)]
+- [2025] **Resolution enhancement for high-NA extreme ultraviolet lithography using aperiodic multilayer masks** *SPIE Optical and EUV Nanolithography* [[paper](https://doi.org/10.1117/12.3051972)]
+- [2025] **Tight-pitch contact-hole patterns in EUV lithography** *Advances in Patterning Materials and Processes* [[paper](https://doi.org/10.1117/12.3050086)]
+- [2025] **High-performance metal organic cluster resists for high-NA extreme ultraviolet lithography** *Advances in Patterning Materials and Processes* [[paper](https://doi.org/10.1117/12.3052190)]
+- [2025] **Positive-tone tin-oxo nanoclusters for extreme UV lithography** *Advances in Patterning Materials and Processes* [[paper](https://doi.org/10.1117/12.3051213)]
+- [2025] **Consideration on segregation behavior of the surface localization material and the pattern roughness degradation in EUV lithography** *Advances in Patterning Materials and Processes* [[paper](https://doi.org/10.1117/12.3050962)]
+- [2025] **Progress and Prospects of Extreme Ultraviolet Multilayer Film Research** *Applied and Computational Engineering* [[paper](https://doi.org/10.54254/2755-2721/2025.kl22350)]
+- [2025] **Patterning optimization for single exposure BLP and SNLP DRAM layers with 0.33NA and 0.55NA EUV lithography** *Advances in Patterning Materials and Processes* [[paper](https://doi.org/10.1117/12.3051494)]
+- [2025] **Innovative design solutions for avoiding at-resolution field stitching in high-NA EUV lithography** *DTCO and Computational Patterning* [[paper](https://doi.org/10.1117/12.3051547)]
 - [2025] **Advancements in Lithography Techniques and Emerging Molecular Strategies for Nanostructure Fabrication** *International Journal of Molecular Sciences* [[paper](https://doi.org/10.3390/ijms26073027)]
 - [2025] **Cavity-based compact light source for extreme ultraviolet lithography** *Physical Review Accelerators and Beams* [[paper](https://doi.org/10.1103/physrevaccelbeams.28.030702)]
 - [2025] **Computational metrology method of collector mirror for EUV lithography** *Optics and Lasers in Engineering* [[paper](https://doi.org/10.1016/j.optlaseng.2025.108946)]
@@ -720,6 +787,7 @@ Full paper list: [GitHub Pages site](https://tobias-weiss-ai-xr.github.io/lithog
 - [2025] **Performance Optimization of Sulfonium-Functionalized Molecular Resists for EUV and Electron Beam Lithography** *ACS Applied Electronic Materials* [[paper](https://doi.org/10.1021/acsaelm.5c00273)]
 - [2025] **Soft X-ray imaging with coherence tomography in the water window spectral range using high-harmonic generation** [[paper](https://arxiv.org/abs/2503.04276)]
 - [2025] **Low-Loss Integration of High-Density Polymer Waveguides with Silicon Photonics for Co-Packaged Optics** [[paper](https://arxiv.org/abs/2503.02712)]
+- [2025] **Exploration of alternative resist materials for EUV lithography** *Japanese Journal of Applied Physics* [[paper](https://doi.org/10.35848/1347-4065/adba6b)]
 - [2025] **Laser discharge in a high-pressure jet of heavy noble gas: Expansion of emitting volume promises an efficient source of EUV light for lithography** *Physical Review Applied* [[paper](https://doi.org/10.1103/physrevapplied.23.024004)]
 - [2025] **M3D Effects** *SPIE eBooks* [[paper](https://doi.org/10.1117/3.100284.ch11)]
 - [2025] **Source optimization for DRAM critical layer with minimum optical proximity correction** [[paper](https://doi.org/10.1117/12.3054260)]
@@ -729,6 +797,11 @@ Full paper list: [GitHub Pages site](https://tobias-weiss-ai-xr.github.io/lithog
 - [2025] **Resolving Rydberg-Electron Recapture Dynamics via Laser-driven Frustrated Tunneling Ionization** [[paper](https://arxiv.org/abs/2502.19007)]
 - [2025] **Extreme Ultraviolet High-Harmonic Interferometry of Excitation-Induced Bandgap Dynamics in Solids** [[paper](https://arxiv.org/abs/2502.20564)]
 - [2025] **Spectroscopic probe of ultrafast magnetization dynamics in the extreme ultraviolet spectral range** [[paper](https://arxiv.org/abs/2502.18312)]
+- [2025] **High energy and thermal transport of tin ions in an extreme ultraviolet lithography source** *SPIE Optical and EUV Nanolithography* [[paper](https://doi.org/10.1117/12.3049436)]
+- [2025] **Performance evaluation of transparent materials for EUV lithography** *Metrology, Inspection, and Process Control XXXVI* [[paper](https://doi.org/10.1117/12.3050878)]
+- [2025] **Improving developability for application of iodine-containing materials to EUV lithography** *Advances in Patterning Materials and Processes* [[paper](https://doi.org/10.1117/12.3050974)]
+- [2025] **Investigation of stannane (SnH4) decomposition and sticking coefficient on varied metal surfaces in EUV lithography environments** *SPIE Optical and EUV Nanolithography* [[paper](https://doi.org/10.1117/12.3051978)]
+- [2025] **Accurate process window determination for EUV lithography using large field of view eBeam metrology and stochastic-aware modeling** *Metrology, Inspection, and Process Control XXXVI* [[paper](https://doi.org/10.1117/12.3051560)]
 - [2025] **Single Rare-Earth Ion Doped Tin-Oxo Nanocluster Photoresists for High-Resolution Extreme Ultraviolet Lithography** *Nano Letters* [[paper](https://doi.org/10.1021/acs.nanolett.4c06140)]
 - [2025] **Computational Study of Organotin Oxide Systems for Extreme Ultraviolet Photoresist** *The Journal of Physical Chemistry A* [[paper](https://doi.org/10.1021/acs.jpca.4c07585)]
 - [2025] **Stitching insights towards high numerical aperture extreme ultraviolet lithography: an experimental study** *Journal of Micro/Nanopatterning Materials and Metrology* [[paper](https://doi.org/10.1117/1.jmm.24.1.011012)]
@@ -743,6 +816,10 @@ Full paper list: [GitHub Pages site](https://tobias-weiss-ai-xr.github.io/lithog
 - [2025] **A reduced-temperature process for preparing atomically clean Si(100) and SiGe(100) surfaces with vapor HF** [[paper](https://arxiv.org/abs/2501.05620)]
 - [2025] **Self-interfering high harmonic beam arrays driven by Hermite-Gaussian beams** [[paper](https://arxiv.org/abs/2501.09507)]
 - [2025] **Efficiency enhancement in regenerative amplifier free-electron lasers using a tapered undulator** [[paper](https://arxiv.org/abs/2501.01911)]
+- [2025] **Light Sources and Materials for EUV Lithography** *Desy Publications Database (Deutsches Elektronen-Synchrotron DESY)* [[paper](https://bib-pubdb1.desy.de/search?p=id:%22pubdb-2026-00537%22)]
+- [2025] **물리 정보 기반 신경망을 활용한 고성능 리소그래피 시뮬레이션** *Seoul National University Open Repository (Seoul National University)* [[paper](https://dcollection.snu.ac.kr/common/orgview/000000191045)]
+- [2025] **Analysis of EUV induced depolymerization and side reactions of polyphthalaldehydes for dry develop EUV resist applications** *Journal of Materials Chemistry C* [[paper](https://doi.org/10.1039/d4tc05250a)]
+- [2025] **DESIGN AND SYNTHESIS OF SEQUENCE-DEFINED PEPTOID PHOTORESISTS AND PEPTOID-PMMA BLOCK COPOLYMERS FOR NEXT-GENERATION EUV LITHOGRAPHY** *eCommons (Cornell University)* [[paper](https://www.proquest.com/legacydocview/dissnum/32170174)]
 
 ##### 2024
 
@@ -752,6 +829,8 @@ Full paper list: [GitHub Pages site](https://tobias-weiss-ai-xr.github.io/lithog
 - [2024] **Fast inverse lithography based on a model-driven block stacking convolutional neural network** [[paper](https://arxiv.org/abs/2412.14599)]
 - [2024] **Spatio-spectral light modulator of XUV high harmonics** [[paper](https://arxiv.org/abs/2412.05866)]
 - [2024] **Interface and spectrum multiplexing ptychographic reflection microscopy** [[paper](https://arxiv.org/abs/2412.11247)]
+- [2024] **Achromatic Talbot lithography with partially coherent extreme ultraviolet radiation: mask and illumination parameter optimization** *Journal of Micro/Nanopatterning Materials and Metrology* [[paper](https://doi.org/10.1117/1.jmm.23.4.043002)]
+- [2024] **Zernike polynomial-based pupil wavefront optimization technology for extreme ultraviolet lithography** *International Workshop on Advanced Patterning Solutions (IWAPS)* [[paper](https://doi.org/10.1117/12.3055164)]
 - [2024] **Extreme ultraviolet lithography** *Nature Reviews Methods Primers* [[paper](https://doi.org/10.1038/s43586-024-00361-z)]
 - [2024] **Comparison of Al- and Hf-based hybrid photoresists grown by molecular layer deposition for extreme ultraviolet lithography** *Journal of Vacuum Science & Technology A Vacuum Surfaces and Films* [[paper](https://doi.org/10.1116/6.0003975)]
 - [2024] **Development and optimization of metal silicide EUV pellicle for 400W EUV lithography** *Nanotechnology* [[paper](https://doi.org/10.1088/1361-6528/ad902d)]
@@ -767,6 +846,9 @@ Full paper list: [GitHub Pages site](https://tobias-weiss-ai-xr.github.io/lithog
 - [2024] **Tunable transmissive metasurface based on thin-film lithium niobate** [[paper](https://arxiv.org/abs/2411.04937)]
 - [2024] **Humidity-enhanced NO_2 gas sensing using atomically sharp edges in multilayer MoS_2** [[paper](https://arxiv.org/abs/2411.01043)]
 - [2024] **Global Alignment Reference Strategy for Laser Interference Lithography Pattern Arrays** [[paper](https://arxiv.org/abs/2411.01976)]
+- [2024] **Performance testing system for extreme ultraviolet lithography components** *International Conference on Extreme Ultraviolet Lithography* [[paper](https://dx.doi.org/10.1117/12.3033688)]
+- [2024] **Exploring the Physical Characteristics of Transition Metal Dichalcogenides Under Extreme Ultraviolet (EUV) Radiation** *ECS Meeting Abstracts* [[paper](https://doi.org/10.1149/ma2024-02352491mtgabs)]
+- [2024] **Synthesis of Halide-Substituted Bismuth Compounds for Extreme Ultraviolet Photoresist** *ECS Meeting Abstracts* [[paper](https://doi.org/10.1149/ma2024-02705079mtgabs)]
 - [2024] **Rectification of extreme ultraviolet lithography patterns by directed self-assembly: a roughness and defectivity study** *Journal of Micro/Nanopatterning Materials and Metrology* [[paper](https://doi.org/10.1117/1.jmm.23.4.043001)]
 - [2024] **Challenges and limits to patterning using extreme ultraviolet lithography** *Journal of Micro/Nanopatterning Materials and Metrology* [[paper](https://doi.org/10.1117/1.jmm.24.1.011005)]
 - [2024] **Computing method for extreme ultraviolet lithography imaging with aberration consideration** [[paper](https://doi.org/10.1117/12.3036144)]
@@ -780,6 +862,10 @@ Full paper list: [GitHub Pages site](https://tobias-weiss-ai-xr.github.io/lithog
 - [2024] **Contact-interference Hybrid lithography: Toward Scalable Fabrication of cross-scale periodic micro structure and demonstration on infrared micro polarizer array** [[paper](https://arxiv.org/abs/2410.12573)]
 - [2024] **Formation and Controlling of Optical Hopfions in High Harmonic Generation** [[paper](https://arxiv.org/abs/2410.06032)]
 - [2024] **Attosecond pulses from a solid driven by a synthesized two-color field at megahertz repetition rate** [[paper](https://arxiv.org/abs/2410.09178)]
+- [2024] **Actinic mask inspection for the era of high-numerical aperture extreme ultraviolet lithography** *Journal of Micro/Nanopatterning Materials and Metrology* [[paper](https://doi.org/10.1117/1.jmm.24.1.011006)]
+- [2024] **Group design for the initial structure of an extreme ultraviolet lithography projection system** *Optical Design and Testing* [[paper](https://doi.org/10.1117/12.3035479)]
+- [2024] **Simulation and analysis of multilayer film for EUV lithography** *Optical Design and Testing* [[paper](https://doi.org/10.1117/12.3036153)]
+- [2024] **A novel wavefront modulation approach in the extreme ultraviolet** *Optoelectronic Imaging and Multimedia Technology* [[paper](https://doi.org/10.1117/12.3036286)]
 - [2024] **Single‐Component High‐Resolution Dual‐Tone EUV Photoresists Based on Precision Self‐Immolative Polymers** *Angewandte Chemie International Edition* [[paper](https://doi.org/10.1002/anie.202415588)]
 - [2024] **The impact of aberrations in extreme ultraviolet lithography systems on exposure results** [[paper](https://doi.org/10.1117/12.3034457)]
 - [2024] **High-NA EUV mask pattern characterization using advanced mask CD-SEM metrology** [[paper](https://doi.org/10.1117/12.3029528)]
@@ -793,12 +879,17 @@ Full paper list: [GitHub Pages site](https://tobias-weiss-ai-xr.github.io/lithog
 - [2024] **Bayer-type Vis-NIR Routing via Inverse Design for Submicron-pixel Image Sensing Chip** [[paper](https://arxiv.org/abs/2409.12459)]
 - [2024] **Mid-IR chirality and chiral thermal emission through twisting** [[paper](https://arxiv.org/abs/2409.02641)]
 - [2024] **Coherent Thermal Emission from Large-Scale Suspended Nanomechanical Membranes** [[paper](https://arxiv.org/abs/2409.03045)]
+- [2024] **Dry extreme ultraviolet lithography via N-heterocyclic carbene-metal complexes and etchant-free thermal development** *International Conference on Extreme Ultraviolet Lithography* [[paper](https://dx.doi.org/10.1117/12.3034450)]
+- [2024] **Actinic inspection of the extreme ultraviolet optical parameters of lithographic materials enabled by a table-top, coherent extreme ultraviolet source** *Journal of Micro/Nanopatterning Materials and Metrology* [[paper](https://dx.doi.org/10.1117/1.jmm.23.4.041406)]
+- [2024] **Nano-Meter Resolution Line-Offset Detector Arrays (LODAs) for Pattern Monitoring in EUV Lithography System** *IEEE Transactions on Electron Devices* [[paper](https://dx.doi.org/10.1109/ted.2024.3462670)]
 - [2024] **Recent Advances in Metal-Oxide-Based Photoresists for EUV Lithography** *Micromachines* [[paper](https://doi.org/10.3390/mi15091122)]
 - [2024] **Novel low-temperature and high-flux hydrogen plasma source for extreme-ultraviolet lithography applications** *Journal of Vacuum Science & Technology B Nanotechnology and Microelectronics Materials Processing Measurement and Phenomena* [[paper](https://doi.org/10.1116/6.0003701)]
 - [2024] **Numerical investigation of flow and particles contamination in reticle mini environment for extreme ultraviolet lithography** *Journal of Vacuum Science & Technology B Nanotechnology and Microelectronics Materials Processing Measurement and Phenomena* [[paper](https://doi.org/10.1116/6.0003791)]
 - [2024] **Lithography-free patterning of chalcogenide materials for integrated photonic devices** [[paper](https://arxiv.org/abs/2408.05099)]
 - [2024] **A strategy for fabricating micro-scale freestanding single-crystalline complex oxide device arrays** [[paper](https://arxiv.org/abs/2408.10071)]
 - [2024] **Squeezed states of light after high-harmonic generation in excited atomic systems** [[paper](https://arxiv.org/abs/2408.07577)]
+- [2024] **Extreme Ultraviolet and Xray Applications of Carbon Nanotube Devices** *ScholarsArchive  (Brigham Young University)* [[paper](https://scholarsarchive.byu.edu/etd/10940)]
+- [2024] **Electron-Induced Chemical Transformations in Polymer Films: Understanding the Role of Electrons in EUV Lithography** *San José State University ScholarWorks (San Jose State University)* [[paper](https://dx.doi.org/10.31979/etd.8rez-7jhf)]
 - [2024] **Layer-Ordered Organooxotin Clusters for Extreme-Ultraviolet Photolithography** *ACS Applied Materials & Interfaces* [[paper](https://doi.org/10.1021/acsami.4c06009)]
 - [2024] **Si-Containing Reverse-Gradient Block Copolymer for Inorganic Pattern Amplification in EUV Lithography** *ACS Macro Letters* [[paper](https://doi.org/10.1021/acsmacrolett.4c00285)]
 - [2024] **Is the Future of Moore's Law in a Particle Accelerator?: Wiggling Electrons Could Turbocharge EUV Lithography** *IEEE Spectrum* [[paper](https://doi.org/10.1109/mspec.2024.10589684)]
@@ -806,6 +897,8 @@ Full paper list: [GitHub Pages site](https://tobias-weiss-ai-xr.github.io/lithog
 - [2024] **Electrostatic interference control of a high-energy coherent electron beam using a three-element Boersch phase shifter** [[paper](https://arxiv.org/abs/2407.06554)]
 - [2024] **Experimental Demonstration of Efficient and Polarization-Diversity Fiber-Chip Coupling by 2D Grating Couplers with 193-nm DUV Lithography** [[paper](https://arxiv.org/abs/2407.14432)]
 - [2024] **Nanoscale ferroelectric programming of van der Waals heterostructures** [[paper](https://arxiv.org/abs/2407.12757)]
+- [2024] **Tracing the Emergence of Extreme Ultraviolet Lithography** [[paper](https://doi.org/10.51593/20240003)]
+- [2024] **Challenges of Application of ASME Pressure Vessels and Piping Codes for Semiconductor Applications for Extreme Ultraviolet Lithography** *ASME Pressure Vessels and Piping Conference (PVP)* [[paper](https://doi.org/10.1115/pvp2024-124942)]
 - [2024] **Exploring the optimal combination of Ru/Ta bilayer mask stacks and illumination source shapes to mitigate mask 3D effects at high-NA extreme ultraviolet lithography** *Optics Express* [[paper](https://doi.org/10.1364/oe.522907)]
 - [2024] **Weakly guiding approximation of a three-dimensional waveguide model for extreme ultraviolet lithography simulation** *Journal of the Optical Society of America A* [[paper](https://dx.doi.org/10.1364/josaa.516610)]
 - [2024] **Analysis and Applications of a Heralded Electron Source** [[paper](https://arxiv.org/abs/2406.18755)]
@@ -819,6 +912,7 @@ Full paper list: [GitHub Pages site](https://tobias-weiss-ai-xr.github.io/lithog
 - [2024] **Tailored Fabrication of 3D Nanopores with Dielectric Oxides for Multiple Nanoscale Applications** [[paper](https://arxiv.org/abs/2405.02632)]
 - [2024] **Silicon nitride integrated photonics from visible to mid-infrared spectra** [[paper](https://arxiv.org/abs/2405.10038)]
 - [2024] **GHz-rate optical phase shift in light matter interaction-engineered, silicon-ferroelectric nematic liquid crystals** [[paper](https://arxiv.org/abs/2405.08833)]
+- [2024] **Relationship between Defect Risks and Effective Reaction Radius for Deprotection in Chemically Amplified Resist Process for Extreme Ultraviolet Lithography** *Journal of Photopolymer Science and Technology* [[paper](https://dx.doi.org/10.2494/photopolymer.37.129)]
 - [2024] **Design strategy of extreme ultraviolet resists** *Japanese Journal of Applied Physics* [[paper](https://doi.org/10.35848/1347-4065/ad3a4c)]
 - [2024] **Optimization strategy for epoxy cross-linked molecular glass photoresist in EUV lithography** *Journal of Photochemistry and Photobiology A Chemistry* [[paper](https://doi.org/10.1016/j.jphotochem.2024.115684)]
 - [2024] **Material and process optimization for EUV pattern rectification by DSA** [[paper](https://doi.org/10.1117/12.3010817)]
@@ -829,6 +923,8 @@ Full paper list: [GitHub Pages site](https://tobias-weiss-ai-xr.github.io/lithog
 - [2024] **OPC and modeling solution towards 0.55NA EUV stitching** [[paper](https://doi.org/10.1117/12.3010519)]
 - [2024] **High-NA benefit assessment through Zeiss AIMS EUV for tip-to-tip patterning by EUVL** [[paper](https://doi.org/10.1117/12.3011615)]
 - [2024] **Attosecond Rabi Oscillations in High Harmonic Generation Resonantly Driven by Extreme Ultraviolet Laser Fields** [[paper](https://arxiv.org/abs/2404.04053)]
+- [2024] **EUV lithography reaches 5 nm half-pitch** *SPIE Optical and EUV Nanolithography* [[paper](https://doi.org/10.1117/12.3010388)]
+- [2024] **Computational distortion prediction method considering characteristics of EUV lithography** *SPIE Optical and EUV Nanolithography* [[paper](https://doi.org/10.1117/12.3010639)]
 - [2024] **Exposure Tool Development Toward Advanced EUV Lithography: A Journey of 40 Years Driving Moore’s Law** *IEEE Electron Devices Magazine* [[paper](https://doi.org/10.1109/med.2023.3337129)]
 - [2024] **Experimental characterization of model extreme ultraviolet resist materials** *Journal of Micro/Nanopatterning Materials and Metrology* [[paper](https://doi.org/10.1117/1.jmm.23.1.014602)]
 - [2024] **Mask innovations on the eve of high NA EUV lithography** *Japanese Journal of Applied Physics* [[paper](https://doi.org/10.35848/1347-4065/ad38c7)]
@@ -859,6 +955,10 @@ Full paper list: [GitHub Pages site](https://tobias-weiss-ai-xr.github.io/lithog
 - [2024] **Attosecond vortex pulse trains** [[paper](https://arxiv.org/abs/2402.15225)]
 - [2024] **Wide-bandgap optical materials for high-harmonics generation at the nanoscale** [[paper](https://arxiv.org/abs/2402.00327)]
 - [2024] **LNoS: Lithium Niobate on Silicon Spatial Light Modulator** [[paper](https://arxiv.org/abs/2402.14608)]
+- [2024] **Elastic and inelastic cross section of tin ions in an extreme ultraviolet lithography source** *SPIE Optical and EUV Nanolithography* [[paper](https://doi.org/10.1117/12.3013047)]
+- [2024] **Roughness improvement by post-development treatment of CAR for high-NA EUV lithography** *Advances in Patterning Materials and Processes* [[paper](https://doi.org/10.1117/12.3010231)]
+- [2024] **Understanding and improving performance of 14-nm HP EUV lithography via rational design of materials** *Advances in Patterning Materials and Processes* [[paper](https://doi.org/10.1117/12.3010498)]
+- [2024] **Enhancing process stability and defect control in advanced EUV lithography via innovative track systems** *Advances in Patterning Materials and Processes* [[paper](https://doi.org/10.1117/12.3011129)]
 - [2024] **Extreme ultraviolet lithography reaches 5 nm resolution** *Nanoscale* [[paper](https://doi.org/10.1039/d4nr01332h)]
 - [2024] **Emerging trends in the chemistry of polymeric resists for extreme ultraviolet lithography** *Polymer Chemistry* [[paper](https://doi.org/10.1039/d4py00957f)]
 - [2024] **Fast source mask co-optimization method for high-NA EUV lithography** *Opto-Electronic Advances* [[paper](https://doi.org/10.29026/oea.2024.230235)]
@@ -869,6 +969,8 @@ Full paper list: [GitHub Pages site](https://tobias-weiss-ai-xr.github.io/lithog
 - [2024] **Development of a dynamic gas lock inhibited model for EUV-induced carbon deposition** *The Journal of Chemical Physics* [[paper](https://doi.org/10.1063/5.0182717)]
 - [2024] **Reactive additive capillary stamping with double network hydrogel-derived aerogel stamps under solvothermal conditions** [[paper](https://arxiv.org/abs/2401.15013)]
 - [2024] **RHDLPP: A multigroup radiation hydrodynamics code for laser-produced plasmas** [[paper](https://arxiv.org/abs/2401.01718)]
+- [2024] **Optimization Design Method of a 6‐DOF Micromanipulation Mechanism for Extreme Ultraviolet Projection Lithography Objective Lens** *Shock and Vibration* [[paper](https://doi.org/10.1155/2024/6168723)]
+- [2024] **极紫外光刻中的边缘放置误差控制** *Chinese Journal of Lasers* [[paper](https://doi.org/10.3788/cjl231470)]
 
 ##### 2023
 
@@ -982,6 +1084,7 @@ Full paper list: [GitHub Pages site](https://tobias-weiss-ai-xr.github.io/lithog
 - [2026] **Bright and Uniform Silicon Carbide Nanophotonic Arrays for Scalable Nanoscale Quantum Sensing** [[paper](https://arxiv.org/abs/2611.16252)]
 - [2026] **Fabrication of nanoimprint templates for scalable and shape-flexible patterning** *European Mask and Lithography Conference (EMLC)* [[paper](https://doi.org/10.1117/12.3114439)]
 - [2026] **Impact of Structural Design on Magneto-Mechanical Resonators: The Case of a Jewel Bearing Variant** [[paper](https://arxiv.org/abs/2607.29430)]
+- [2026] **Wafer-Scale Self-Aligned Bilayer Hole Mold Fabrication and Pattern Replication via Nanoimprint Lithography** *Journal of Microelectromechanical Systems* [[paper](https://doi.org/10.1109/jmems.2026.3711122)]
 - [2026] **Fast readout for large scale spin-based qubits** [[paper](https://arxiv.org/abs/2603.10696)]
 - [2026] **High-Stress Si3N4 Reflective Membranes Monolithically Integrated with Cavity Bragg Mirrors** [[paper](https://arxiv.org/abs/2603.02490)]
 - [2026] **Self-aligned optical microcomb emerging between octave separated lasers** [[paper](https://arxiv.org/abs/2602.05151)]
@@ -996,6 +1099,7 @@ Full paper list: [GitHub Pages site](https://tobias-weiss-ai-xr.github.io/lithog
 - [2024] **NiOx/\b{eta}-Ga2O3 Heterojunction Diode Achieving Breakdown Voltage &gt;3 kV with Plasma Etch Field-Termination** [[paper](https://arxiv.org/abs/2409.17374)]
 - [2024] **Complex-valued scatter compensation in nonlinear microscopy** [[paper](https://arxiv.org/abs/2406.19031)]
 - [2024] **Nanoimprint lithography performance advances for new application spaces** [[paper](https://doi.org/10.1117/12.3012070)]
+- [2024] **Development of nanoimprint templates by multiple patterning technology and its application** *SPIE Novel Patterning Technologies* [[paper](https://doi.org/10.1117/12.3010084)]
 - [2024] **Low-loss liquid metal interconnects for superconducting quantum circuits** [[paper](https://arxiv.org/abs/2404.00770)]
 
 ##### 2023
@@ -1010,6 +1114,9 @@ Full paper list: [GitHub Pages site](https://tobias-weiss-ai-xr.github.io/lithog
 
 - [2026] **Nano‐Negative‐Template Manufacturing for Scalable Hybrid Meta‐Optical Systems** *Advanced Science* [[paper](https://doi.org/10.1002/advs.79144)]
 - [2026] **Colored Silicon/PEDOT:PSS Hybrid Solar Cells Enabled by Modified Grating-Structured Polymer Interfaces** *ACS Applied Energy Materials* [[paper](https://doi.org/10.1021/acsaem.6c02884)]
+- [2026] **Kinetic and Interfacial Control of Pattern Fidelity in Nanoimprint Lithography** *ACS Applied Materials & Interfaces* [[paper](https://doi.org/10.1021/acsami.6c20342)]
+- [2026] **Nanoimprint Lithography for Creating 2.5D Microoptical and Optoelectronic Elements** *Bulletin of the Russian Academy of Sciences: Physics* [[paper](https://doi.org/10.1134/s106287382670245x)]
+- [2026] **Amino-functionalized dextran palmitate films for thermal nanoimprint lithography and topography-guided cell organization** *Carbohydrate Polymer Technologies and Applications* [[paper](https://doi.org/10.1016/j.carpta.2026.101307)]
 - [2026] **Tape-assisted subtractive nanoimprint lithography of aluminum nanohole metasurfaces for chip-scale spectral sensing** *Sensors and Actuators B Chemical* [[paper](https://doi.org/10.1016/j.snb.2026.141174)]
 - [2026] **Additional file 1 of Mid-IR diffraction gratings fabricated via nanoimprint lithography for chirped pulse amplification** *Figshare* [[paper](https://doi.org/10.6084/m9.figshare.34919600)]
 - [2026] **Additive fabrication of nickel wire-grid polarizers by nanoimprint-guided electroforming** *Precision Engineering* [[paper](https://doi.org/10.1016/j.precisioneng.2026.10.033)]
@@ -1061,11 +1168,13 @@ Full paper list: [GitHub Pages site](https://tobias-weiss-ai-xr.github.io/lithog
 - [2026] **Control of topography for scanner patterning using inkjet adaptive planarization** *Journal of Micro/Nanopatterning Materials and Metrology* [[paper](https://doi.org/10.1117/1.jmm.25.4.041805)]
 - [2026] **Microfabrication Strategies for Silicon Anodes in On-Chip and Miniaturized Batteries** *Micromachines* [[paper](https://doi.org/10.3390/mi17091103)]
 - [2026] **Thermal-Induced Morphological Evolution of Highly Ordered Gold Nanoarrays for Ultrasensitive Digital Biodetection** *ACS Nanoscience Au* [[paper](https://doi.org/10.1021/acsnanoscienceau.6c00110)]
+- [2026] **Capillary-Driven Flow in Triangular Nanofluidic Channel Fabricated via Nanoimprint Lithography with Heterogeneous Semiconductor Materials** *ACS Omega* [[paper](https://doi.org/10.1021/acsomega.6c07925)]
 - [2026] **A Defect-Tolerant Nano-Manufacturing Framework Toward Low-CapEx Functional Computing: Integrating Nanoimprint Lithography, Directed Self-Assembly, and Hardware–Software Co-Design** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.21857914)]
 - [2026] **Thermomechanical regulation of quasi-2D perovskite photonic structures via nanoimprint** *Science Advances* [[paper](https://doi.org/10.1126/sciadv.aef0259)]
 - [2026] **Thermally driven air-lifted nanoparticle aggregation via Marangoni flow on organogel microgrids** *Applied Surface Science* [[paper](https://doi.org/10.1016/j.apsusc.2026.168008)]
 - [2026] **Enhanced light extraction in flex-mold nanopatterned scintillators for TOF-PET** *Physics in Medicine and Biology* [[paper](https://doi.org/10.1088/1361-6560/ae97d1)]
 - [2026] **Material-process coupling in nanoimprint lithography: stamp mechanics, resist behaviour and demolding energetics** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.21996910)]
+- [2026] **Polymer Ring Resonator Fabricated by Nanoimprint for Ultrasound Detection** *International Conference on Optical MEMS and Nanophotonics* [[paper](https://doi.org/10.1109/omn70392.2026.11646706)]
 - [2026] **Topology-Directed Siloxane-Based Thiol–Ene Photoresists for Ultraviolet Nanoimprint Lithography** *ACS Applied Materials & Interfaces* [[paper](https://doi.org/10.1021/acsami.6c04362)]
 - [2026] **Simulation-GuidedAtomic Layer Deposition EnablesDeterministic Interfacial Mechanics for Predictive Nanoimprint Lithography** *Figshare* [[paper](https://figshare.com/articles/journal_contribution/Simulation-Guided_Atomic_Layer_Deposition_Enables_Deterministic_Interfacial_Mechanics_for_Predictive_Nanoimprint_Lithography/32921706)]
 - [2026] **Scalable fabrication of tunable phase-change metasurfaces via soft-nanoimprint lithography [Invited]** *Optical Materials Express* [[paper](https://doi.org/10.1364/ome.604052)]
@@ -1078,6 +1187,7 @@ Full paper list: [GitHub Pages site](https://tobias-weiss-ai-xr.github.io/lithog
 - [2026] **A Sub-Micron Bidirectional Neural Interface With Integrated JFET Sensing, Stimulation, and Magnetic Spatial Self-Calibration** *Figshare* [[paper](https://figshare.com/articles/preprint/A_Sub-Micron_Bidirectional_Neural_Interface_With_Integrated_JFET_Sensing_Stimulation_and_Magnetic_Spatial_Self-Calibration/32872385)]
 - [2026] **Moth-eye nanostructured surface with patterned superhydrophilic regions on a superhydrophobic background** *Journal of Photopolymer Science and Technology* [[paper](https://doi.org/10.2494/photopolymer.39.189)]
 - [2026] **Multi-Channel Anti-CounterfeitingLabels via GuidedChiral Au Nanoparticle Arrays Derived from Self-Assembled Block Copolymers** *ACS Applied Nano Materials* [[paper](https://doi.org/10.1021/acsanm.6c00732)]
+- [2026] **Simulation-Guided Atomic Layer Deposition Enables Deterministic Interfacial Mechanics for Predictive Nanoimprint Lithography** *ACS Applied Materials & Interfaces* [[paper](https://doi.org/10.1021/acsami.6c10450)]
 - [2026] **Long Alkyl Tails Amplify Photoswitchable Glass Transition Temperatures of Azopolymers for Nanoimprint Lithography** *Chinese Journal of Polymer Science* [[paper](https://doi.org/10.1007/s10118-026-3637-2)]
 - [2026] **Mid-IR diffraction gratings fabricated via nanoimprint lithography for chirped pulse amplification** *Research Square* [[paper](https://doi.org/10.21203/rs.3.rs-9581382/v1)]
 - [2026] **Metallic cicada wing-inspired surfaces fabricated via nanoimprint lithography coupled with pulse electrodeposition for enhanced wetting and thermal functionality** *Applied Physics Letters* [[paper](https://doi.org/10.1063/5.0332491)]
@@ -1114,6 +1224,7 @@ Full paper list: [GitHub Pages site](https://tobias-weiss-ai-xr.github.io/lithog
 - [2026] **Extending the boundaries of ultraviolet-visible meta-optics via direct imprinting of tantalum pentoxide composite** *Microsystems & Nanoengineering* [[paper](https://doi.org/10.1038/s41378-026-01255-8)]
 - [2026] **Flexible Metasurface Deposition Using Transferable Layer** *Photonics* [[paper](https://doi.org/10.3390/photonics13050453)]
 - [2026] **Preparation of T-shaped hollow Au nanocylinder arrays for the detection of hydrazine based on a Schiff base reaction** *Chinese Journal of Analytical Chemistry* [[paper](https://doi.org/10.1016/j.cjac.2026.100751)]
+- [2026] **A study of lithography process comparison for Co-Package Optics** *IEEE Electronic Components and Technology Conference (ECTC)* [[paper](https://doi.org/10.1109/ectc51846.2026.00371)]
 - [2026] **Nanoimprint lithography progress in manufacturing and integration** [[paper](https://doi.org/10.1117/12.3091669)]
 - [2026] **A Defect-Tolerant Nano-Manufacturing Framework for Ultra-Low-Cost Functional Computing: Integrating Nanoimprint Lithography, Directed Self-Assembly, and Hardware–Software Co-Design** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.19426128)]
 - [2026] **Design for Functional Resin Filling Process for Direct Nanoimprint Lithography** [[paper](https://doi.org/10.23919/icep-hbs69241.2026.11550575)]
@@ -1128,6 +1239,7 @@ Full paper list: [GitHub Pages site](https://tobias-weiss-ai-xr.github.io/lithog
 - [2026] **Multi-scale simulation of the full-scale demolding process for slanted gratings and optimization of demolding directions and mechanical properties of the working stamp** *Japanese Journal of Applied Physics* [[paper](https://doi.org/10.35848/1347-4065/ae5aaa)]
 - [2026] **Humidity-responsive Fmoc-peptide/PDMS nanocomposite films: Swelling-driven optical modulation** *Colloids and Surfaces A Physicochemical and Engineering Aspects* [[paper](https://doi.org/10.1016/j.colsurfa.2026.140473)]
 - [2026] **Enhanced Green Photoluminescence of QDs in Color-Conversion Metasurfaces via Nanoimprinted High-Index Ultrathin Layers** *ACS Applied Materials & Interfaces* [[paper](https://doi.org/10.1021/acsami.6c03846)]
+- [2026] **Large-area nanoimprinting for panel-level packaging** *SPIE Novel Patterning Technologies* [[paper](https://doi.org/10.1117/12.3090665)]
 - [2026] **Hollow Au nanocylinder array prepared by UV-nanoimprint lithography combined with Glancing angle deposition of electron beam evaporation for SERS detection** *Colloids and Surfaces A Physicochemical and Engineering Aspects* [[paper](https://doi.org/10.1016/j.colsurfa.2026.140220)]
 - [2026] **Reconfigurable, Temperature Resilient Phase‐Change Metasurfaces Fabricated via High Throughput Nanoimprinting Lithography** *Advanced Science* [[paper](https://doi.org/10.1002/advs.202521515)]
 - [2026] **Zinc oxide nanorods modified thin film gold electrode designed by nanoimprint lithography technique for simultaneous electrochemical determination of two heavy metal ions** *Analytical Sciences* [[paper](https://doi.org/10.1007/s44211-026-00899-w)]
@@ -1142,6 +1254,7 @@ Full paper list: [GitHub Pages site](https://tobias-weiss-ai-xr.github.io/lithog
 - [2026] **Polymer-Based Optical Gratings: Materials, Fabrication Technologies, Performance Analysis, and Emerging Applications – A Review** *INTERANTIONAL JOURNAL OF SCIENTIFIC RESEARCH IN ENGINEERING AND MANAGEMENT* [[paper](https://doi.org/10.55041/ijsrem57674)]
 - [2026] **Micro/Nano Fabrication Processes: Utilizing Borrowed and Dedicated Fabrication Processes for 6G and Future Network Devices** *River Publishers eBooks* [[paper](https://doi.org/10.1201/9788743809197-3)]
 - [2026] **Engineering n~2.0 nanomaterials for scalable reliable extended-reality applications** [[paper](https://doi.org/10.1117/12.3081245)]
+- [2026] **Reconfigurable, Temperature Resilient Phase‐Change Metasurfaces Fabricated via High Throughput Nanoimprinting Lithography** *Advanced Science* [[paper](https://arxiv.org/abs/2509.17184)]
 - [2026] **Nanoimprint Lithography Enabling High-Performance Organic Optoelectronics: Advances and Perspectives** *Nano-Micro Letters* [[paper](https://doi.org/10.1007/s40820-026-02093-z)]
 - [2026] **A review of nanoimprint lithography for improving the optical performance of solar cells** *Microelectronic Engineering* [[paper](https://doi.org/10.1016/j.mee.2026.112455)]
 - [2026] **Designing Resists for Nanoimprint Lithography Enabling Functional Patterning <sup>†</sup>** *Chinese Journal of Chemistry* [[paper](https://doi.org/10.1002/cjoc.70427)]
@@ -1149,34 +1262,71 @@ Full paper list: [GitHub Pages site](https://tobias-weiss-ai-xr.github.io/lithog
 - [2026] **Field-Programmable Mobile Magneto-Photonic Metaparticles for Active Light Manipulation and Steering** [[paper](https://arxiv.org/abs/2603.00310)]
 - [2026] **Nanoimprinted topological laser in the visible** *中国科学通报：英文版* [[paper](https://arxiv.org/abs/2509.20879)]
 - [2026] **Mastering the master: surface relief grating masters for AR, VR, and MR applications** *Nanotechnology* [[paper](https://doi.org/10.1088/1361-6528/ae490b)]
+- [2026] **Starch bioplasmonic architectures by soft nanoimprint lithography** *Applied Nanoscience* [[paper](https://doi.org/10.1007/s13204-025-03143-5)]
+- [2026] **Fabrication and performance study of subwavelength metallic grating via nanoimprint lithography** *Optics & Laser Technology* [[paper](https://doi.org/10.1016/j.optlastec.2026.114873)]
 - [2026] **Overcoming Debye Length Limitations in Electrolyte‐Gated Transistor Biosensors Using Nanoscale‐Grooved Oxide Semiconductors Fabricated by Thermal Nanoimprint Lithography** *Advanced Functional Materials* [[paper](https://doi.org/10.1002/adfm.202527955)]
 - [2026] **1X nm half-pitch pattern transfer using a spin-on glass and amorphous carbon hard mask for nanoimprint lithography** *Japanese Journal of Applied Physics* [[paper](https://doi.org/10.35848/1347-4065/ae38ec)]
+- [2026] **Research progress and new applications of nanoimprint lithography** *Gongneng cailiao yu qijian xuebao* [[paper](https://doi.org/10.3724/jfmd.2509063)]
+- [2026] **UV and EB nanoimprint lithography — the 3Dresyns NMF photoresist family** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.21973720)]
+- [2026] **Exploring Nanoimprint Lithography for Large-Scale Fabrication of Precision-Engineered Nonlocal Metasurfaces** *Conference on Lasers and Electro-Optics* [[paper](https://doi.org/10.1364/cleo_at.2026.jw1.150)]
+- [2026] **Direct Release of Sombrero-Shaped Magnetite Nanoparticles via Nanoimprint Lithography** [[paper](https://doi.org/10.1201/9781003743019-14)]
+- [2026] **Nanoimprint-Lithography Patterned Epitaxial Fe Nanowire Arrays with Misaligned Magnetocrystalline and Shape Anisotropies** [[paper](https://doi.org/10.1201/9781003743019-12)]
+- [2026] **Wafer-scale fabrication of silicon passive components using UV-nanoimprint lithography** *SPIE Silicon Photonics* [[paper](https://doi.org/10.1117/12.3080361)]
+- [2026] **Competing Anisotropies and Temperature Dependence of Exchange Bias in Co|IrMn Metallic Wire Arrays Fabricated by Nanoimprint Lithography** [[paper](https://doi.org/10.1201/9781003743019-26)]
+- [2026] **Large-Area Patterning of Sub-100 nm Epitaxial L10 FePt Dots Array via Nanoimprint Lithography** [[paper](https://doi.org/10.1201/9781003743019-9)]
+- [2026] **Precision top-down nanoengineering of vortex-state Fe-based nanodiscs via UV nanoimprint lithography** *Journal of Materials Chemistry C* [[paper](https://doi.org/10.1039/d6tc03092k)]
+- [2026] **All‐Inorganic TiO 2 Nanoparticle‐Based Metalenses Manufactured by Direct Nanoimprint Lithography for High Energy Applications: Femtosecond Laser‐Induced Damage Threshold Testing (Advanced Optical Materials 2/2026)** *Advanced Optical Materials* [[paper](https://doi.org/10.1002/adom.70722)]
 
 ##### 2025
 
 - [2025] **Rapid Nanocellulose Wet Nanoimprint Lithography for Tunable Structural Color** *ACS Nano* [[paper](https://doi.org/10.1021/acsnano.5c15904)]
 - [2025] **Diamond-Enhanced Nanoimprint Lithography for Fabrication of Micro/Nano-Optical Elements** *ACS Photonics* [[paper](https://doi.org/10.1021/acsphotonics.5c02422)]
 - [2025] **Highly Stretchable and Free-Standing AgNWs/PDMS Three-Dimensional Structure Transparent Conductive Films for Nanoimprint Lithography** *Coatings* [[paper](https://doi.org/10.3390/coatings16010021)]
+- [2025] **Scalable Metalens Fabrication via Nanoimprint Lithography** *Proceedings of the International Display Workshops* [[paper](https://doi.org/10.36463/idw.2025.0429)]
+- [2025] **Scalable and precise diffractive optics via grayscale lithography and soft nanoimprinting** *Optifab* [[paper](https://doi.org/10.1117/12.3070201)]
 - [2025] **Nanoimprint lithography for scalable manufacturing of optical metasurfaces** *Optics and Photonics Research* [[paper](https://doi.org/10.55092/opr20250001)]
 - [2025] **Confinement-induced flow resistance in polystyrene thin films: A semi-empirical framework for nanoimprint lithography** *Polymer Testing* [[paper](https://doi.org/10.1016/j.polymertesting.2025.109039)]
 - [2025] **Nanoimprint—Mo(o)re than Lithography** *Encyclopedia* [[paper](https://doi.org/10.3390/encyclopedia5040197)]
 - [2025] **High‐Throughput Fabrication of Zero‐Mode Waveguide Nanoaperture Arrays with Sol‐Gel Nanoimprint Lithography for Enhanced Single Molecule Fluorescence Detection** *Small* [[paper](https://doi.org/10.1002/smll.202510587)]
+- [2025] **Controlled Arrangement of Liquid Crystal Molecules on SiO 2 Film Nanopatterns Using UV Nanoimprint Lithography** *Surface and Interface Analysis* [[paper](https://doi.org/10.1002/sia.70028)]
+- [2025] **Generation of Computer-Generated Holograms as Anti-Counterfeiting Tags via Hybrid Fabrication Using Additive Manufacturing and Nanoimprint Lithography** *Photonics* [[paper](https://doi.org/10.3390/photonics12111109)]
 - [2025] **Combining Inkjet Printing and Nanoimprint Lithography for Nanopatterning with Uniform Residual Layer Thickness** [[paper](https://doi.org/10.1109/cas66707.2025.11222351)]
 - [2025] **Fabrication of tunable Large-Area Moth-Eye nanostructures for antireflection and hydrophobicity via anodic aluminum oxide templates and nanoimprint lithography** *Discover Nano* [[paper](https://doi.org/10.1186/s11671-025-04373-w)]
 - [2025] **Overlay detection for multiple nanoimprint lithography in optical microscopic fields of view using Mie resonator arrays** *Optics Continuum* [[paper](https://doi.org/10.1364/optcon.573373)]
 - [2025] **All‐Inorganic TiO <sub>2</sub> Nanoparticle‐Based Metalenses Manufactured by Direct Nanoimprint Lithography for High Energy Applications: Femtosecond Laser‐Induced Damage Threshold Testing** *Advanced Optical Materials* [[paper](https://doi.org/10.1002/adom.202501769)]
 - [2025] **Research on Critical Technologies of Nanoimprint Lithography Process in Semiconductor Manufacturing** *Applied and Computational Engineering* [[paper](https://doi.org/10.54254/2755-2721/2025.gl26701)]
 - [2025] **Evaluation of 19 nm-Half-Pitch Patterning by Nanoimprint Lithography Through Electrical Test of W-Damascene Interconnects Using Atomic-Scale Dry -Etching and Deposition Process** [[paper](https://doi.org/10.7567/ssdm.2025.j-1-02)]
+- [2025] **Two-photon polymerization lithography as a mastering tool for nanoimprint lithography** *European Mask and Lithography Conference (EMLC)* [[paper](https://doi.org/10.1117/12.3065994)]
+- [2025] **Nanoimprint lithography for replicating focused ion beam structures: evaluation of structural fidelity** *SPIE Applied Optical Metrology* [[paper](https://doi.org/10.1117/12.3064364)]
+- [2025] **Design and Fabrication of Grating Coupler with UV Nanoimprint Lithography for NIR Light-Propagating UCNPs Neural Probe for Deep Brain Stimulation** *International Conference on Solid State Devices and Materials (SSDM)* [[paper](https://doi.org/10.7567/ssdm.2025.ps-07-08)]
+- [2025] **A step and repeat and roll-to-plate nanoimprint process for the fabrication of nanostructured substrates** *European Mask and Lithography Conference (EMLC)* [[paper](https://doi.org/10.1117/12.3061906)]
+- [2025] **UV-based lithography and nano-imprint lithography for the fabrication of functionalized micro-nano sol-gel structures** *UV and Higher Energy Photonics: From Materials to Applications* [[paper](https://doi.org/10.1117/12.3066619)]
 - [2025] **Demonstration of a freely positionable fibre-optic coupled probe for SERS-based sensing of an explosive analyte over a Ag nanopyramid substrate fabricated by nanoimprint lithography** *Bulletin of Materials Science* [[paper](https://doi.org/10.1007/s12034-025-03464-9)]
+- [2025] **Nanoimprint Lithography-Based Bioelectronics** [[paper](https://doi.org/10.24834/isbn.9789178776641)]
+- [2025] **BOARD #149: Nanoimprint lithography – a nanotechnology demonstration lab for STEM undergraduate instruction** *ASEE Annual Conference & Exposition* [[paper](https://doi.org/10.18260/1-2--55968)]
+- [2025] **Scalable production of polymer-based high aspect ratio nanopillars using nanoimprint lithography for applications in photonics** *Metamaterials, Metadevices, and Metasystems* [[paper](https://doi.org/10.1117/12.3065909)]
+- [2025] **Omnidirectional Light Harvesting Enhancement of Cu 2 ZnSnSe 4 Solar Cells Decorated With Periodic ZnO Subwavelength Structures by Nanoimprint Lithography** *Progress in Photovoltaics Research and Applications* [[paper](https://doi.org/10.1002/pip.3933)]
 - [2025] **Enhanced nanoimprint lithography productivity using solvent-based resists** [[paper](https://doi.org/10.1117/12.3068124)]
+- [2025] **Photo-Induced Tunable Nanoimprint Lithography Stamps: Proof of Concept** *International Conference on Optical MEMS and Nanophotonics* [[paper](https://doi.org/10.1109/omn65869.2025.11125934)]
+- [2025] **Deep-CNN-Based Layout-to-SEM Image Reconstruction with Conformal Uncertainty Calibration for Nanoimprint Lithography in Semiconductor Manufacturing** *Electronics* [[paper](https://doi.org/10.3390/electronics14152973)]
 - [2025] **Deep CNN-Based Layout-to-SEM Image Reconstruction with Conformal Uncertainty Calibration for Nanoimprint Lithography in Semiconductor Manufacturing** *Preprints.org* [[paper](https://doi.org/10.20944/preprints202506.2194.v1)]
+- [2025] **TiO2-SiO2 Radical-Based Gas-Permeable Mold for High-Precision UV Nanoimprint Lithography** *Journal of Photopolymer Science and Technology* [[paper](https://doi.org/10.2494/photopolymer.38.303)]
+- [2025] **Utilization of nanocellulose and nanoimprint lithography for the synthesis of novel nanocomposite polymeric materials with advanced properties** [[paper](https://doi.org/10.12681/eadd/59372)]
+- [2025] **Lifetime prediction of nanoimprint molds** *Japanese Journal of Applied Physics* [[paper](https://doi.org/10.35848/1347-4065/add742)]
 - [2025] **Novel ultraflexible transparent self-heating composite films for nanoimprint lithography** *Materials & Design* [[paper](https://doi.org/10.1016/j.matdes.2025.114123)]
 - [2025] **Advancements in fabricating polymer-based microring resonators by nanoimprint lithography** *Optics Continuum* [[paper](https://doi.org/10.1364/optcon.565010)]
+- [2025] **Infrared Bound States in the Continuum Based on Nanoimprint Lithography with High Quality Factor** *Springer proceedings in physics* [[paper](https://doi.org/10.1007/978-981-96-4886-3_13)]
 - [2025] **Translation of COVID-19 Serology Test on Foil-Based Lateral Flow Chips: A Journey from Injection Molding to Scalable Roll-to-Roll Nanoimprint Lithography** *Biosensors* [[paper](https://doi.org/10.3390/bios15040229)]
+- [2025] **Photolithography and nanoimprint lithography-based SiNx membrane filters applied to the isolation of bovine milk exosomes via electrophoretic oscillation** *SPIE Novel Patterning Technologies* [[paper](https://doi.org/10.1117/12.3050749)]
 - [2025] **Review of Industrialization Development of Nanoimprint Lithography Technology** *Chips* [[paper](https://doi.org/10.3390/chips4010010)]
 - [2025] **Broadband high-performance terahertz polarizers by nanoimprint lithography for advanced applications** *Optics Express* [[paper](https://doi.org/10.1364/oe.558242)]
 - [2025] **High-uniformity, low-cost, ultra-dense arrays of Au-capped plastic nanopillars fabricated via nanoimprint lithography as reliable SERS substrates** *Spectrochimica Acta Part A Molecular and Biomolecular Spectroscopy* [[paper](https://doi.org/10.1016/j.saa.2025.125989)]
 - [2025] **Scalable manufacturing of polarization-insensitive metalenses with high-uniform focal arrays in the visible** [[paper](https://arxiv.org/abs/2503.09176)]
+- [2025] **Nanoimprint lithography for scalable fabrication of nanoplasmonic devices** [[paper](https://doi.org/10.1117/12.3059301)]
+- [2025] **Nanoimprint lithography: indispensable for AR glasses** *SPIE AR, VR, MR Invited Talks* [[paper](https://doi.org/10.1117/12.3063127)]
+- [2025] **Highly Sensitive and Polarization Selective Au Serrate Nanogratings Fabricated by Nanoimprint Lithography** *IEEE Electron Devices Technology & Manufacturing Conference (EDTM)* [[paper](https://doi.org/10.1109/edtm61175.2025.11040194)]
+- [2025] **Scaling the nanoimprint lithography process of inorganic-based materials for photonic metasurfaces** *Oxide-based Materials and Devices* [[paper](https://doi.org/10.1117/12.3052645)]
+- [2025] **Tape‐Assisted Residual Layer‐Free One‐Step Nanoimprinting of High‐Index Hybrid Polymer for Optical Loss‐Suppressed Metasurfaces (Adv. Sci. 10/2025)** *Advanced Science* [[paper](https://doi.org/10.1002/advs.202570061)]
 - [2025] **Pressure‐Controlled Nanoimprint Lithography Achieves over 20% Efficiency in Organic Solar Cells** *Advanced Functional Materials* [[paper](https://doi.org/10.1002/adfm.202424327)]
 - [2025] **The fabrication of nano-scale fin LEDs using nanoimprinting lithography** [[paper](https://doi.org/10.1117/12.3051226)]
 - [2025] **Automated Nanomanipulation for Repairing Defects on Nanoimprint Lithography Masters** *IEEE Transactions on Automation Science and Engineering* [[paper](https://doi.org/10.1109/tase.2025.3564616)]
@@ -1185,6 +1335,9 @@ Full paper list: [GitHub Pages site](https://tobias-weiss-ai-xr.github.io/lithog
 - [2025] **Hybrid Bonding With Polymeric Interlayer Dielectric Layers Patterned by Nanoimprint Lithography** *IEEE Access* [[paper](https://doi.org/10.1109/access.2025.3591107)]
 - [2025] **Additive full-wafer fabrication of all-inorganic metalenses, waveguides, and diffractive optics for visible and IR applications via direct nanoimprint lithography** [[paper](https://doi.org/10.1117/12.3042476)]
 - [2025] **Tape‐Assisted Residual Layer‐Free One‐Step Nanoimprinting of High‐Index Hybrid Polymer for Optical Loss‐Suppressed Metasurfaces** *Advanced Science* [[paper](https://doi.org/10.1002/advs.202409371)]
+- [2025] **Is nanoimprint lithography applicable for creating 2.5D optics elements?** *CyberLeninK (CyberLeninka)* [[paper](https://cyberleninka.ru/article/n/is-nanoimprint-lithography-applicable-for-creating-2-5d-optics-elements)]
+- [2025] **Inorganic Resins for the Fabrication of Optical Metasurfaces by Soft NanoImprint Lithography** *Optical Design and Fabrication Congress* [[paper](https://doi.org/10.1364/flatoptics.2025.fth2a.4)]
+- [2025] **TP39 - Nanoimprint lithography for multiple cavity height Fabry-Perrot filter array from two-level master** [[paper](https://doi.org/10.5162/eurosensors2025/tp39)]
 
 ##### 2024
 
@@ -1196,9 +1349,16 @@ Full paper list: [GitHub Pages site](https://tobias-weiss-ai-xr.github.io/lithog
 - [2024] **Low volume shrinkage, alkaline degradable UV nanoimprint lithography resists based on acrylic anhydride** *Nanoscale* [[paper](https://doi.org/10.1039/d4nr03291h)]
 - [2024] **Top-down fabrication of Si nanotube arrays using nanoimprint lithography and spacer patterning for electronic and optoelectronic applications** *Materials Today Nano* [[paper](https://doi.org/10.1016/j.mtnano.2024.100547)]
 - [2024] **Pattern distortion in nanoimprint lithography using UV-curable polymer stamps** *Micro and Nano Engineering* [[paper](https://doi.org/10.1016/j.mne.2024.100293)]
+- [2024] **Polarization-insensitive bifocal metalenses by combining nanoimprint lithography and atomic layer deposition in the visible spectrum** *Applied Physics Letters* [[paper](https://doi.org/10.1063/5.0231919)]
 - [2024] **Inverse-designed polarization-insensitive metasurface holography fabricated by nanoimprint lithography** *Optics Letters* [[paper](https://doi.org/10.1364/ol.540140)]
 - [2024] **Fabrication and characterization of zinc oxide nanorods-modified electrodes using nanoimprint lithography for electrochemical sensing of heavy metal ions** *Thin Solid Films* [[paper](https://doi.org/10.1016/j.tsf.2024.140550)]
+- [2024] **High potential of nanoimprint lithography for LiDAR application** *European Mask and Lithography Conference (EMLC)* [[paper](https://doi.org/10.1117/12.3028758)]
+- [2024] **Comparative Analysis of Positive Photoresist and Negative Photoresist in Nanoimprint Lithography Technology** *Materials Research and Development* [[paper](https://dx.doi.org/10.57237/j.mater.2024.04.002)]
+- [2024] **Distortion pre-compensation in soft nanoimprint process for mix-and-match process with traditional UV lithography** *HAL* [[paper](https://hal.science/hal-04711025v1)]
+- [2024] **Nondestructive Demolding of Structure-Designable High-Aspect-Ratio Nanoimprint Template** *Langmuir* [[paper](https://doi.org/10.1021/acs.langmuir.4c02293)]
 - [2024] **Low-dispersive silicon nitride waveguide resonators by nanoimprint lithography** *APL Photonics* [[paper](https://doi.org/10.1063/5.0204857)]
+- [2024] **UV-assisted nanoimprint lithography: the impact of loading effect in silicon on nanoscale pattern of metalens** *Plasmonics: Design, Materials, Fabrication, Characterization, and Applications* [[paper](https://dx.doi.org/10.1117/12.3029471)]
+- [2024] **UV-Curing TiO2-SiO2 Gas-Permeable Mold Material for Nanofabrication by Nanoimprint Lithography-Injection Molding Hybrid Technology** *IEEE International Conference on Photonics* [[paper](https://doi.org/10.1109/icp60542.2024.10876923)]
 - [2024] **Fabrication of Rose Petal Surface Using Release-Coated UV-Curable Resin via Ultraviolet Nanoimprint Lithography** *International Journal of Automation Technology* [[paper](https://doi.org/10.20965/ijat.2024.p0521)]
 - [2024] **Nanoimprint Lithography for Next-Generation Carbon Nanotube-Based Devices** *Nanomaterials* [[paper](https://doi.org/10.3390/nano14121011)]
 - [2024] **Reshapable bio-based thiol-ene vitrimers for nanoimprint lithography: Advanced covalent adaptability for tunable surface properties** *Reactive and Functional Polymers* [[paper](https://doi.org/10.1016/j.reactfunctpolym.2024.105972)]
@@ -1207,18 +1367,25 @@ Full paper list: [GitHub Pages site](https://tobias-weiss-ai-xr.github.io/lithog
 - [2024] **Nanoimprint Lithography for Collagen Micropatterning at Low-Temperature 5℃ with TiO&lt;sub&gt;2&lt;/sub&gt;-SiO&lt;sub&gt;2&lt;/sub&gt; Gas-Permeable Porous Mold** *Journal of Photopolymer Science and Technology* [[paper](https://doi.org/10.2494/photopolymer.37.457)]
 - [2024] **Scalable Nanoimprint Manufacturing of Functional Multilayer Metasurface Devices** *Advanced Functional Materials* [[paper](https://doi.org/10.1002/adfm.202404852)]
 - [2024] **Toward Defect‐Free Nanoimprinting** *Small* [[paper](https://doi.org/10.1002/smll.202312254)]
+- [2024] **Nanoimprint Lithography Technique for the Planarized SU-8 Nanogratings Formation on Microstructured Surfaces** *International Siberian workshops and tutorials on electron devices and materials* [[paper](https://dx.doi.org/10.1109/edm61683.2024.10614986)]
+- [2024] **Additive manufacturing of high performance metalenses, waveguides and metamaterials via direct nanoimprint lithography** *3D Printed Optics and Additive Photonic Manufacturing* [[paper](https://dx.doi.org/10.1117/12.3022468)]
+- [2024] **Fabrication of Large-Area Nanostructures Using Cross-Nanoimprint Strategy** *Nanomaterials* [[paper](https://doi.org/10.3390/nano14120998)]
 - [2024] **Printable Light-Emitting Metasurfaces with Enhanced Directional Photoluminescence** *Nano Letters* [[paper](https://doi.org/10.1021/acs.nanolett.4c00871)]
 - [2024] **Model-based OPC Extension in OpenILT** [[paper](https://doi.org/10.1109/iseda62518.2024.10617951)]
+- [2024] **Fabrication of PDMS soft stamps for nanoimprint lithography (NIL)** *Manufacturing Technology Today (MTT)* [[paper](https://doi.org/10.58368/mtt.23.5-6.2024.13-18)]
 - [2024] **Flexible nanoimprint lithography enables high-throughput manufacturing of bioinspired microstructures on warped substrates for efficient III-nitride optoelectronic devices** *中国科学通报：英文版* [[paper](https://doi.org/10.1016/j.scib.2024.04.030)]
 - [2024] **High-Q Silicon Nitride Waveguide Resonators by Nanoimprint Lithography** [[paper](https://doi.org/10.1109/siphotonics60897.2024.10543536)]
 - [2024] **Nanoimprint lithography using novel optical materials for AR|MR devices** [[paper](https://doi.org/10.1117/12.3012982)]
 - [2024] **Novel multi-layer nanoimprint lithography material system enabling nano-patterning of functional optical layers** [[paper](https://doi.org/10.1117/12.3010840)]
+- [2024] **Preliminary qualification of 3D nanoimprint process for dual damascene wiring.** *SPIE Novel Patterning Technologies* [[paper](https://doi.org/10.1117/12.3010093)]
 - [2024] **UV Nanoimprint Lithography—Impact of Coating Techniques on Pattern Quality** *Nanomanufacturing* [[paper](https://doi.org/10.3390/nanomanufacturing4010005)]
 - [2024] **Nanoimprint lithography for grayscale pattern replication of MEMS mirrors in a 200 mm wafer** *Journal of Manufacturing Processes* [[paper](https://doi.org/10.1016/j.jmapro.2024.02.039)]
 - [2024] **Antibacterial hierarchical surface fabricated using nanoimprint lithography** *Journal of Applied Polymer Science* [[paper](https://doi.org/10.1002/app.55392)]
 - [2024] **Reduction of non-fill defects in nanoimprint lithography** *Japanese Journal of Applied Physics* [[paper](https://doi.org/10.35848/1347-4065/ad37c2)]
 - [2024] **Nanoimprint lithography compatible high refractive index optical materials for photonic applications** [[paper](https://dx.doi.org/10.1117/12.3001765)]
 - [2024] **Full-wafer fabrication of all-inorganic metalenses, waveguides and diffractive optics via nanoimprint lithography** [[paper](https://doi.org/10.1117/12.3000364)]
+- [2024] **Manufacturing of phase gratings using nanoimprint lithography** *Advanced Fabrication Technologies for Micro/Nano Optics and Photonics* [[paper](https://doi.org/10.1117/12.3001400)]
+- [2024] **Application Progress of Soft Film Nanoimprint Lithography Technology** *Science and Engineering* [[paper](https://dx.doi.org/10.57237/j.se.2024.02.001)]
 - [2024] **Open/short-TEG evaluation of 24nm-half-pitch-W damascene interconnects based on nanoimprint lithography** [[paper](https://doi.org/10.1117/12.3008538)]
 - [2024] **Combining thermal scanning probe lithography and dry etching for grayscale nanopattern amplification** *Microsystems & Nanoengineering* [[paper](https://doi.org/10.1038/s41378-024-00655-y)]
 - [2024] **Balancing mask manufacturability and image quality with inverse lithography: a study on variable fracture sizes** [[paper](https://dx.doi.org/10.1117/12.3010071)]
@@ -1226,6 +1393,9 @@ Full paper list: [GitHub Pages site](https://tobias-weiss-ai-xr.github.io/lithog
 - [2024] **High Q‐Factor Polymer Microring Resonators Realized by Versatile Damascene Soft Nanoimprinting Lithography** *Advanced Functional Materials* [[paper](https://doi.org/10.1002/adfm.202312229)]
 - [2024] **Nanoimprint Lithography** *Nanofabrication* [[paper](https://doi.org/10.1007/978-3-031-62546-6_6)]
 - [2024] **Nanoimprint lithography guiding templates for advanced magnetic media fabrication** *Journal of Vacuum Science & Technology B Nanotechnology and Microelectronics Materials Processing Measurement and Phenomena* [[paper](https://doi.org/10.1116/6.0003210)]
+- [2024] **Optical Fiber-Coupled Waveguide Grating Chip Sensor Fabricated by Ultraviolet Nanoimprint Lithography** *IEEE Transactions on Instrumentation and Measurement* [[paper](https://doi.org/10.1109/tim.2024.3485400)]
+- [2024] **Revealing the Interaction of Anodized Nanoporous Characteristics and Their Surface Wettability and Lubricity: Toward Nanoimprinting Lithography Applications** *SSRN Electronic Journal* [[paper](https://doi.org/10.2139/ssrn.4829270)]
+- [2024] **Investigation of nanoimprint process for fabrication of nanoscale gel robots** *The Proceedings of JSME annual Conference on Robotics and Mechatronics (Robomec)* [[paper](https://doi.org/10.1299/jsmermd.2024.1a1-s04)]
 
 ##### 2023
 
@@ -1259,12 +1429,14 @@ Full paper list: [GitHub Pages site](https://tobias-weiss-ai-xr.github.io/lithog
 
 ##### 2026
 
+- [2026] **LithoNet-OPC: A Lightweight Physics-Informed Neural Framework for Sub-Millisecond Lithography Hotspot Detection and Optical Proximity Correction** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.25051727)]
 - [2026] **Plasmonic Lithography Optical Proximity Correction Method Based on Decomposed Machine Learning Fast Imaging Model** *Figshare* [[paper](https://doi.org/10.6084/m9.figshare.c.8764140)]
 - [2026] **Efficient angle-aware differentiable Mask3D modeling for inverse lithography** *Optics Express* [[paper](https://doi.org/10.1364/oe.615526)]
 - [2026] **36.5 W high-power 976 nm first-order DFB semiconductor diode** *Optics & Laser Technology* [[paper](https://doi.org/10.1016/j.optlastec.2026.116555)]
 - [2026] **Plasmonic lithography optical proximity correction method based on a decomposed machine-learning fast imaging model** *Optics Express* [[paper](https://doi.org/10.1364/oe.611390)]
 - [2026] **Inverse lithography via polar representation for curvilinear mask synthesis** *Journal of Micro/Nanopatterning Materials and Metrology* [[paper](https://doi.org/10.1117/1.jmm.25.3.031609)]
 - [2026] **InGaAsP-on-Insulator Photonic Platforms: Process Development, Nonlinear Losses, and Frequency Comb Modeling** *uO Research (University of Ottawa)* [[paper](https://hdl.handle.net/10393/52161)]
+- [2026] **AI-Enabled Computational Lithography for Automated EDA: A Survey** *International Conference on Electronic Information Engineering and Computer Science (EIECS)* [[paper](https://doi.org/10.1109/eiecs72464.2026.11805359)]
 - [2026] **VPEvolve: A Self-Evolving Virtual Process Engineer for Computational Lithography** *arXiv (Cornell University)* [[paper](https://arxiv.org/abs/2609.32473)]
 - [2026] **Physics-informed generative AI for semiconductor manufacturing: Enforcing hard physical constraints in generative models by construction** [[paper](https://arxiv.org/abs/2606.11247)]
 - [2026] **Computational i-line proximity lithography approaching sub-micrometer resolution** *Figshare* [[paper](https://doi.org/10.6084/m9.figshare.c.8111975)]
@@ -1279,6 +1451,8 @@ Full paper list: [GitHub Pages site](https://tobias-weiss-ai-xr.github.io/lithog
 - [2026] **BEAM: Bidirectional MEEF-Driven Mask Optimization for Curvilinear Photonic Design** [[paper](https://doi.org/10.1109/asp-dac66049.2026.11420526)]
 - [2026] **Efficient fullwave-guided optical proximity correction** *AIP Advances* [[paper](https://doi.org/10.1063/5.0323336)]
 - [2026] **Differentiable Optical Proximity Correction for Metasurfaces Using a Pitch-Conditioned Neural Operator Surrogate** *2026 International Symposium of Electronics Design Automation (ISEDA)* [[paper](https://doi.org/10.1109/ISEDA70083.2026.11751435)]
+- [2026] **PrecisaRL: Precision-Aware Mixed-Precision Optimization for Inverse Lithography** *IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems* [[paper](https://doi.org/10.1109/tcad.2026.3761075)]
+- [2026] **Neural-Enhanced Mask-Wafer Co-Optimization of Curvilinear ILT for Circular E-beam Mask Writers** *IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems* [[paper](https://doi.org/10.1109/tcad.2026.3719169)]
 
 ##### 2025
 
@@ -1287,6 +1461,7 @@ Full paper list: [GitHub Pages site](https://tobias-weiss-ai-xr.github.io/lithog
 - [2025] **High-fidelity curvilinear SRAF method adopting distance-versus-angle-signature** [[paper](https://doi.org/10.1117/12.3092729)]
 - [2025] **MaskOpt: A Large-Scale Mask Optimization Dataset to Advance AI in Integrated Circuit Manufacturing** *arXiv (Cornell University)* [[paper](https://arxiv.org/abs/2512.20655)]
 - [2025] **An Optimal Alignment-Driven Iterative Closed-Loop Convergence Framework for High-Performance Ultra-Large Scale Layout Pattern Clustering** [[paper](https://arxiv.org/abs/2512.13133)]
+- [2025] **SwinTransILT: a physics-aware Swin Vision transformer for inverse lithographic mask optimization** *Journal of Micro/Nanopatterning Materials and Metrology* [[paper](https://doi.org/10.1117/1.jmm.24.4.044203)]
 - [2025] **Implicit Wafer Plane Inspection of Masks Using a Lithography Aware End-to-End Neural Network** *IEEE Photonics Technology Letters* [[paper](https://doi.org/10.1109/lpt.2025.3636474)]
 - [2025] **Physics-Constrained Adaptive Neural Networks Enable Real-Time Semiconductor Manufacturing Optimization with Minimal Training Data** [[paper](https://arxiv.org/abs/2511.12788)]
 - [2025] **Proximity lithography simulation: from shadow printing to holographic lithography** [[paper](https://doi.org/10.1117/12.3087237)]
@@ -1310,6 +1485,9 @@ Full paper list: [GitHub Pages site](https://tobias-weiss-ai-xr.github.io/lithog
 - [2025] **Intelligent Proximity Correction Enabled Large-Area Metasurfaces by KrF Photolithography** *IEEE Access* [[paper](https://doi.org/10.1109/access.2025.3631947)]
 - [2025] **UNeXt-ILT: fast and global context-aware inverse lithography solution** *Journal of Micro/Nanopatterning Materials and Metrology* [[paper](https://doi.org/10.1117/1.jmm.24.1.013201)]
 - [2025] **Federated Knowledge Distillation for Multi-Model Architectures Lithography Hotspot Detection** [[paper](https://arxiv.org/abs/2501.04066)]
+- [2025] **ML for Computational Lithography: Practical Recipes** *Asia and South Pacific Design Automation Conference (ASP-DAC)* [[paper](https://doi.org/10.1145/3658617.3703145)]
+- [2025] **LithoSim: A Large, Holistic Lithography Simulation Benchmark for AI-Driven Semiconductor Manufacturing** *neural information processing systems* [[paper](https://doi.org/10.52202/085713-5259)]
+- [2025] **基于模型的光学邻近效应修正应用技术（特邀）** *Acta Optica Sinica* [[paper](https://doi.org/10.3788/aos241775)]
 
 ##### 2024
 
@@ -1329,6 +1507,7 @@ Full paper list: [GitHub Pages site](https://tobias-weiss-ai-xr.github.io/lithog
 - [2024] **Machine Learning-Enhanced Model-Based Optical Proximity Correction by Using Convolutional Neural Network-Based Variable Threshold Method** *IEEE Access* [[paper](https://doi.org/10.1109/access.2024.3517875)]
 - [2024] **A self-training end-to-end mask optimization framework based on semantic segmentation network** *Integration* [[paper](https://doi.org/10.1016/j.vlsi.2024.102150)]
 - [2024] **SwinT-ILT: Swin Transformer embedding end-to-end mask optimization model** *Journal of Micro/Nanopatterning Materials and Metrology* [[paper](https://doi.org/10.1117/1.jmm.23.1.013201)]
+- [2024] **逆向光刻工艺进展** *Laser & Optoelectronics Progress* [[paper](https://doi.org/10.3788/lop241676)]
 
 ##### 2023
 
@@ -1358,36 +1537,56 @@ Full paper list: [GitHub Pages site](https://tobias-weiss-ai-xr.github.io/lithog
 - [2026] **Autonomous AI for Electronic Design Automation (AI-EDA): Reinforcement Learning Floorplanning, Graph Neural Routing, and Sub-2nm PPA Optimization** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.23416022)]
 - [2026] **Current status and challenges of bright field mask technology for high-NA lithography** *Photomask and next-generation lithography mask technology. Conference* [[paper](https://doi.org/10.1117/12.3118578)]
 - [2026] **Design of Heterogeneous Dual-Core (ACE/CDC) Analog Compute-in-Memory Systems Under Short Supply Chains in the Post-Globalization Era** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.21943616)]
+- [2026] **Advances and Challenges of GAA Structure Towards the 3 nm Era** *Lecture notes in electrical engineering* [[paper](https://doi.org/10.1007/978-981-95-9442-9_5)]
 - [2026] **p-Type 2D transistors from contact physics to complementary integration** *Nature Reviews Electrical Engineering* [[paper](https://doi.org/10.1038/s44287-026-00297-4)]
+- [2026] **Recent Trends in Semiconductor Manufacturing: Focus on 2nm and 3nm Chip Design** *International Journal on Advanced Electrical and Computer Engineering* [[paper](https://doi.org/10.65521/ijaece.v15i1.3138)]
+- [2026] **Advanced Modeling Line Edge Roughness and Line Width Roughness in Semiconductor Nanofabrication** *Ural Symposium on Biomedical Engineering, Radioelectronics and Information Technology (USBEREIT)* [[paper](https://doi.org/10.1109/usbereit70063.2026.11581127)]
 - [2026] **Laser absorption spectroscopy: a breakthrough in plasma etch endpoint detection for EUV and ALE patterning process** [[paper](https://doi.org/10.1117/12.3086739)]
 - [2026] **The Geopolitics of Semiconductor Supply Chains: Structural Constraints on India's Strategic Autonomy** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.18838557)]
 - [2026] **Perspective Chapter: A Synergistic Strategy for Sub-10 nm IC Manufacturing – From Post-CMP Cleaning with Biomimetic PVA Smart Brushes to Post-EUV Encapsulation with Advanced Polyimide** *IntechOpen eBooks* [[paper](https://doi.org/10.5772/intechopen.1013084)]
 - [2026] **Automatic stitching solution for multipatterning compliant routing metal layers beyond 2 nm** *Journal of Micro/Nanopatterning Materials and Metrology* [[paper](https://doi.org/10.1117/1.jmm.25.2.021002)]
 - [2026] **Application of Photolithography and Etching Processes in Digital Integrated Circuit Manufacturing** *Science and Technology of Engineering Chemistry and Environmental Protection* [[paper](https://doi.org/10.61173/55d1r117)]
 - [2026] **A Scale-Invariant Geometric Threshold for Photochemical Lithography: Deriving the Exact Stochastic Defect Limit via Spatial Propagation Dynamics** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.18817887)]
+- [2026] **The future of semiconductor manufacturing: EUV lithography** *K-State Research Exchange (Kansas State University)* [[paper](https://hdl.handle.net/2097/47295)]
 
 ##### 2025
 
 - [2025] **Process and materials compatibility considerations for introducing novel extreme ultraviolet resists in a fab: a guide for academia and entrepreneurs** *Journal of Micro/Nanopatterning Materials and Metrology* [[paper](https://doi.org/10.1117/1.jmm.24.4.040801)]
+- [2025] **Key Roles and Performance Optimization of Photoresist Materials in Semiconductor Manufacturing** *Journal of Technology Innovation and Engineering* [[paper](https://doi.org/10.63887/jtie.2025.1.8.4)]
+- [2025] **Current Status and Trends in EUV and NIL Lithography Process Development** *Science and Technology of Engineering Chemistry and Environmental Protection* [[paper](https://doi.org/10.61173/qqmb3j39)]
+- [2025] **Energy-efficient EUV lithography using PFAS-free, light-curable underlayers for advanced nodes** *International Conference on Extreme Ultraviolet Lithography* [[paper](https://doi.org/10.1117/12.3072177)]
 - [2025] **Patterning Fidelity Enhancement and Aberration Mitigation in EUV Lithography Through Source–Mask Optimization** *Micromachines* [[paper](https://doi.org/10.3390/mi16101166)]
+- [2025] **Design method for wafer alignment marks with low alignment position deviation under process-induced asymmetry** *Applied Optics* [[paper](https://doi.org/10.1364/ao.575552)]
 - [2025] **Physical Design Challenges and Solutions in Advanced Technology Nodes: A Comprehensive Analysis** *Journal of Computer Science and Technology Studies* [[paper](https://doi.org/10.32996/jcsts.2025.7.7.8)]
+- [2025] **Efficient defect repair methodology for N2 EUV masks by using a femto-pulse laser repair system** *Photomask and next-generation lithography mask technology. Conference* [[paper](https://doi.org/10.1117/12.3069289)]
+- [2025] **ZEAL – A Framework for Zero-Shot Enhanced Analysis and Learning for SEM Image Defect Correction in ICs** *Microscopy and Microanalysis* [[paper](https://doi.org/10.1093/mam/ozaf048.253)]
 - [2025] **Testing and fault tolerance techniques for carbon nanotube-based FPGAs** *Integration* [[paper](https://doi.org/10.1016/j.vlsi.2025.102444)]
 - [2025] **Rapid Probe Microscope (RPM) Technology Advances High-Speed AFM Systems for Next-Generation Semiconductor Metrology** [[paper](https://doi.org/10.1109/asmc64512.2025.11010280)]
+- [2025] **True metrology with reduced resist shrinkage effect for process window optimization and EUV stochastic effects analysis** *Metrology, Inspection, and Process Control XXXVI* [[paper](https://doi.org/10.1117/12.3050618)]
 - [2025] **Semiconductor technology roadmaps and lithography implications** [[paper](https://doi.org/10.1117/12.3052298)]
 - [2025] **Moore’s law meets high-NA EUV: random via patterning for next-generation nodes** [[paper](https://doi.org/10.1117/12.3050453)]
 - [2025] **Metal oxide resist formulation and process advancements towards high-NA EUV lithography** [[paper](https://doi.org/10.1117/12.3051549)]
+- [2025] **Advanced Process for Designing System on Chips** *Springer eBooks* [[paper](https://doi.org/10.1007/978-3-031-85044-8_1)]
+- [2025] **Optimizing Extreme Ultraviolet Lithography Process Metrics and Aberrations in the Cut Layer Through Source Mask Co-Optimization(SMO)** *China Semiconductor Technology International Conference (CSTIC)* [[paper](https://doi.org/10.1109/cstic64481.2025.11017836)]
 - [2025] **A critical review on improving and moving beyond the 2 nm horizon: Future directions and impacts in next-generation integrated circuit technologies** *Materials Science in Semiconductor Processing* [[paper](https://doi.org/10.1016/j.mssp.2025.109376)]
 - [2025] **NTD CARs purity developments toward single-print capability in EUV scanners** [[paper](https://doi.org/10.1117/12.3050934)]
+- [2025] **Performance Comparison of 4T SRAM Cell Using Different Techniques at 32nm and 22nm Nodes for Portable Electronic Devices** *Lecture notes of the Institute for Computer Sciences, Social Informatics and Telecommunications Engineering* [[paper](https://doi.org/10.1007/978-3-031-77081-4_25)]
+- [2025] **Innovative optical crosslinking process on PFAS-free underlayers for enhanced sustainability in EUV lithography** *Advances in Patterning Materials and Processes* [[paper](https://doi.org/10.1117/12.3051231)]
+- [2025] **EUV resist modeling (PROLITH) for defect printability and stochastic behavior evaluation of 1Xnm DRAM technology node production** *DTCO and Computational Patterning* [[paper](https://doi.org/10.1117/12.3051235)]
 - [2025] **The Next Wave of Moore’s Law** *Synthesis lectures on engineering, science, and technology* [[paper](https://doi.org/10.1007/978-3-031-88435-1_1)]
 
 ##### 2024
 
 - [2024] **Next step in Moore’s law: high NA EUV system overview and first imaging and overlay performance** *Journal of Micro/Nanopatterning Materials and Metrology* [[paper](https://doi.org/10.1117/1.jmm.24.1.011009)]
 - [2024] **Semiconductor Industry Outlook and New Technology Frontiers** [[paper](https://doi.org/10.1109/iedm50854.2024.10873484)]
+- [2024] **(Keynote) Atomic Layer Processing in Semiconductor Research and Development** *ECS Meeting Abstracts* [[paper](https://doi.org/10.1149/ma2024-02302213mtgabs)]
+- [2024] **Equipment and manufacturability issues in chemical vapor deposition processes** *Elsevier eBooks* [[paper](https://doi.org/10.1016/b978-0-443-13523-1.00006-5)]
+- [2024] **Improving etchability of challenging materials through the ion implantation process** *International Conference on Extreme Ultraviolet Lithography* [[paper](https://doi.org/10.1117/12.3034605)]
 - [2024] **(Invited) Advanced Compute Scaling: A New Era of Exciting, Sustainability-Aware Innovations with Nanosheet-Based Devices, Increased Interdisciplinary Synergies, and (R)Evolution Towards Higher Versatility** *ECS Meeting Abstracts* [[paper](https://doi.org/10.1149/ma2024-01211290mtgabs)]
 - [2024] **Sustainable semiconductor manufacturing with a focus on lithography** [[paper](https://dx.doi.org/10.1117/12.3013557)]
 - [2024] **Towards improved semiconductor defect inspection for high-NA EUVL based on SEMI-SuperYOLO-NAS** [[paper](https://doi.org/10.1117/12.3010940)]
 - [2024] **EUV reflectometry and scatterometry for thin layer and periodic structure characterization** [[paper](https://doi.org/10.1117/12.3010875)]
+- [2024] **Exploring the potential of EB lithography in EUV photomask manufacturing** *SPIE Optical and EUV Nanolithography* [[paper](https://dx.doi.org/10.1117/12.3013224)]
 - [2024] **Machine Learning Techniques for VLSI Circuit Design: A Review** *Lecture notes in networks and systems* [[paper](https://doi.org/10.1007/978-3-031-64847-2_17)]
 
 ##### 2023
@@ -1406,6 +1605,7 @@ Full paper list: [GitHub Pages site](https://tobias-weiss-ai-xr.github.io/lithog
 - [2026] **Multiphase flow challenges in immersion lithography** *Physics of Fluids* [[paper](https://doi.org/10.1063/5.0345090)]
 - [2026] **Polarization ray tracing simulation framework for nanoscale high-precision wafer inspection objective systems** [[paper](https://doi.org/10.1117/12.3116304)]
 - [2026] **AI-based enhanced detection algorithm for optical inspection of critical defects on 2nm and 1.4nm technology nodes** [[paper](https://doi.org/10.1117/12.3090867)]
+- [2026] **Characterization and mitigation of wafer bonding-induced distortions to enable the post-bonding lithography requirements of advanced nodes** *Metrology, Inspection, and Process Control XXXVI* [[paper](https://doi.org/10.1117/12.3088567)]
 
 [⬆ Back to top](#paper-list)
 
@@ -1441,12 +1641,29 @@ Full paper list: [GitHub Pages site](https://tobias-weiss-ai-xr.github.io/lithog
 
 [⬆ Back to top](#paper-list)
 
+#### Nanoimprint Lithography
+
+##### 2026
+
+- [2026] **Modeling overlay–induced fading in imaging simulation for robust process control** *SPIE Optical and EUV Nanolithography* [[paper](https://doi.org/10.1117/12.3090579)]
+
+##### 2025
+
+- [2025] **Guidelines and Logistics for Manufacturing RISC-V Vanilla Silicon Chips Using SkyWater 130nm OpenPDK** *IEEE Region 10 Conference (TENCON)* [[paper](https://doi.org/10.1109/tencon66050.2025.11375089)]
+
+##### 2024
+
+- [2024] **A study of aerial image NILS and exposure energy as improvement factors for LER** *International Workshop on Advanced Patterning Solutions (IWAPS)* [[paper](https://doi.org/10.1117/12.3052903)]
+
+[⬆ Back to top](#paper-list)
+
 #### China-Specific
 
 ##### 2026
 
 - [2026] **Anàlisi del rendiment de la capa física en sistemes 6G sota limitacions de hardware no ideal** *RECERCAT (Consorci de Serveis Universitaris de Catalunya)* [[paper](https://hdl.handle.net/2117/481977)]
 - [2026] **Sovereignty Technological from the Scarcity: Optimization of Mature Nodes (28nm) and Prediction of Collapse Systemic in Companies of the BMV by Theory Γ (GAMA) and Public Data Open** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.19557513)]
+- [2026] **Research on Rapid Cooling Technology and Efficiency Improvement of High-Temperature Furnace Tubes in Semiconductor Manufacturing** *Instrumentation and Equipments* [[paper](https://doi.org/10.12677/iae.2026.143051)]
 
 ##### 2025
 
@@ -1455,6 +1672,7 @@ Full paper list: [GitHub Pages site](https://tobias-weiss-ai-xr.github.io/lithog
 
 ##### 2024
 
+- [2024] **China's Semiconductor Problem** *Wiley eBooks* [[paper](https://doi.org/10.1002/9781119766193.ch8)]
 - [2024] **Recent Advances in Semiconductor Materials and Devices** *physica status solidi (RRL) - Rapid Research Letters* [[paper](https://doi.org/10.1002/pssr.202400198)]
 
 [⬆ Back to top](#paper-list)
@@ -1463,6 +1681,8 @@ Full paper list: [GitHub Pages site](https://tobias-weiss-ai-xr.github.io/lithog
 
 ##### 2026
 
+- [2026] **Beyond Transistor Scaling: Is System-Level Scaling the Next Semiconductor Paradigm?** *Exploring Science Academic Conference Series* [[paper](https://doi.org/10.70267/ic-ccet.2026.25.129135)]
+- [2026] **Chiplets in Perspective: A Comprehensive Review of Emerging Trends, Challenges, and Innovations in Modular Semiconductor Design** *ARID ZONE JOURNAL OF ENGINEERING TECHNOLOGY AND ENVIRONMENT* [[paper](https://azojete.com.ng/index.php/azojete/article/view/1448)]
 - [2026] **Why Is IC Manufacturing so Difficult?** *CRC Press eBooks* [[paper](https://doi.org/10.1201/9781003767091-3)]
 - [2026] **Physics-informed simulation and attention-augmented deep learning for nanoscale defect detection in patterned wafer optical inspection** *Journal of Intelligent Manufacturing* [[paper](https://doi.org/10.1007/s10845-026-03007-x)]
 - [2026] **A Comprehensive Review of Statistical Process Control in Semiconductor Manufacturing: From Classical Control Charts to AI-Enhanced Fab Monitoring** *Applied System Innovation* [[paper](https://doi.org/10.3390/asi9110240)]
@@ -1489,10 +1709,15 @@ Full paper list: [GitHub Pages site](https://tobias-weiss-ai-xr.github.io/lithog
 - [2026] **A Perspective on Workforce Development in CMP: Analysis of the Current Challenges and the Path Forward** *ECS Meeting Abstracts* [[paper](https://doi.org/10.1149/ma2026-01211213mtgabs)]
 - [2026] **Polyvinylpyrrolidone‐Based Chemo‐Mechanical Synergy Strategy Achieves Atomic‐Scale Synchronous Removal of Co/Ti Interconnection Heterostructures** *Advanced Functional Materials* [[paper](https://doi.org/10.1002/adfm.77306)]
 - [2026] **Wafer-Scale MOCVD Integration of 2D Materials for CMOS Applications and Beyond** *ECS Meeting Abstracts* [[paper](https://doi.org/10.1149/ma2026-01171149mtgabs)]
+- [2026] **STAMP: Semiconductor Tool-chain Attestation through Wafer-Level Machine Learning-based Process Monitoring** *ACM/IEEE Design Automation Conference (DAC)* [[paper](https://doi.org/10.1145/3770743.3804428)]
+- [2026] **Advanced Transmission Electron Microscopy (TEM) Analysis for Semiconductors** *Microscopy and Microanalysis* [[paper](https://doi.org/10.1093/mam/ozag053.539)]
+- [2026] **CPW-SMO: Generating Mask Sets and Common Source for Maximum Common Process Window** *ACM/IEEE Design Automation Conference (DAC)* [[paper](https://doi.org/10.1145/3770743.3804123)]
 - [2026] **Weaving Intelligence: Thermally Drawn Multimaterial Fibers Toward AI‐Enabled Smart Textiles** *Advanced Materials* [[paper](https://doi.org/10.1002/adma.73574)]
 - [2026] **Semiconductors and Artificial Intelligence: An Analysis of Global Power, Security, and Strategic Competition** *Iconic Research and Engineering Journals* [[paper](https://doi.org/10.64388/irev9i12-1718859)]
 - [2026] **Scalable Quantum Current Source on Commercial CMOS Process Technology** *Nano Letters* [[paper](https://arxiv.org/abs/2506.15956)]
 - [2026] **Conductive TiO₂ ceramic end-effectors for mitigating particle contamination in PECVD wafer handling** *Materials Today Communications* [[paper](https://doi.org/10.1016/j.mtcomm.2026.115621)]
+- [2026] **Applications of Artificial Intelligence in Semiconductor Defect Detection and Process Control: Methods, Progress, and Prospects** *Lecture notes in electrical engineering* [[paper](https://doi.org/10.1007/978-981-95-9207-4_32)]
+- [2026] **AI-Driven Data Engineering and Predictive Analytics Framework for Semiconductor Supply Chain Optimization and Digital Infrastructure Modernization** *International Conference on Intelligent Technologies (CONIT)* [[paper](https://doi.org/10.1109/conit69683.2026.11620653)]
 - [2026] **Stepwise and selective missing-value imputation for machine learning-based process monitoring and diagnosis of high-speed DRAM peripheral devices** *Materials Today Electronics* [[paper](https://doi.org/10.1016/j.mtelec.2026.100223)]
 - [2026] **Graph Attention-Based Virtual Metrology for Film Deposition Processes in Semiconductor Manufacturing** *arXiv (Cornell University)* [[paper](https://arxiv.org/abs/2606.00923)]
 - [2026] **A Scalable 256-Antenna Distributed MIMO Testbed with Real-Time Fully Digital Beamforming** [[paper](https://arxiv.org/abs/2605.02388)]
@@ -1508,6 +1733,7 @@ Full paper list: [GitHub Pages site](https://tobias-weiss-ai-xr.github.io/lithog
 - [2026] **High-Precision Localization Algorithm for Target Symmetry Center in Image-Based Overlay Metrology** *Micromachines* [[paper](https://doi.org/10.3390/mi17050626)]
 - [2026] **Advanced Verification Methodologies for Multi-Die Integrated Systems** *Computer Fraud & Security* [[paper](https://doi.org/10.52710/cfs.1075)]
 - [2026] **An Introduction to the Universal Chiplet Interconnect Express® (UCIe®)** *ACM Computing Surveys* [[paper](https://doi.org/10.1145/3819235)]
+- [2026] **Research on the Application of Visual Anomaly Detection Technology in Semiconductor Wafer Inspection** *International Conference on Computer, Control and Robotics (ICCCR)* [[paper](https://doi.org/10.1109/icccr69988.2026.11642647)]
 - [2026] **Airborne molecular contaminants sensors for high-yield and high-quality semiconductor manufacturing** *Micro and Nano Systems Letters* [[paper](https://doi.org/10.1186/s40486-026-00257-5)]
 - [2026] **Integration and process strategies for post-bond lithographic overlay control for advanced node** [[paper](https://doi.org/10.1117/12.3091227)]
 - [2026] **Pushing the frontiers of design-technology co-optimization in the AI era** [[paper](https://doi.org/10.1117/12.3094228)]
@@ -1526,6 +1752,7 @@ Full paper list: [GitHub Pages site](https://tobias-weiss-ai-xr.github.io/lithog
 - [2026] **Low-Power FinFET 7nm VLSI Design for High-Speed SerDes Applications with PVT Variability Analysis and SRAM Static Noise Margin Optimisation** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.19703422)]
 - [2026] **Simulation-driven lithography innovation: honoring the legacy of Prof. Andrew R. Neureuther** [[paper](https://doi.org/10.1117/12.3098175)]
 - [2026] **Characterization of Patterned Self-Assembled Electrets for Vibrational Energy Harvesters** *IEEE Transactions on Dielectrics and Electrical Insulation* [[paper](https://doi.org/10.1109/tdei.2026.3681253)]
+- [2026] **Layout-based CMP modeling for surface topography prediction at advanced node technologies** *Metrology, Inspection, and Process Control XXXVI* [[paper](https://doi.org/10.1117/12.3089467)]
 - [2026] **Optimizing Greenhouse Gas Emission Quantification and Assessing Mitigation Effectiveness in Semiconductor Manufacturing** *Environmental Science & Technology* [[paper](https://doi.org/10.1021/acs.est.5c18597)]
 - [2026] **Atomic layer processing for Ångström-scale precision in 3D-integrated semiconductor manufacturing** *International Journal of Extreme Manufacturing* [[paper](https://doi.org/10.1088/2631-7990/ae536b)]
 - [2026] **Reliability Risks of Advanced Processing Nodes From Plasma Processing-Induced Charging Damage (PID)** *IEEE Transactions on Electron Devices* [[paper](https://doi.org/10.1109/ted.2026.3669880)]
@@ -1536,34 +1763,74 @@ Full paper list: [GitHub Pages site](https://tobias-weiss-ai-xr.github.io/lithog
 - [2026] **Key technologies of a FOUP-integrated spectral confocal module for wafer warpage measurement** *Optics and Lasers in Engineering* [[paper](https://doi.org/10.1016/j.optlaseng.2026.109733)]
 - [2026] **Comparative Analysis of Fully Convolutional Networks (FCN), SegNet, and U-Net for Semantic Segmentation of Synthetic Wafer Map Defect Patterns** *Asian Journal of Advanced Research and Reports* [[paper](https://doi.org/10.9734/ajarr/2026/v20i31302)]
 - [2026] **All-digital cost-efficient CMOS pulse-expanded temperature sensor with digital set-point programming** *Review of Scientific Instruments* [[paper](https://doi.org/10.1063/5.0311311)]
+- [2026] **AI-Driven Timing Closure Optimisation for Advanced Semiconductor Designs** *International Journal of Multidisciplinary Sciences and Technology* [[paper](https://doi.org/10.64137/31079911/ijmst-v2i1p107)]
+- [2026] **Comparative Cradle-to-Gate Life Cycle Assessment of Planar and Vertical HZO-Based Ferroelectric Memories (FeRAM) on 22 nm FDSOI Node** [[paper](https://doi.org/10.3390/engproc2026127015)]
 - [2026] **Carrier lifetime measurements** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.18802004)]
 - [2026] **Carrier lifetime measurement** *Figshare* [[paper](https://doi.org/10.6084/m9.figshare.31430503)]
+- [2026] **Integrating Real-Time KPI Dashboards with Monte Carlo Simulation for Optimizing Semiconductor Manufacturing Processes** *Journal of Intelligence and Engineering Technology* [[paper](https://doi.org/10.70393/6a696574.333837)]
+- [2026] **Transformer Networks Enable Nanoscale Defect Detection at Advanced Semiconductor Nodes** *Frontiers in Business and Finance* [[paper](https://doi.org/10.71465/fbf697)]
+- [2026] **Research on Advanced Photolithography Technology in Semiconductor Processes** *Advances in engineering research/Advances in Engineering Research* [[paper](https://doi.org/10.2991/978-94-6463-986-5_19)]
+- [2026] **A Two-Stage Multi-Task Learning-Based Algorithm for Photo Lithography Quality Root Cause Analysis** *IEEE Applied Sensing Conference (APSCON)* [[paper](https://doi.org/10.1109/apscon68325.2026.11496888)]
 - [2026] **X-ray metrology for advanced semiconductor manufacturing of next-generation logic devices** *Journal of Micro/Nanopatterning Materials and Metrology* [[paper](https://doi.org/10.1117/1.jmm.25.1.010901)]
 - [2026] **Quality Engineering in Semiconductor Manufacturing** [[paper](https://doi.org/10.1007/978-3-032-23190-1_8)]
+- [2026] **Heterogeneous Graph Learning for Quality Prediction in Multistage Semiconductor Manufacturing Processes** *IEEE Transactions on Semiconductor Manufacturing* [[paper](https://doi.org/10.1109/tsm.2026.3755106)]
+- [2026] **Beyond Industry 4.0: Physics-Informed Autonomous Semiconductor Manufacturing and the Emergence of AI-Native Semiconductor Enterprises** *SSRN Electronic Journal* [[paper](https://doi.org/10.2139/ssrn.6968960)]
+- [2026] **Analytical Redundancy for False Alarm Suppression in Edge-based Semiconductor Process Control** *SSRN Electronic Journal* [[paper](https://doi.org/10.2139/ssrn.7211483)]
+- [2026] **A Comparative Study of Attention-Based Transformer and Deep CNN Architectures for Lithography Hotspot Detection in Advanced Process Nodes** *IEEE Access* [[paper](https://doi.org/10.1109/access.2026.3700846)]
+- [2026] **Bio-Semiconductor Technologies: From Memristors to Neuromorphic sensing Networks** *Infoscience (Ecole Polytechnique Fédérale de Lausanne)* [[paper](https://infoscience.epfl.ch/handle/20.500.14299/261325)]
+- [2026] **India's Semiconductor Strategy: A Quantitative Assessment of Fab Economics, Infrastructure Constraints, and the Global Supply Chain Window** *SSRN Electronic Journal* [[paper](https://doi.org/10.2139/ssrn.7688084)]
+- [2026] **3C Governance Framework (v1.1–r1): Reflexive Mapping of the Semiconductor WetChemical Industry** *SSRN Electronic Journal* [[paper](https://doi.org/10.2139/ssrn.5812802)]
+- [2026] **Architecture is Capital Allocation Why Semiconductor Investment Decisions Begin before the Capital Meeting** *SSRN Electronic Journal* [[paper](https://doi.org/10.2139/ssrn.7369978)]
+- [2026] **Virtual Fabrication for Semiconductor Sensor Development: Process Modeling and Design Optimization** *Journal of Sensor Science and Technology* [[paper](https://doi.org/10.46670/jsst.2026.35.1.53)]
+- [2026] **Azimuth-guided image fusion method for sub-λ/18 defect inspection using a laser scattering darkfield imaging system** *Optics Express* [[paper](https://doi.org/10.1364/oe.581938)]
 
 ##### 2025
 
 - [2025] **Deep learning-enabled fault diagnosis with vision transformers and domain-informed data augmentation for advanced quality control in semiconductor manufacturing** *Applied Soft Computing* [[paper](https://doi.org/10.1016/j.asoc.2025.114480)]
 - [2025] **Reviews of the Static, Adoptive, and Dynamic Sampling in Wafer Manufacturing** *Applied System Innovation* [[paper](https://doi.org/10.3390/asi9010001)]
+- [2025] **Comprehensive Modeling of Line Edge Roughness and Line Width Roughness in Semiconductor Nanofabrication** *Russian Microelectronics* [[paper](https://doi.org/10.1134/s1063739725602036)]
+- [2025] **Novel Design of Low-power Double Node Upset Tolerant Latch Cell** *Sensors and Materials* [[paper](https://doi.org/10.18494/sam5783)]
+- [2025] **Research on Fast Impedance Matching Networks for RF Plasma Based on Back-to-Back SiC MOSFETs** *International Conference on Electrical Engineering and Control Science (IC2ECS)* [[paper](https://doi.org/10.1109/ic2ecs68700.2025.11361731)]
+- [2025] **An open KLayout-Python-based framework for automated AIM overlay mark generation** *International Workshop on Advanced Patterning Solutions (IWAPS)* [[paper](https://doi.org/10.1117/12.3093055)]
 - [2025] **Review of Applications of Experimental Designs in Wafer Manufacturing** *Applied System Innovation* [[paper](https://doi.org/10.3390/asi8060183)]
 - [2025] **Recent advances in computational lithography technology** *Moore and More* [[paper](https://doi.org/10.1007/s44275-025-00032-5)]
+- [2025] **A hybrid kernel-CNN approach for SEM-contour-based etch bias modeling in advanced semiconductor nodes** *International Conference on Optical Communication and Optoelectronic Technology (OCOT)* [[paper](https://doi.org/10.1117/12.3078238)]
+- [2025] **Analysis of Error Root Cause Identification Algorithms** *International Conference on Data Science and Intelligent Systems (DSIS)* [[paper](https://doi.org/10.1109/dsis67228.2025.11390655)]
+- [2025] **Analyzing the Impact of Inclined Airflow Within the EFEM on the Lateral Flow Around the FOUP Using Flow Visualization Techniques** *IEEE Transactions on Semiconductor Manufacturing* [[paper](https://doi.org/10.1109/tsm.2025.3636948)]
+- [2025] **ANALYSIS OF MODERN METHODS FOR PRODUCING INTEGRATED CIRCUITS FOR CREATION OF A CRYPTOCONTROLLER IN THE REPUBLIC OF KAZAKHSTAN** *Bulletin of Shakarim University. Technical Sciences* [[paper](https://doi.org/10.53360/2788-7995-2025-3(19)-4)]
 - [2025] **Review of Applications of Regression and Predictive Modeling in Wafer Manufacturing** *Electronics* [[paper](https://doi.org/10.3390/electronics14204083)]
 - [2025] **Non-destructive lateral cavity etch measurements of 8-superlattice layer nanowire test structures using optical Mueller matrix spectroscopic ellipsometry, x-ray diffraction, and x-ray fluorescence** *Journal of Applied Physics* [[paper](https://doi.org/10.1063/5.0285160)]
 - [2025] **A Robust Proactive Communication Strategy for Distributed Active Noise Control Systems** [[paper](https://arxiv.org/abs/2510.00934)]
+- [2025] **Manufacturing Process Root Cause Analysis With Graph Neural Networks** *IEEE International Conference on Device Technologies for Diversified Applications (DTDA)* [[paper](https://doi.org/10.1109/dtda64656.2025.11623111)]
+- [2025] **Modeling Semiconductor Wafer Fabrication Water Quality and Quantity to Inform Treatment Approach Development** *Proceedings of the Water Environment Federation* [[paper](https://doi.org/10.2175/193864718825159952)]
+- [2025] **Scanning Probe Microscopy based Subsurface Nano-Imaging for Non-destructive Semiconductor Metrological Applications:An Experimental Approach** *TU/e Research Portal* [[paper](https://research.tue.nl/en/publications/7d38c761-ace1-4e1d-ac72-5e5501a19d90)]
 - [2025] **Transfer Learning for Minimum Operating Voltage Prediction in Advanced Technology Nodes: Leveraging Legacy Data and Silicon Odometer Sensing** [[paper](https://doi.org/10.1109/itc58126.2025.00042)]
 - [2025] **Advancing IC Substrate Manufacturing: Overcoming Challenges and Exploring Opportunities with 10μm Line/Space Technology** [[paper](https://doi.org/10.23919/empc63132.2025.11222491)]
 - [2025] **THE ROLE OF AI IN SEMICONDUCTOR MANUFACTURING: ENHANCING YIELD, QUALITY CONTROL, AND PROCESS AUTOMATION** *EPRA International Journal of Multidisciplinary Research (IJMR)* [[paper](https://doi.org/10.36713/epra23995)]
+- [2025] **Advancements in Sensor Technologies for Semiconductor Robotics** *International Journal of Research Publication and Reviews* [[paper](https://doi.org/10.55248/gengpi.6.0925.35119)]
+- [2025] **Oxide Redeposition Mechanism on Silicon Nitride Layers during Si 3 N 4 /SiO 2 Stack Structures Selective Etching Process in 3D DRAM Manufacture** *International Conference on Advanced Semiconductor Devices and Integration Technology (ASDIT)* [[paper](https://doi.org/10.1109/asdit66826.2025.11290764)]
+- [2025] **Atomic-Level Monte Carlo Modeling of SiN Deposition by PECVD** *International Conference on Simulation of Semiconductor Processes and Devices* [[paper](https://doi.org/10.1109/sispad66650.2025.11186393)]
 - [2025] **Inorganic acid and ammonia emission factors in semiconductor processes** *The Science of The Total Environment* [[paper](https://doi.org/10.1016/j.scitotenv.2025.180339)]
 - [2025] **Silicon Whisperers: Improving Test Quality and Cost in the Age of Generative AI** [[paper](https://doi.org/10.1109/coins65080.2025.11125741)]
 - [2025] **Over-the-Top Resource Broker System for Split Computing: An Approach to Distribute Cloud Computing Infrastructure** [[paper](https://arxiv.org/abs/2508.07744)]
+- [2025] **Augmented physics-based virtual metrology for chemical–mechanical planarization in semiconductor manufacturing** *Manufacturing Letters* [[paper](https://doi.org/10.1016/j.mfglet.2025.06.173)]
+- [2025] **Joint Optimization of Sequential Elements and Metal Layer Usage for Advanced Semiconductor Physical Design Using Artificial Intelligence and Machine Learning** *Journal of Computer Science and Technology Studies* [[paper](https://al-kindipublisher.com/index.php/jcsts/article/view/10756)]
 - [2025] **Tool-to-Tool Matching Analysis Based Difference Score Computation Methods for Semiconductor Manufacturing** [[paper](https://arxiv.org/abs/2507.10564)]
 - [2025] **Machine learning-enabled river water quality monitoring using lithography-free 3D-printed sensors** [[paper](https://arxiv.org/abs/2507.14152)]
+- [2025] **Machine Learning-Driven Process Optimization in Semiconductor Manufacturing: A New Framework for Yield Enhancement and Defect Reduction** *International Journal of Research Publication and Reviews* [[paper](https://doi.org/10.55248/gengpi.6.0725.2579)]
+- [2025] **AI-Driven Engineering Productivity in the Semiconductor Industry: A Technological Paradigm Shift** *Journal of Computer Science and Technology Studies* [[paper](https://al-kindipublisher.com/index.php/jcsts/article/view/10317)]
+- [2025] **KMKFC-3σ: A Potential Clustering Algorithm for Addressable WAT Data Analysis** *International Symposium on Semiconductor and Electronic Technology (ISSET)* [[paper](https://doi.org/10.1109/isset66828.2025.11184964)]
 - [2025] **Design and Implementation of a RISC-V SoC with Custom DSP Accelerators for Edge Computing** [[paper](https://arxiv.org/abs/2506.06693)]
+- [2025] **Intelligent Logistics in Semiconductor Manufacturing: AGV Path Planning Driven by 3D Spatiotemporal A* Algorithm** *European Control Conference (ECC)* [[paper](https://doi.org/10.23919/ecc65951.2025.11186935)]
+- [2025] **NAND Flash Memory Scaling and Process Technology Modeling** *ACM Great Lakes Symposium on VLSI (GLSVLSI)* [[paper](https://doi.org/10.1145/3716368.3735253)]
+- [2025] **Low-Power Design for Test Techniques in Sub-7nm Technologies** *Journal of Computer Science and Technology Studies* [[paper](https://al-kindipublisher.com/index.php/jcsts/article/view/9916)]
 - [2025] **Critical in-line OCD metrology for CFET manufacturing** [[paper](https://doi.org/10.1117/12.3051718)]
 - [2025] **Study on polishing mechanisms of BEOL metal interconnects based on chemical and mechanical synergy** *Microsystems & Nanoengineering* [[paper](https://doi.org/10.1038/s41378-025-00883-w)]
 - [2025] **Manufacturing and Reliability of Low Parasitic Capacitance Flip Chip SiC Power Module** [[paper](https://doi.org/10.1109/ecce-asia63110.2025.11112121)]
 - [2025] **Design and Development of a Robust Tolerance Optimisation Framework for Automated Optical Inspection in Semiconductor Manufacturing** [[paper](https://arxiv.org/abs/2505.03576)]
 - [2025] **Distributed Expectation Propagation for Multi-Object Tracking over Sensor Networks** [[paper](https://arxiv.org/abs/2505.18795)]
+- [2025] **Innovations in advanced materials science for nano-scale semiconductor manufacturing and integration** [[paper](https://doi.org/10.70593/978-93-49910-47-8_4)]
+- [2025] **FinFET Technology: A Comprehensive Review of Architecture, Fabrication, and Scaling Challenges** *TechRxiv* [[paper](https://doi.org/10.36227/techrxiv.174702022.23372174/v1)]
 - [2025] **Guided random synthetic layout generation and machine-learning based defect prediction for leading edge technology node development** [[paper](https://doi.org/10.1117/12.3051134)]
 - [2025] **Enhancing Metrology to E-test Correlation Model Accuracy through Process Expertise Integration** [[paper](https://doi.org/10.1109/vts65138.2025.11022777)]
 - [2025] **Frequency-Decoupled Dual-Stage Inverse Lithography Optimization via Hierarchical Sampling and Morphological Enhancement** *Micromachines* [[paper](https://doi.org/10.3390/mi16050515)]
@@ -1572,34 +1839,56 @@ Full paper list: [GitHub Pages site](https://tobias-weiss-ai-xr.github.io/lithog
 - [2025] **Vario: enhance pattern diversity with diffusion model** [[paper](https://doi.org/10.1117/12.3049792)]
 - [2025] **An integration engineering approach to material design and development** [[paper](https://doi.org/10.1117/12.3051902)]
 - [2025] **A High-Resolution Transmission Line Model with De-embedding Structure for Ultralow Contact Resistivity Extraction** [[paper](https://arxiv.org/abs/2504.20439)]
+- [2025] **Leveraging AI for Optimal Design Margins in Modern Semiconductor Design** *International Journal on Science and Technology* [[paper](https://doi.org/10.71097/ijsat.v16.i2.3134)]
+- [2025] **The revolutionary impact of cobalt gates in advanced semiconductor technology** *World Journal of Advanced Research and Reviews* [[paper](https://doi.org/10.30574/wjarr.2025.26.1.1176)]
+- [2025] **Imagining the future of technology development in sub-nm process nodes with special focus on the role of the human engineer** *DTCO and Computational Patterning* [[paper](https://doi.org/10.1117/12.3056889)]
 - [2025] **Investigation of Source/Drain Height Variation and Its Impacts on FinFET and GAA Nanosheet FET** *Electronics* [[paper](https://doi.org/10.3390/electronics14061091)]
 - [2025] **3D ICs: The Near Future of Integrated Circuits** *International Journal of Advanced Research in Science Communication and Technology* [[paper](https://doi.org/10.48175/ijarsct-24439)]
+- [2025] **Optimizing Base Layer Design Rule Checks in Chip Physical Design** *International Journal of Advanced Research in Science Communication and Technology* [[paper](https://doi.org/10.48175/ijarsct-24648)]
+- [2025] **High-Resolution X-Ray Imaging of Controlled Microcrack Steering in BEoL Stacks (Invited)** *IEEE International Reliability Physics Symposium proceedings* [[paper](https://doi.org/10.1109/irps48204.2025.10983863)]
 - [2025] **Review of Evolution and Rising Significance of Wafer-Level Electroplating Equipment in Semiconductor Manufacturing** *Electronics* [[paper](https://doi.org/10.3390/electronics14050894)]
+- [2025] **High efficiency automation mask CD measurement flow** *DTCO and Computational Patterning* [[paper](https://doi.org/10.1117/12.3050670)]
 - [2025] **Etching Technologies in Semiconductor Manufacturing: A Short Review** *Advances in Science, Technology & Innovation/Advances in science, technology & innovation* [[paper](https://doi.org/10.1007/978-3-031-73816-6_36)]
 - [2025] **Sonocrystallization: Advancing CMP slurry technology for next-generation semiconductor manufacturing** *World Journal of Advanced Engineering Technology and Sciences* [[paper](https://doi.org/10.30574/wjaets.2025.15.1.0308)]
 - [2025] **A fault tolerant CSA in QCA technology for IoT devices** *Scientific Reports* [[paper](https://doi.org/10.1038/s41598-025-85933-z)]
+- [2025] **Digital twin applications in printed electronics and semiconductor manufacturing** *Digital Repository Service (Northeastern University)* [[paper](https://doi.org/10.17760/d20741534)]
+- [2025] **New Challenges for the Semiconductor Ecosystem** *IEEE Electron Devices Reviews* [[paper](https://doi.org/10.1109/edr.2025.3638339)]
+- [2025] **IMPORTANCE OF DEVELOPING ALTERNATE SUPPLIER AND QUALIFICATION STAGES IN SEMICONDUCTOR INDUSTRY** *INTERNATIONAL JOURNAL OF MANAGEMENT* [[paper](https://doi.org/10.34218/ijm_16_01_003)]
+- [2025] **Project Silicon Genesis: The Complete Story. From Quantum Mechanics to Modern Semiconductor Supremacy** *SSRN Electronic Journal* [[paper](https://doi.org/10.2139/ssrn.5729642)]
+- [2025] **Back side power delivery: Revolutionizing chip design** *International Journal of Science and Research Archive* [[paper](https://doi.org/10.30574/ijsra.2025.14.1.0113)]
 
 ##### 2024
 
 - [2024] **A mini review on contamination control in ultrapure liquids for semiconductor manufacturing – From the perspective of liquid-solid interfaces** *Flow Measurement and Instrumentation* [[paper](https://doi.org/10.1016/j.flowmeasinst.2024.102791)]
 - [2024] **Investigation of mask thickness effects and their significance for the 28nm node and beyond** [[paper](https://doi.org/10.1117/12.3053135)]
 - [2024] **Source-mask co-optimization study for 7 nm metal layer patterns with 80 nm minimum pitch** [[paper](https://doi.org/10.1117/12.3052968)]
+- [2024] **Implementation of a versatile and efficient monitoring system in semiconductor high-volume manufacturing** *International Workshop on Advanced Patterning Solutions (IWAPS)* [[paper](https://doi.org/10.1117/12.3052961)]
+- [2024] **AI/ML Deployment at the Edge for Run-by-Run and Real-Time Analysis** *IEEE International Symposium on Semiconductor Manufacturing conference proceedings* [[paper](https://doi.org/10.1109/issm64832.2024.10875005)]
+- [2024] **AI-Driven DRC Routing Convergence in IC Design : A Paradigm Shift in Semiconductor Development** *International Journal of Scientific Research in Computer Science Engineering and Information Technology* [[paper](https://dx.doi.org/10.32628/cseit241051064)]
+- [2024] **Translating e-beam lithography performance to optical specifications** *SPIE Photomask Technology Conference* [[paper](https://doi.org/10.1117/12.3034686)]
+- [2024] **High-precision GaN surface defect detection based on quadriwave lateral shearing interferometry** *International Conference on Optics and Communication Technology (ICOCT)* [[paper](https://dx.doi.org/10.1117/12.3049706)]
 - [2024] **Real time inferencing of semiconductor wafer probing process using Machine Learning** [[paper](https://doi.org/10.1109/iemt61324.2024.10875232)]
 - [2024] **Fed-SEMI: A Federated Machine Learning Framework for Nano-Scale Defect Classification and Detection in Semiconductor Manufacturing with Decentralized and Private Data** [[paper](https://doi.org/10.1109/elmar62909.2024.10693967)]
 - [2024] **Advancing SEM Based Nano-Scale Defect Analysis in Semiconductor Manufacturing for Advanced IC Nodes** *arXiv (Cornell University)* [[paper](https://arxiv.org/abs/2409.04310)]
 - [2024] **Nonlinear Variation Decomposition of Neural Networks for Holistic Semiconductor Process Monitoring** *Advanced Intelligent Systems* [[paper](https://doi.org/10.1002/aisy.202300920)]
 - [2024] **Innovative Circuit Level Methodology for FinFET based Low-Power 6T SRAM Cell Design** [[paper](https://doi.org/10.1109/vdat63601.2024.10705674)]
+- [2024] **Energy-efficient optical crosslinking of underlayers for sustainable and low-power semiconductor manufacturing** *Journal of Micro/Nanopatterning Materials and Metrology* [[paper](https://dx.doi.org/10.1117/1.jmm.23.3.034602)]
+- [2024] **Computational overlay as enabler for smarter sampling and enhanced process control** *European Mask and Lithography Conference (EMLC)* [[paper](https://dx.doi.org/10.1117/12.3027059)]
 - [2024] **Investigation of Cu Corrosion Defects Induced by Humidity Imbalance in the Cu Damascene Process of Semiconductors** *ECS Meeting Abstracts* [[paper](https://doi.org/10.1149/ma2024-01181236mtgabs)]
+- [2024] **A study on directional damaged defect in photomask manufacturing process** *Photomask and next-generation lithography mask technology. Conference* [[paper](https://dx.doi.org/10.1117/12.3032447)]
 - [2024] **Advantages, manufacturing processes and challenges of FinFET technology** *Journal of Physics Conference Series* [[paper](https://doi.org/10.1088/1742-6596/2798/1/012045)]
+- [2024] **An Evaluation of Continual Learning for Advanced Node Semiconductor Defect Inspection** *arXiv* [[paper](https://arxiv.org/abs/2407.12724)]
 - [2024] **Modeling the Energy Consumption of Integrated Circuit Fab Infrastructure** *IEEE Transactions on Semiconductor Manufacturing* [[paper](https://doi.org/10.1109/tsm.2024.3408926)]
 - [2024] **High-Precision Control Systems in Semiconductor Manufacturing** *American Journal of Instrumentation and Control Engineering* [[paper](https://doi.org/10.71465/ajice2879)]
 - [2024] **FCCSP Warpage Scope Evaluation for 5G Product with Advanced Wafer Node** [[paper](https://doi.org/10.1109/isse61612.2024.10604265)]
 - [2024] **Chapter 4 Materials for micro- and nanofabrication** [[paper](https://doi.org/10.1515/9783111335537-004)]
+- [2024] **Feed-Forward Run-to-Run Process Control Based on Device Array Density for LPCVD Furnace Processes** *ASMC proceedings* [[paper](https://dx.doi.org/10.1109/asmc61125.2024.10545496)]
 - [2024] **Open-source differentiable lithography imaging framework** [[paper](https://doi.org/10.1117/12.3009980)]
 - [2024] **Life cycle assessment of etching processes for FDSOI transistors technologies** [[paper](https://doi.org/10.1117/12.3009969)]
 - [2024] **Design and Analysis of 4 Bit Multipliers Using Pass Transistor Logic and Gate Diffusion Input Technique Using 18nm FinFET Technology** [[paper](https://dx.doi.org/10.1109/icdcs59278.2024.10561038)]
 - [2024] **A new era DFM solution for yield enhancement using machine learning (ML)** [[paper](https://doi.org/10.1117/12.3009798)]
 - [2024] **Channel Performance Metrics and Evaluation for XR Head-Mounted Displays with mmWave Arrays** [[paper](https://arxiv.org/abs/2404.19297)]
+- [2024] **Emerging Process and Assembly Challenges in Electronics Manufacturing** *IMAPSource Proceedings* [[paper](https://doi.org/10.4071/001c.116345)]
 - [2024] **Wire-arc spray directed energy deposition: Correlation of chamber kits refurbishing and particle defects reduction in Ta/TaN thin-film physical deposition processes** *Journal of Materials Research and Technology* [[paper](https://doi.org/10.1016/j.jmrt.2024.03.180)]
 - [2024] **Cross-evaluation of critical dimension measurement techniques** *Journal of Micro/Nanopatterning Materials and Metrology* [[paper](https://doi.org/10.1117/1.jmm.23.1.014002)]
 - [2024] **Silicon Lifecycle Managements Addressing Reliability, Availability and Serviceability Requirements in HPC/Datacenter and Automotive Systems** *IEICE ESS FUNDAMENTALS REVIEW* [[paper](https://dx.doi.org/10.1587/essfr.17.4_257)]
@@ -1609,6 +1898,7 @@ Full paper list: [GitHub Pages site](https://tobias-weiss-ai-xr.github.io/lithog
 - [2024] **Enable in-die overlay measurement on DRAM storage node by line scan self-calibration method** [[paper](https://doi.org/10.1117/12.3009960)]
 - [2024] **Efficient machine learning-assisted failure analysis method for circuit-level defect prediction** *Machine Learning with Applications* [[paper](https://doi.org/10.1016/j.mlwa.2024.100537)]
 - [2024] **Impact of Variability on Novel Transistor Configurations in Adder Circuits at 7nm FinFET Technology** *Journal of Circuits Systems and Computers* [[paper](https://doi.org/10.1142/s0218126624502372)]
+- [2024] **SCOL long wavelength measurements on DRAM thick layers** *Metrology, Inspection, and Process Control XXXVI* [[paper](https://doi.org/10.1117/12.3010159)]
 - [2024] **Demystifying Defects: Federated Learning and Explainable AI for Semiconductor Fault Detection** *IEEE Access* [[paper](https://doi.org/10.1109/access.2024.3425226)]
 - [2024] **FinFET Technology based Low Power SRAM Cell Design for Embedded Memory** *Advances in computer science research* [[paper](https://doi.org/10.2991/978-94-6463-471-6_106)]
 
@@ -1629,12 +1919,15 @@ Full paper list: [GitHub Pages site](https://tobias-weiss-ai-xr.github.io/lithog
 
 ##### 2026
 
+- [2026] **Strategic Analysis of ASML Holding N.V.: An Exploratory Case Study of Semiconductor Lithography Innovation, Technological Monopoly, and Business Evolution** *Poornaprajna International Journal of Management Education & Social Science (PIJMESS)* [[paper](https://doi.org/10.64818/pijmess.3107.4626.0059)]
 - [2026] **Chinese Advanced Chip‑Packaging Bypasses EUV Restrictions — E8 Intelligence Research** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.20436130)]
 - [2026] **Technology under Fire** [[paper](https://doi.org/10.4324/9781003725756-12)]
 - [2026] **RFE LITHO 001** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.19155035)]
 - [2026] **Economic Warfare and Defense Industrial Base Disruption: Strategic Approaches to Degrading People's Republic of China Military Production and Supply Chain Capabilities** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.19244751)]
 - [2026] **Government Restrictions on Artificial Intelligence Hardware: Export Controls, Extraterritoriality and Legal Fragmentation of the Value Chain (2018-2026)** *SSRN Electronic Journal* [[paper](https://doi.org/10.2139/ssrn.6944518)]
 - [2026] **Valuation of ASML Holding N.V.** *VBN Forskningsportal (Aalborg Universitet)* [[paper](https://vbn.aau.dk/ws/files/839430941/ASML_Word_MT_6_3.pdf)]
+- [2026] **Geopolitics and Global Value Chain in East Asia (II)** *Routledge eBooks* [[paper](https://doi.org/10.4324/9781003674221-5)]
+- [2026] **Resources, Nations and Laws in the Making of Artificial Intelligence (A Comprehensive Study of the Major Countries, Legal Frameworks, and Systems of Power Driving the Global Expansion of AI)** *SSRN Electronic Journal* [[paper](https://doi.org/10.2139/ssrn.7281858)]
 
 ##### 2025
 
@@ -1663,8 +1956,14 @@ Full paper list: [GitHub Pages site](https://tobias-weiss-ai-xr.github.io/lithog
 ##### 2026
 
 - [2026] **THE ALCHEMICAL ORIGINS OF EUROPEAN PORCELAIN FROM THE SEARCH FOR GOLD TO THE BIRTH OF AN INDUSTRIAL EMPIRE** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.24170140)]
+- [2026] **The semiconductor “chip war” and the reconfiguration of technological sovereignty: financial, strategic, and regional implications for the United States, China, and the European Union (2020-2025)** *Simpozion Ştiinţific al Tinerilor Cercetători* [[paper](https://doi.org/10.53486/sstc2026.v3.68)]
 - [2026] **Navigating Geopolitical Risk: A Multi- Objective Optimization Framework for Dual-Source Procurement of Advanced Lithography Equipment at SMIC** *Finance & Economics* [[paper](https://doi.org/10.61173/4tkzvx60)]
 - [2026] **循环工程论——为什么必须循环:宇宙、地球与人类文明的同一张循环网络Circular Engineering Theory — Why We Must Cycle: The One Circulatory Network of the Universe, Earth, and Human Civilization** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.21851347)]
+- [2026] **Structural Change in the Chinese Economy after Covid-19 A Macroeconomic Analysis of Property Deflation, Japanification and Technology-Led Growth** *SSRN Electronic Journal* [[paper](https://doi.org/10.2139/ssrn.7733418)]
+
+##### 2025
+
+- [2025] **Semiconductor Equipment Export Controls —Did China's Imports Decline After October 2022? A Comtrade Count, 2019–2024** *Commentary and Critique* [[paper](https://doi.org/10.62432/appe.cc.2025.7.44)]
 
 ##### 2024
 
@@ -1684,6 +1983,8 @@ Full paper list: [GitHub Pages site](https://tobias-weiss-ai-xr.github.io/lithog
 - [2026] **From Dirt to Data: How Empires Conquered the Cloud** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.19432367)]
 - [2026] **Industrial Policy and Effective Availability in Strategic Supply Chains: Empirical Evidence from Semiconductor Trade** *Applied Economics and Finance* [[paper](https://doi.org/10.11114/aef.v13i1.8341)]
 - [2026] **Soft Sovereignty: The Limits of Middle Power Leverage and the Semiconductor Supply Chain** *SSRN Electronic Journal* [[paper](https://doi.org/10.2139/ssrn.6511318)]
+- [2026] **Where Export Controls Bind: Law and Lead in the Semiconductor Supply Chain, 2018–2026** *SSRN Electronic Journal* [[paper](https://doi.org/10.2139/ssrn.7668219)]
+- [2026] **Semiconductors And Artificial Intelligence: Chips, Supply Chains and Strategic Power Why Advanced AI Depends on an Industrial Ecosystem No Single Firm or Country Fully Controls** *SSRN Electronic Journal* [[paper](https://doi.org/10.2139/ssrn.7301542)]
 
 ##### 2025
 
@@ -1701,6 +2002,7 @@ Full paper list: [GitHub Pages site](https://tobias-weiss-ai-xr.github.io/lithog
 
 ##### 2026
 
+- [2026] **Rectifying Tight-Pitch Patterns via Directed Self-Assembly of Block Copolymer Thin Films** *ACS Applied Materials & Interfaces* [[paper](https://doi.org/10.1021/acsami.6c14652)]
 - [2026] **Effect of photoacid generator loading and quencher on development pathways in a model chemically amplified photoresist** *Journal of Micro/Nanopatterning Materials and Metrology* [[paper](https://doi.org/10.1117/1.jmm.26.1.011204)]
 - [2026] **Atom-Economic Intramolecular Rearrangement Enables High-Film-Retention Non-chemically Amplified Resists for Advanced Lithography** *ACS Applied Materials & Interfaces* [[paper](https://doi.org/10.1021/acsami.6c17511)]
 - [2026] **Investigating EUV-induced crosslinking using a model PFAS-free chemically amplified resist** *Journal of Micro/Nanopatterning Materials and Metrology* [[paper](https://doi.org/10.1117/1.jmm.26.1.011205)]
@@ -1710,7 +2012,12 @@ Full paper list: [GitHub Pages site](https://tobias-weiss-ai-xr.github.io/lithog
 - [2026] **Enabling high-NA EUV masks for 18A and 14A with MBMW301 and MBMW401** *SPIE Photomask Technology Conference* [[paper](https://doi.org/10.1117/12.3117527)]
 - [2026] **Master Equation 4.5 (ME-4.5) & Industry-Adapted Implementation (ME-4.5-Ind): A Unified Monograph Bridging Semiconductor Physics, Relativistic Mechanics, and Neural Decision Dynamics** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.23664811)]
 - [2026] **A lab-scale EUV scatterometry setup for nanograting and latent image metrology** *Photomask and next-generation lithography mask technology. Conference* [[paper](https://doi.org/10.1117/12.3117045)]
+- [2026] **Solvent-assisted transport of photo-acid generator in extreme ultraviolet photoresists and underlayers** *Journal of Micro/Nanopatterning Materials and Metrology* [[paper](https://doi.org/10.1117/1.jmm.25.3.034604)]
+- [2026] **Selective Physisorption ALD-like Process and Selective PECVD Process for Smoothing MOR resist using SO2** *AIP Publishing* [[paper](https://doi.org/10.60893/figshare.jva.c.8646666)]
+- [2026] **Selective physisorption ALD-like process and selective PECVD process for smoothing metal organic resist using SO2** *Journal of Vacuum Science & Technology A Vacuum Surfaces and Films* [[paper](https://doi.org/10.1116/6.0005554)]
 - [2026] **Depth profiling chemical changes in chemically amplified resists for EUV lithography** *Journal of Micro/Nanopatterning Materials and Metrology* [[paper](https://doi.org/10.1117/1.jmm.25.3.034603)]
+- [2026] **Ligand‐Mediated Nuclearity Tuning of Tin Oxo Clusters for Advanced Lithography** *Small* [[paper](https://doi.org/10.1002/smll.75331)]
+- [2026] **Tailoring the Lithography Performance of Trinuclear Zr-Oxo Clusters via Anionic Modulation Toward High-Resolution Dense Patterns** *CCS Chemistry* [[paper](https://doi.org/10.31635/ccschem.026.202607959)]
 - [2026] **Recent advances in polymeric chemically amplified positive resists: Materials and design strategies** *Smart Molecules* [[paper](https://doi.org/10.1002/smo2.70077)]
 - [2026] **Engineering the Future of EUV Lithography: A Collaborative Journey in Metal-Oxide Resist Innovation** *Journal of Photopolymer Science and Technology* [[paper](https://doi.org/10.2494/photopolymer.39.67)]
 - [2026] **Improvements of Applying RAFT Polymerization in High-performance Photoresist Manufacture** *Journal of Photopolymer Science and Technology* [[paper](https://doi.org/10.2494/photopolymer.39.249)]
@@ -1721,6 +2028,8 @@ Full paper list: [GitHub Pages site](https://tobias-weiss-ai-xr.github.io/lithog
 - [2026] **Azide-Functionalized Organotin Carboxylate Lithography Resist** *ACS Applied Nano Materials* [[paper](https://doi.org/10.1021/acsanm.6c01721)]
 - [2026] **Azide-FunctionalizedOrganotin Carboxylate LithographyResist** *Figshare* [[paper](https://figshare.com/articles/journal_contribution/Azide-Functionalized_Organotin_Carboxylate_Lithography_Resist/32652856)]
 - [2026] **Electron‐Induced C─F Bond Activation in Sn <sub>6</sub> ‐oxo Cluster Resist for Enhanced Sensitivity and Sub‐10‐nm Patterning** *Angewandte Chemie International Edition* [[paper](https://doi.org/10.1002/anie.7887240)]
+- [2026] **Understanding the Role of Polymer Sequence and Chemistry on Lithographic Patterning** *eScholarship (California Digital Library)* [[paper](https://escholarship.org/uc/item/0v80p317)]
+- [2026] **Electron‐Induced C─F Bond Activation in Sn 6 ‐oxo Cluster Resist for Enhanced Sensitivity and Sub‐10‐nm Patterning** *Angewandte Chemie* [[paper](https://doi.org/10.1002/ange.7887240)]
 - [2026] **VUV/UV radiation-induced damage of extreme ultraviolet photoresist in atomic layer etching process** *Japanese Journal of Applied Physics* [[paper](https://doi.org/10.35848/1347-4065/ae6d07)]
 - [2026] **Physics-based dry metal–oxide–resist simulations** *Journal of Micro/Nanopatterning Materials and Metrology* [[paper](https://doi.org/10.1117/1.jmm.25.2.024601)]
 - [2026] **Advancing EUV Patterning: Innovations in Resist Platforms, Patterning Strategies, and Computational Approaches** *Chemical Reviews* [[paper](https://doi.org/10.1021/acs.chemrev.5c01043)]
@@ -1743,10 +2052,13 @@ Full paper list: [GitHub Pages site](https://tobias-weiss-ai-xr.github.io/lithog
 - [2026] **Unraveling crosslinking effects in EUV metal oxide photoresist performance via large-scale atomistic simulations** [[paper](https://doi.org/10.1117/12.3090801)]
 - [2026] **Negative-tone organotin resists for EUV &amp; E-beam with alkenyl and alkynyl ligands** [[paper](https://doi.org/10.1117/12.3089812)]
 - [2026] **Effect of processing environment on film morphology and resist characteristics of indium nitrate photoresists** [[paper](https://doi.org/10.1117/12.3090475)]
+- [2026] **Unraveling a new dose reduction strategy for metal oxide resist by the atmospheric environment of the post exposure bake** *Advances in Patterning Materials and Processes* [[paper](https://doi.org/10.1117/12.3091787)]
 - [2026] **Imido-Based Non-Ionic Photoacid Generators Targeted for Double Amplification EUV Resists** *Chemistry of Materials* [[paper](https://doi.org/10.1021/acs.chemmater.5c03282)]
 - [2026] **Gestuurde zelfassemblage van blokcopolymeren als aanvulling voor extreem ultraviolet lithografie** *Lirias* [[paper](https://lirias.kuleuven.be/handle/20.500.12942/783881)]
 - [2026] **Molecular Weight and Polydispersity Effects on Electron Beam Lithography Performance of RAFT-Mediated PMMA** *ACS Applied Polymer Materials* [[paper](https://doi.org/10.1021/acsapm.6c00352)]
 - [2026] **Atomically Precise Interfacial Engineering on Tin‐Silicon Oxo Clusters for Sub‐8 nm Lithography** *Angewandte Chemie International Edition* [[paper](https://doi.org/10.1002/anie.202524320)]
+- [2026] **Molecular Diffusion in Chemically Amplified Resists for EUV Lithography** *Scholars Archive - University at Albany (University at Albany, State University of New York)* [[paper](https://doi.org/10.54014/7xbx-zhz5)]
+- [2026] **High-Throughput Molecular Layer Deposition for Accelerated Development of Metalcone Extreme Ultraviolet Resists** *ResearchWorks at the University of Washington (University of Washington)* [[paper](https://digital.lib.washington.edu/researchworks/bitstreams/94528ffe-c658-48f4-9b9d-09e2e0609129/download)]
 
 ##### 2025
 
@@ -1756,6 +2068,8 @@ Full paper list: [GitHub Pages site](https://tobias-weiss-ai-xr.github.io/lithog
 - [2025] **Versatile Reactive Gradient Block Copolymer System for Highly Robust Nanopatterns With Spontaneous Vertical Orientation** *Small* [[paper](https://doi.org/10.1002/smll.202508418)]
 - [2025] **Bismuth-oxo Clusters for Next Generation Extreme Ultraviolet Light Photolithography** *Chemistry of Materials* [[paper](https://doi.org/10.1021/acs.chemmater.5c01797)]
 - [2025] **Bismuth-oxoClusters for Next Generation Extreme UltravioletLight Photolithography** *Figshare* [[paper](https://figshare.com/articles/journal_contribution/Bismuth-oxo_Clusters_for_Next_Generation_Extreme_Ultraviolet_Light_Photolithography/30572515)]
+- [2025] **Inside Cover Picture** *Chinese Journal of Chemistry* [[paper](https://doi.org/10.1002/cjoc.70419)]
+- [2025] **Resist level critical dimension SEM metrology: challenges and developments for EUV photomasks** *SPIE Photomask Technology Conference* [[paper](https://doi.org/10.1117/12.3073153)]
 - [2025] **De rol van argon ets plasma samenstelling op ultradunne extreme ultraviolet resists** *Lirias* [[paper](https://lirias.kuleuven.be/handle/20.500.12942/773550)]
 - [2025] **Multibenzyl Chloride Based Molecular Resists Enabling 13 nm Half-Pitch Lithography via Self-Cross-Linking** *ACS Applied Polymer Materials* [[paper](https://doi.org/10.1021/acsapm.5c02660)]
 - [2025] **Norbornene and Epoxide-Substituted Silsesquioxane Photoresists with High-Sensitivity and Stability** *ACS Nano* [[paper](https://doi.org/10.1021/acsnano.5c06472)]
@@ -1764,11 +2078,15 @@ Full paper list: [GitHub Pages site](https://tobias-weiss-ai-xr.github.io/lithog
 - [2025] **Polymer Sequence Alters Sensitivity and Resolution in Chemically Amplified Polypeptoid Photoresists** *ACS Macro Letters* [[paper](https://doi.org/10.1021/acsmacrolett.5c00320)]
 - [2025] **Polymer Sequence Alters Sensitivity and Resolutionin Chemically Amplified Polypeptoid Photoresists** *Figshare* [[paper](https://figshare.com/articles/journal_contribution/Polymer_Sequence_Alters_Sensitivity_and_Resolution_in_Chemically_Amplified_Polypeptoid_Photoresists/29533899)]
 - [2025] **Physical optics study of mask roughness in EUV interference lithography** [[paper](https://doi.org/10.1117/12.3061918)]
+- [2025] **Dose reduction strategies for low-n PSM absorber using pupil and mask bias optimization at 0.33NA EUV lithography** *Photomask and next-generation lithography mask technology. Conference* [[paper](https://doi.org/10.1117/12.3072227)]
+- [2025] **Mask performance improvement by PLDC with n-CAR** *Photomask and next-generation lithography mask technology. Conference* [[paper](https://doi.org/10.1117/12.3072195)]
 - [2025] **Enhanced etch characteristics of EUV PR masked SiON through the ion beam grid pulsing technique** *Scientific Reports* [[paper](https://doi.org/10.1038/s41598-025-04632-x)]
+- [2025] **Developing Chemically Amplified Multilayer Hardmask Stacks with Tunable Crosslinking for Extreme Aspect Ratio Pattern Transfer** *International Journal of Computer Applications Technology and Research* [[paper](https://doi.org/10.7753/ijcatr1207.1015)]
 - [2025] **Improvement of EUV contact hole pattern rectification using novel directed self-assembly materials** [[paper](https://doi.org/10.1117/12.3051492)]
 - [2025] **Enhancing the PMMA Photoresist Film via Ozone Treatment and Vapor Phase Infiltration** *ACS Applied Polymer Materials* [[paper](https://doi.org/10.1021/acsapm.5c01036)]
 - [2025] **Spirobixanthene surpasses spirobifluorene as key backbone for molecular negative photoresists** *Chinese Chemical Letters* [[paper](https://doi.org/10.1016/j.cclet.2025.111343)]
 - [2025] **Biocompatible Porphyrin Derivatives Electron Beam and Extreme Ultraviolet Photoresists: High Resolution and High Etch Resistance** *Advanced Materials Interfaces* [[paper](https://doi.org/10.1002/admi.202500279)]
+- [2025] **Roughness improvements with new high-chi block copolymers for EUV rectification directed self-assembly** *SPIE Novel Patterning Technologies* [[paper](https://doi.org/10.1117/12.3051517)]
 - [2025] **Effect of composition uniformity in the polymer chain of EUV photoresist on lithographic performance** [[paper](https://doi.org/10.1117/12.3051237)]
 - [2025] **A comprehensive analysis to quantify the performance evolution of EUV photoresists** [[paper](https://doi.org/10.1117/12.3052265)]
 - [2025] **Next-generation EUV photoresists-based on chain-unzipping polymers** [[paper](https://doi.org/10.1117/12.3050849)]
@@ -1783,6 +2101,11 @@ Full paper list: [GitHub Pages site](https://tobias-weiss-ai-xr.github.io/lithog
 - [2025] **Challenges and Innovations in Multi-Patterning Lithography for Advanced Node Technologies: Addressing Line Edge Roughness and Critical Dimension Variability** *Journal of Clinical & Biomedical Research* [[paper](https://doi.org/10.47363/jcbr/icbr2025/2025(7)9)]
 - [2025] **Three-Dimensional Modeling of BEOL TDDB: Variability Specs for Sub-20 nm Half-Pitch Interconnects** *IEEE Transactions on Electron Devices* [[paper](https://doi.org/10.1109/ted.2025.3554474)]
 - [2025] **Patterning exploration of 16 nm pitch metal lines using spacer-is-dielectric EUV-based self-aligned double patterning** [[paper](https://doi.org/10.1117/12.3050569)]
+- [2025] **Investigating crosslinking mechanisms in metal oxide photoresists for EUV lithography: a first principles study** *Advances in Patterning Materials and Processes* [[paper](https://doi.org/10.1117/12.3050874)]
+- [2025] **Zirconium-Oxo Clusters for High-Resolution Lithography: Influence of the Organic-Ligand Coordination Mode** *CCS Chemistry* [[paper](https://doi.org/10.31635/ccschem.025.202505425)]
+- [2025] **New insights into high electron affinity photoacid generators and their impact on EUV chemically amplified resist performance** *Advances in Patterning Materials and Processes* [[paper](https://doi.org/10.1117/12.3051514)]
+- [2025] **Pupil optimization of EUV low-n attenuated phase shift mask for improvement of random contact hole patterning proceedings** *SPIE Optical and EUV Nanolithography* [[paper](https://doi.org/10.1117/12.3050373)]
+- [2025] **High-NA EUV defectivity inspection: overview and challenges** *Metrology, Inspection, and Process Control XXXVI* [[paper](https://doi.org/10.1117/12.3051293)]
 - [2025] **Effect of pattern transfer process on roughness of block copolymer patterns from directed self-assembly** *Journal of Micro/Nanopatterning Materials and Metrology* [[paper](https://doi.org/10.1117/1.jmm.24.1.013002)]
 - [2025] **Nonchemically‐Amplified Molecular Resists Based on Calixarene Derivatives Enabling 14 nm Half‐Pitch Nanolithography** *Chinese Journal of Chemistry* [[paper](https://doi.org/10.1002/cjoc.202500041)]
 - [2025] **PAG distribution in EUV photoresist and underlayer by hybrid x-ray reflectivity and x-ray standing wave approach** [[paper](https://doi.org/10.1117/12.3050689)]
@@ -1792,13 +2115,18 @@ Full paper list: [GitHub Pages site](https://tobias-weiss-ai-xr.github.io/lithog
 - [2025] **Isolating the Role of Photoionization for Copolymer Present in Extreme Ultraviolet Photoresists by Gas Phase Electron–Ion Coincidence Experiments** *ACS Applied Polymer Materials* [[paper](https://doi.org/10.1021/acsapm.4c03223)]
 - [2025] **Advanced Photoresist Materials for Microsystems** *Springer series in advanced microelectronics* [[paper](https://doi.org/10.1007/978-981-95-1606-3_4)]
 - [2025] **π-conjugated and inorganic materials for bottom-up self-assembly and top-down lithographic fabrication of nanostructures** *UVic’s Research and Learning Repository (University of Victoria)* [[paper](https://dspace.library.uvic.ca/items/557b6527-66bd-490d-85d0-1c553bf8fb6c/request-a-copy?bitstream=3287b917-87da-4a3c-992d-a4853b6ab170)]
+- [2025] **PFAS-FREE NON-IONIC PHOTOACID GENERATORS FOR SEMICONDUCTOR LITHOGRAPHY** *eCommons (Cornell University)* [[paper](https://ecommons.cornell.edu/items/84fd4ecb-dc09-40f3-9b1f-e5ee029e1760/request-a-copy?bitstream=5d57f880-f6b0-4b46-a852-0ee8dce2b86a)]
+- [2025] **CGMD for Full Screen Semiconductor Process Simulation** *eCommons (Cornell University)* [[paper](https://www.proquest.com/legacydocview/dissnum/32166782)]
 
 ##### 2024
 
 - [2024] **Absorption‐coefficient calculation of short‐wavelength photoresist materials: From EUV to BEUV and water window X‐ray** *Smart Molecules* [[paper](https://doi.org/10.1002/smo.20240043)]
 - [2024] **EUV dose reduction for pitch 28nm line-space** [[paper](https://doi.org/10.1117/12.3034646)]
 - [2024] **BEFORCE: a pathway to unravel metal oxide resist (MOR) reactions upon EUV exposure, bake, and environment** [[paper](https://doi.org/10.1117/12.3034708)]
+- [2024] **Mask performance improvement by pixel level dose correction** *SPIE Photomask Technology Conference* [[paper](https://doi.org/10.1117/12.3034611)]
+- [2024] **Requirements and strategies of High-NA EUV mask using MBMW** *SPIE Photomask Technology Conference* [[paper](https://doi.org/10.1117/12.3034574)]
 - [2024] **Study of high contrast PCAR for lithographic performance improvement on EUV blanks** [[paper](https://doi.org/10.1117/12.3037191)]
+- [2024] **Understanding molecular weight effects in polymer photoresists and how variations in molecular weight can affect dissolution rates** *International Conference on Extreme Ultraviolet Lithography* [[paper](https://dx.doi.org/10.1117/12.3035361)]
 - [2024] **The challenges and limits to patterning using EUV lithography** [[paper](https://dx.doi.org/10.1117/12.3029169)]
 - [2024] **Solubility Change Behavior of Fluoroalkyl Ether-Tagged Dendritic Hexaphenol under Extreme UV Exposure** *ACS Omega* [[paper](https://doi.org/10.1021/acsomega.4c05535)]
 - [2024] **Make a core engine ready to empower high quality multi-beam mask writer for N2 node and beyond** [[paper](https://doi.org/10.1117/12.3032467)]
@@ -1822,9 +2150,12 @@ Full paper list: [GitHub Pages site](https://tobias-weiss-ai-xr.github.io/lithog
 - [2024] **The importance of less damaged and surface sensitive metrology to identify true EUV process monitoring** [[paper](https://doi.org/10.1117/12.3012913)]
 - [2024] **EUV patterned gate variation reduction in next generation transistor architectures** [[paper](https://doi.org/10.1117/12.3012023)]
 - [2024] **Characterization of chemical/structural information of latent image via critical-dimension resonant soft x-ray scattering** [[paper](https://doi.org/10.1117/12.3010967)]
+- [2024] **Novel spin-on overcoat materials for EUV photoresist enhancement** *Advances in Patterning Materials and Processes* [[paper](https://dx.doi.org/10.1117/12.3010862)]
+- [2024] **Practical LWR sampling approaches for advanced patterning** *Metrology, Inspection, and Process Control XXXVI* [[paper](https://doi.org/10.1117/12.3010906)]
 - [2024] **Incorporating iodine into polypeptoid chemically-amplified resists for improved EUV sensitivity** [[paper](https://dx.doi.org/10.1117/12.3012454)]
 - [2024] **Surface hardening of chemical amplified resist (CAR) type extreme ultraviolet (EUV) photoresist by CS2 plasma for highly selective and low damage patterning** [[paper](https://doi.org/10.1117/12.3009948)]
 - [2024] **Effect of Free Radicals on Irradiation Chemistry of a Double-Coordination Organotin (Sn <sub>4</sub> ) Photoresist by Adjusting Alkyl Ligands** *CCS Chemistry* [[paper](https://doi.org/10.31635/ccschem.023.202303616)]
+- [2024] **极紫外光刻的随机性问题及其研究进展** *Chinese Journal of Lasers* [[paper](https://doi.org/10.3788/cjl231499)]
 
 ##### 2023
 
@@ -1853,6 +2184,12 @@ Full paper list: [GitHub Pages site](https://tobias-weiss-ai-xr.github.io/lithog
 ##### 2025
 
 - [2025] **Deep-Ultraviolet Beam Homogenizers: Phase-Modulated Metalens vs. Space-Modulated Chromium Thin-Film** *Photonics* [[paper](https://doi.org/10.3390/photonics12121192)]
+- [2025] **Improvement of LWR/LER in ArFi lithography by optimization of resist formulation and laser E95** *SPIE Optical and EUV Nanolithography* [[paper](https://doi.org/10.1117/12.3050375)]
+- [2025] **Define a measurement standard to monitor local variabilities of immersion lithography baseline for photonic devices** *Metrology, Inspection, and Process Control XXXVI* [[paper](https://doi.org/10.1117/12.3051034)]
+
+##### 2024
+
+- [2024] **基于飞秒激光直写技术的金属图案化研究（特邀）** *Chinese Journal of Lasers* [[paper](https://doi.org/10.3788/cjl231489)]
 
 [⬆ Back to top](#paper-list)
 
@@ -1876,12 +2213,16 @@ Full paper list: [GitHub Pages site](https://tobias-weiss-ai-xr.github.io/lithog
 
 ##### 2026
 
+- [2026] **Parallel stochastic reaction–diffusion simulation of post-exposure bake in chemically amplified resists: a GPU-based time-driven method** *Journal of Micro/Nanopatterning, Materials, and Metrology* [[paper](https://doi.org/10.1117/1.jmm.26.1.011209)]
 - [2026] **Minimizing line/space pattern defects and roughness of indium nitrate resists through environmental control** *Journal of Micro/Nanopatterning Materials and Metrology* [[paper](https://doi.org/10.1117/1.jmm.26.1.011202)]
 - [2026] **Coordinating Photoacid Generators Enable Site-Defined Metal–Oxo Cluster Lithography** *ACS Nano* [[paper](https://doi.org/10.1021/acsnano.6c17157)]
 - [2026] **Factors influencing the determination of molecular weight and its distribution of KrF photoresist resin by GPC** *International Conference on New Materials, Machinery, and Vehicle Engineering (NMMVE)* [[paper](https://doi.org/10.1117/12.3133879)]
 - [2026] **Wafer-Scale Route to Quantum-Sensitive Graphene: Making Every CVD Graphene Surface an Ultrasensitive Quantum Sensor Without Cleaning or Nanostructuring** [[paper](https://arxiv.org/abs/2611.36273)]
 - [2026] **Application of a new mask CD metrology approach to advanced DRAM scaling** *SPIE Photomask Technology Conference* [[paper](https://doi.org/10.1117/12.3117044)]
 - [2026] **Photoresist-Free Lithography via Light-Induced Redox Patterning of Oxide Thin Films** [[paper](https://arxiv.org/abs/2609.22810)]
+- [2026] **Nonionic Iminosulfonate Photoacid Generators for Photolithography: Synthesis, Properties, and Application in Positive Photoresists** *ChemistrySelect* [[paper](https://doi.org/10.1002/slct.74273)]
+- [2026] **Photoresists for Miniaturization of Semiconductor Devices** *Springer eBooks* [[paper](https://doi.org/10.1007/978-981-92-0100-6_11)]
+- [2026] **Hybrid HSQ Resist-Mask Lithography for Ultra-Low Line Edge Roughness 150-mm InP Wafer Scale Up** *IEEE Transactions on Semiconductor Manufacturing* [[paper](https://doi.org/10.1109/tsm.2026.3727003)]
 - [2026] **Improvement of nanoscale line-edge roughness by conformal deposition** *Journal of Micromechanics and Microengineering* [[paper](https://doi.org/10.1088/1361-6439/ae8b88)]
 - [2026] **Cycloalkyl Ligand-Engineered Zirconium–Oxo Clusters for Sub-9 nm Electron Beam Lithography with Ultralow Line Edge Roughness** *Journal of the American Chemical Society* [[paper](https://doi.org/10.1021/jacs.6c03438)]
 - [2026] **Cycloalkyl Ligand-EngineeredZirconium–OxoClusters for Sub‑9 nm Electron Beam Lithography with UltralowLine Edge Roughness** *Figshare* [[paper](https://figshare.com/articles/journal_contribution/Cycloalkyl_Ligand-Engineered_Zirconium_Oxo_Clusters_for_Sub_9_nm_Electron_Beam_Lithography_with_Ultralow_Line_Edge_Roughness/32736364)]
@@ -1889,6 +2230,7 @@ Full paper list: [GitHub Pages site](https://tobias-weiss-ai-xr.github.io/lithog
 - [2026] **Polarity‐engineered Sn‐Ti cluster photoresists for sub‐10‐nm high‐resolution lithography** *Smart Molecules* [[paper](https://doi.org/10.1002/smo2.70061)]
 - [2026] **EngineeringAssembly Kinetics and Line Roughness inSolvent Vapor-Annealed Block Copolymer/Homopolymer Blends** *Langmuir* [[paper](https://doi.org/10.1021/acs.langmuir.6c00489)]
 - [2026] **Atomic InOx motif-mediated cross-linking in PMMA via sequential infiltration synthesis for negative-tone lithography** *Applied Surface Science Advances* [[paper](https://doi.org/10.1016/j.apsadv.2026.101003)]
+- [2026] **Optimization of Resist Performance in Deep UV Lithography for Sub-10 nm Feature Fabrication** *Lecture notes in networks and systems* [[paper](https://doi.org/10.1007/978-981-95-3309-1_27)]
 - [2026] **Direct Laser Writing of Ferromagnetic Nickel Utilizing the Principle of Sensitized Triplet-Triplet Annihilation Upconversion** [[paper](https://arxiv.org/abs/2603.09871)]
 - [2026] **Single-exposure holographic lithography of ultra-high aspect-ratio microstructures** [[paper](https://arxiv.org/abs/2602.11508)]
 - [2026] **Reference-Free Quantitative Mass Spectrometry Enables Sequencing of Resist Copolymers and Reveals Sequence-Dependent Deprotection Sensitivity** *Macromolecules* [[paper](https://doi.org/10.1021/acs.macromol.5c03032)]
@@ -1901,19 +2243,27 @@ Full paper list: [GitHub Pages site](https://tobias-weiss-ai-xr.github.io/lithog
 - [2026] **Dielectric Modulation of Ionization Energetics in Organotin Extreme Ultraviolet Photoresists.** *MED* [[paper](https://doi.org/10.1021/acsami.6c05410)]
 - [2026] **Development and performance of a university-scale extreme ultraviolet (EUV) lithography source.** *MED* [[paper](https://doi.org/10.1063/5.0314577)]
 - [2026] **Irradiation-Source-Dependent Tone Conversion in Dry-Deposited Halogenated Amorphous Zeolitic Imidazolate Framework Resistsfor Electron-Beam and Extreme Ultraviolet Lithography.** *MED* [[paper](https://doi.org/10.1021/acsami.6c16414)]
+- [2026] **Comparative study of the negative resists AR-N 7520 and ma-N 2410 in electron beam lithography** *AIP conference proceedings* [[paper](https://doi.org/10.1063/5.0327396)]
+- [2026] **A 3D energy deposition model guided by resist activation energy for helium ion beam lithography at its resolution limits** *Nanotechnology* [[paper](https://doi.org/10.1088/1361-6528/ae376c)]
 
 ##### 2025
 
+- [2025] **Strategies for Managing Charge in Electron-Beam Lithography on Glass** *Photonics* [[paper](https://doi.org/10.3390/photonics13010043)]
+- [2025] **Measurement methods for curvilinear patterns and application in lithography process development for silicon photonics** *International Workshop on Advanced Patterning Solutions (IWAPS)* [[paper](https://doi.org/10.1117/12.3095592)]
+- [2025] **Analysis of the Causes of the LER Effect and Methods for Reducing Its Magnitude** *Russian Microelectronics* [[paper](https://doi.org/10.1134/s1063739725601651)]
 - [2025] **Impact of Line Edge Roughness on Device Performance: A Review** [[paper](https://doi.org/10.1115/imece2025-167155)]
 - [2025] **Comparative simulation analysis of displacement Talbot lithography and projection lithography for high-resolution periodic patterning** [[paper](https://doi.org/10.1117/12.3071500)]
 - [2025] **Patterning perovskite colour converters for AR/VR microdisplays** [[paper](https://arxiv.org/abs/2511.22182)]
 - [2025] **Impact of Oxygen Plasma Surface Treatment on Photoresist Adhesion in BaTiO3-Based Photonic Device Fabrication** [[paper](https://arxiv.org/abs/2511.00349)]
 - [2025] **Direct Photochemical Patterning of Lithium Niobate Thin Films for Scalable Nonlinear Optical Metasurfaces** [[paper](https://arxiv.org/abs/2511.12357)]
+- [2025] **Photocatalytic TiO2 surface combined with lithography defined area-selective deposition of Ru: Selectivity and defect formation mechanisms** *Surfaces and Interfaces* [[paper](https://doi.org/10.1016/j.surfin.2025.108196)]
+- [2025] **Dissolution of Polypeptoids Photoresists Based on Critical Ionization Theory** *San José State University ScholarWorks (San Jose State University)* [[paper](https://doi.org/10.31979/etd.ttbj-szbv)]
 - [2025] **Distribution measurement of line edge roughness using a noise correction based on height–height correlation function** *Journal of Micro/Nanopatterning Materials and Metrology* [[paper](https://doi.org/10.1117/1.jmm.24.4.044001)]
 - [2025] **An effective method for low-contrast high-noise lithography SEM image contour extraction** [[paper](https://doi.org/10.1109/asicon66040.2025.11325917)]
 - [2025] **Pioneering Carboxylated Zirconium Oxo Cluster Resist for Precision Nanoscale Patterning** *Advanced Materials Technologies* [[paper](https://doi.org/10.1002/admt.202501547)]
 - [2025] **2.34 kV \b{eta}-Ga2O3 Vertical Trench RESURF Schottky Barrier Diode with sub-micron fin width** [[paper](https://arxiv.org/abs/2509.21857)]
 - [2025] **Etching-free dual-lift-off for direct patterning of epitaxial oxide thin films** [[paper](https://arxiv.org/abs/2509.02618)]
+- [2025] **Evaluation of HSQ resist Medusa 84 SiH regarding suitability for various process windows** *European Mask and Lithography Conference (EMLC)* [[paper](https://doi.org/10.1117/12.3066045)]
 - [2025] **Real time observation of glass-like carbon formation from SU-8 using X-ray and ultraviolet photoelectron spectroscopy** [[paper](https://arxiv.org/abs/2507.14053)]
 - [2025] **Fabrication of airbridges with gradient exposure** [[paper](https://arxiv.org/abs/2506.14565)]
 - [2025] **AI-powered end-to-end product lifecycle: UX-centric human-in-the-loop system boosting reviewer productivity by 82% and accelerating decision-making via real-time anomaly detection and data refinement with GPU-accelerated computer vision, edge computing, and scalable cloud** [[paper](https://doi.org/10.1117/12.3052252)]
@@ -1921,12 +2271,14 @@ Full paper list: [GitHub Pages site](https://tobias-weiss-ai-xr.github.io/lithog
 - [2025] **Reducing line edge roughness of laser heat-mode direct writing lithography using AOD scanning method** *Optics Communications* [[paper](https://doi.org/10.1016/j.optcom.2025.131823)]
 - [2025] **Synergistic Enhancement Effects of Heterogeneous Isomorphism Clusters in Response to Irradiation: Sub-10 nm Nanolithography and Nanoscale Etching Transfer** *Nano Letters* [[paper](https://doi.org/10.1021/acs.nanolett.5c00583)]
 - [2025] **Scalable High-Precision Microfabrication on Various Lithography-Incompatible Substrates and Materials Enabled by Wafer-Scale Transfer Lithography of Commercial Photoresists** [[paper](https://arxiv.org/abs/2504.15078)]
+- [2025] **LER distribution measurement using HHCF-based noise correction** *Metrology, Inspection, and Process Control XXXVI* [[paper](https://doi.org/10.1117/12.3051341)]
 - [2025] **Enhanced Lithography Performance with Imino/Imido Benzenesulfonate Photoacid Generator‐Bound Polymer Resists** *Small* [[paper](https://doi.org/10.1002/smll.202412297)]
 - [2025] **Manipulate intrinsic light-matter interaction with bound state in the continuum in van der Waals metasurfaces by artificial etching** [[paper](https://arxiv.org/abs/2503.03694)]
 - [2025] **Time-resolved radiative recombination in black silicon** [[paper](https://arxiv.org/abs/2503.12120)]
 - [2025] **Line edge roughness of indium nitrate hydrate resist determined from electron beam lithography line-space patterns** [[paper](https://doi.org/10.1117/12.3051520)]
 - [2025] **Enhancing Performance of Cross-Linking Negative-Tone Chemically Amplified Photoresists by Controlling Interfacial Interactions via Molecular Hydrophilicity Adjustment** *Chemistry of Materials* [[paper](https://doi.org/10.1021/acs.chemmater.4c03166)]
 - [2025] **Impact of distributed Bragg reflectors on the intrinsic detection efficiency of superconducting nanowire single-photon detectors** *Superconductivity* [[paper](https://doi.org/10.1016/j.supcon.2025.100152)]
+- [2025] **Study on modeling of resist heating effect correction in multi-beam mask writers** *SPIE Novel Patterning Technologies* [[paper](https://doi.org/10.1117/12.3050107)]
 
 ##### 2024
 
@@ -1935,11 +2287,14 @@ Full paper list: [GitHub Pages site](https://tobias-weiss-ai-xr.github.io/lithog
 - [2024] **Effect of Cl<sub>2</sub> Radical on Dry Development of Spin-Coated Metal Oxide Resist** *ACS Applied Materials & Interfaces* [[paper](https://doi.org/10.1021/acsami.4c10523)]
 - [2024] **A Comparison of the Spatial Statistics of Random and Defined-Sequence Photoresist Films** [[paper](https://arxiv.org/abs/2409.15358)]
 - [2024] **Operando Ultrafast Damage-free Diffraction-Enhanced X-ray Absorption Spectroscopy for Chemical Reactivity of Polymer in Solvents** [[paper](https://arxiv.org/abs/2410.00268)]
+- [2024] **A Review of Literature on Memory Structures** *Wiley eBooks* [[paper](https://dx.doi.org/10.1002/9781394253975.ch9)]
 - [2024] **Fabrication of low-loss lithium niobate on insulator waveguides on the wafer scale** [[paper](https://arxiv.org/abs/2407.09208)]
+- [2024] **III-V Nanotexturing for Improved Light Trapping and Reduced Costs** *Conference record of the IEEE Photovoltaic Specialists Conference* [[paper](https://doi.org/10.1109/pvsc57443.2024.10749322)]
 - [2024] **Photoemission Spectroscopy on photoresist materials: A protocol for analysis of radiation sensitive materials** [[paper](https://arxiv.org/abs/2406.05148)]
 - [2024] **A Photoinitiator-Grafted Photoresist for Direct In Situ Lithography of Perovskite Quantum Dots** *ACS Applied Nano Materials* [[paper](https://doi.org/10.1021/acsanm.3c06297)]
 - [2024] **A novel non-chemically amplified resist based on polystyrene-iodonium derivatives for electron beam lithography** *Nanotechnology* [[paper](https://doi.org/10.1088/1361-6528/ad3c4c)]
 - [2024] **Mitigating waveguide loss in Ge–Sb–Se chalcogenide glass photonics** *Journal of Physics D Applied Physics* [[paper](https://doi.org/10.1088/1361-6463/ad43f5)]
+- [2024] **Interlayer 3D-EPE analysis using contour distance from design with high landing energy SEM imaging on advanced logic devices** *Metrology, Inspection, and Process Control XXXVI* [[paper](https://doi.org/10.1117/12.3010831)]
 - [2024] **7.4 nm linewidth Pt nanowires by electron-beam lithography using non-chemically amplified positive-tone resist and post-exposure bake** *Japanese Journal of Applied Physics* [[paper](https://doi.org/10.35848/1347-4065/ad369e)]
 - [2024] **Line-edge-roughness characterization of photomask patterns and lithography-printed patterns** *Precision Engineering* [[paper](https://doi.org/10.1016/j.precisioneng.2024.02.006)]
 - [2024] **Photoresist process simulation to study line edge roughness** [[paper](https://doi.org/10.1117/12.3010734)]
@@ -1950,6 +2305,7 @@ Full paper list: [GitHub Pages site](https://tobias-weiss-ai-xr.github.io/lithog
 - [2024] **Multi‐ and Gray‐Scale Thermal Lithography of Silk Fibroin as Water‐Developable Resist for Micro and Nanofabrication** *Advanced Science* [[paper](https://doi.org/10.1002/advs.202303518)]
 - [2024] **Grayscale control of local magnetic properties with direct-write laser annealing** [[paper](https://arxiv.org/abs/2401.09314)]
 - [2024] **Angle-Resolved XPS Depth Profiling for Extreme Ultraviolet (EUV) Lithography Optics Research – Monoatomic vs Cluster Ion Source** *TNO Repository* [[paper](https://api.openalex.org/works/W7132476863)]
+- [2024] **基于相变薄膜高分辨激光直写光刻研究进展（特邀）** *Chinese Journal of Lasers* [[paper](https://doi.org/10.3788/cjl240577)]
 
 ##### 2023
 
@@ -2012,10 +2368,14 @@ Full paper list: [GitHub Pages site](https://tobias-weiss-ai-xr.github.io/lithog
 
 ##### 2026
 
+- [2026] **Low-Power Digital Circuits Architectures Based on GAA FETs for AI and ML Applications: A Review of Trends and Perspectives** *IEEE International Conference of Electron Devices Society Kolkata Chapter (EDKCON)* [[paper](https://doi.org/10.1109/edkcon70011.2026.11840319)]
 - [2026] **AIMS AutoAnalysis: the highly utilized standard for automated defect review on aerial images** *European Mask and Lithography Conference (EMLC)* [[paper](https://doi.org/10.1117/12.3114536)]
 - [2026] **Managing DCA Architectural Violations in Large-Scale Industrial Software** *Lecture notes in computer science* [[paper](https://doi.org/10.1007/978-3-032-39236-7_28)]
+- [2026] **Contour-based metrology and feature classification of curvilinear EUV mask patterns for 0.55-NA lithography** *SPIE Photomask Technology Conference* [[paper](https://doi.org/10.1117/12.3125648)]
 - [2026] **Mask-side Hyper-NA Fourier-Ptychographic EUV photomask imaging** *Journal of Micro/Nanopatterning Materials and Metrology* [[paper](https://doi.org/10.1117/1.jmm.25.4.041802)]
 - [2026] **Nano-precision controllable manufacturing technology of fused silica for high-performance photonic and laser optical systems** *Optical and Quantum Electronics* [[paper](https://doi.org/10.1007/s11082-026-09043-4)]
+- [2026] **The Evolution, Challenges, and Cutting-Edge Breakthroughs in Wafer Lithography Technology** *MATEC Web of Conferences* [[paper](https://doi.org/10.1051/matecconf/202642404016)]
+- [2026] **In-situ non-thermal plasma cleaning for large-aperture optics: Mechanisms, challenges, and applications** *Surfaces and Interfaces* [[paper](https://doi.org/10.1016/j.surfin.2026.110300)]
 - [2026] **Resists in modern lithography: from deep ultraviolet to X-rays** *Russian Chemical Reviews* [[paper](https://doi.org/10.59761/rcr5199)]
 - [2026] **Beyond Resolution: Recent Progress and Industrial Challenges of Nanoimprint Lithography for Advanced Semiconductor Manufacturing** *X-Disciplinarity* [[paper](https://doi.org/10.63174/xdi.nzlb4235)]
 - [2026] **Mechanisms of Film-Formation-Related Defects in EUV Photoresists for Sub-3 nm Nodes and Synergistic Materials–Process–Intelligence Co-Optimization** *Micromachines* [[paper](https://doi.org/10.3390/mi17070864)]
@@ -2048,12 +2408,16 @@ Full paper list: [GitHub Pages site](https://tobias-weiss-ai-xr.github.io/lithog
 - [2025] **Application of Photolithography in Integrated Circuits** *Applied and Computational Engineering* [[paper](https://doi.org/10.54254/2755-2721/2025.20005)]
 - [2025] **Mask defects characterization techniques based on synchrotron radiation extreme ultraviolet light source** *Acta Physica Sinica* [[paper](https://doi.org/10.7498/aps.74.20250864)]
 - [2025] **Advancing Semiconductor Nanofabrication through Self-Assembly** *Journal of The Adhesion Society of Japan* [[paper](https://doi.org/10.11618/adhesion.61.116)]
+- [2025] **极紫外多层膜表面污染与清洗技术研究进展** *Laser & Optoelectronics Progress* [[paper](https://doi.org/10.3788/lop242093)]
+- [2025] **基于类型差异的极紫外光刻胶曝光机理研究** *Laser & Optoelectronics Progress* [[paper](https://doi.org/10.3788/lop250506)]
+- [2025] **极紫外光刻中动态气体锁污染物防控的研究进展** *Acta Optica Sinica (Online)* [[paper](https://doi.org/10.3788/aosol250508)]
 
 ##### 2024
 
 - [2024] **Advanced absorber and compensation repair for EUV reticles utilizing a novel e-beam-based repair technique** [[paper](https://doi.org/10.1117/12.3038766)]
 - [2024] **Comprehensive EUV fab data management solution bridging reticle and wafer inspections** [[paper](https://dx.doi.org/10.1117/12.3033686)]
 - [2024] **Advancements and Challenges in Photomask Technologies for Semiconductor Lithography: A Comparative Review of Binary, PhaseShift, and EUV Masks** *Science and Technology of Engineering Chemistry and Environmental Protection* [[paper](https://doi.org/10.61173/yemhty34)]
+- [2024] **Elastic scattering and transport of tin ions in hydrogen gas** *Illinois Digital Environment for Access to Learning and Scholarship (University of Illinois at Urbana-Champaign)* [[paper](https://hdl.handle.net/2142/125822)]
 - [2024] **High-power EUV light sources (&gt;500w) for high throughput in next-generation EUV lithography tools** [[paper](https://doi.org/10.1117/12.3010463)]
 - [2024] **Progress in resolving mask making challenges to enable HVM curvilinear patterning** [[paper](https://dx.doi.org/10.1117/12.3014935)]
 - [2024] **Progress in Polyhedral Oligomeric Silsesquioxane (POSS) Photoresists: A Comprehensive Review across Lithographic Systems** *Polymers* [[paper](https://doi.org/10.3390/polym16060846)]
@@ -2061,6 +2425,8 @@ Full paper list: [GitHub Pages site](https://tobias-weiss-ai-xr.github.io/lithog
 - [2024] **Coater/developer-based patterning techniques to improve tight pitches towards high-NA EUV** [[paper](https://dx.doi.org/10.1117/12.3010880)]
 - [2024] **A Review of Emerging Technologies in Ultra-Smooth Surface Processing for Optical Components** *Micromachines* [[paper](https://doi.org/10.3390/mi15020178)]
 - [2024] **High-NA EUV: Prospects and Challenges and Stochastic Defects Related Manufacturing Yield Loss** [[paper](https://doi.org/10.1007/978-981-99-6649-3_20)]
+- [2024] **6.X nm下一代极紫外多层膜技术研究进展** *Chinese Journal of Lasers* [[paper](https://doi.org/10.3788/cjl231495)]
+- [2024] **极紫外探测器的研究进展** *Chinese Journal of Lasers* [[paper](https://doi.org/10.3788/cjl231569)]
 
 ##### 2023
 
