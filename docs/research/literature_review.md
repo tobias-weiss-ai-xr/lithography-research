@@ -1,7 +1,7 @@
 # Literature Review
 
-**Generated:** 2026-12-23  
-**Corpus:** 1,451 papers across 7 categories
+**Generated:** 2026-12-30  
+**Corpus:** 1,796 papers across 7 categories
 
 > Synthesis of the corpus. Category insights are grounded in title/abstract analysis of the papers themselves.
 
@@ -11,16 +11,16 @@
 
 | Rank | Category | Papers |
 |------|----------|--------|
-| 1 | Lithography Technology | 905 |
-| 2 | Materials & Optics | 216 |
-| 3 | Semiconductor Manufacturing | 200 |
-| 4 | Surveys & Reviews | 60 |
-| 5 | Lithography Equipment | 49 |
-| 6 | Geopolitics & Export Controls | 20 |
+| 1 | Lithography Technology | 1069 |
+| 2 | Semiconductor Manufacturing | 298 |
+| 3 | Materials & Optics | 269 |
+| 4 | Surveys & Reviews | 70 |
+| 5 | Lithography Equipment | 61 |
+| 6 | Geopolitics & Export Controls | 28 |
 | 7 | Market & Economics | 1 |
 
 **Time span:** 1990–2026 (median year 2015)
-**Dominant aspects:** EUV Lithography (835), General (323), Nanoimprint Lithography (230)
+**Dominant aspects:** EUV Lithography (992), General (429), Nanoimprint Lithography (301)
 
 ---
 
@@ -28,12 +28,12 @@
 
 | Category | Total | Last 12m | Prior 12m | Growth | 12-m share | Papers/mo |
 |----------|------:|---------:|----------:|-------:|----------:|----------:|
-| Technology | 905 | 485 | 175 | +177% | 54% | 40.4 |
-| Manufacturing | 200 | 98 | 54 | +82% | 49% | 8.2 |
-| Survey | 60 | 23 | 16 | +44% | 38% | 1.9 |
-| Geopolitics | 20 | 16 | 0 | — | 80% | 1.3 |
-| Materials | 216 | 77 | 63 | +22% | 36% | 6.4 |
-| Equipment | 49 | 18 | 17 | +6% | 37% | 1.5 |
+| Geopolitics | 28 | 23 | 1 | +2200% | 82% | 1.9 |
+| Technology | 1069 | 539 | 243 | +122% | 50% | 44.9 |
+| Manufacturing | 298 | 136 | 99 | +37% | 46% | 11.3 |
+| Survey | 70 | 27 | 19 | +42% | 39% | 2.2 |
+| Equipment | 61 | 26 | 19 | +37% | 43% | 2.2 |
+| Materials | 269 | 99 | 83 | +19% | 37% | 8.2 |
 | Market | 1 | 0 | 1 | -100% | 0% | 0.0 |
 
 ---
@@ -49,7 +49,7 @@
 | `geopolitics/nanoimprint` | 1 |
 | `market/euv` | 1 |
 | `geopolitics/duv` | 1 |
-| `equipment/nanoimprint` | 2 |
+| `equipment/nanoimprint` | 3 |
 
 ---
 
@@ -58,7 +58,7 @@
 
 ### Lithography Technology (`technology`)
 
-**Corpus size:** 905 papers
+**Corpus size:** 1069 papers
 
 **Recent papers:**
 
@@ -68,63 +68,63 @@
 
 ---
 
-### Materials & Optics (`materials`)
+### Semiconductor Manufacturing (`manufacturing`)
 
-**Corpus size:** 216 papers
+**Corpus size:** 298 papers
 
 **Recent papers:**
 
-- [2026-11] Effect of photoacid generator loading and quencher on development pathways in a model chemicall — https://doi.org/10.1117/1.jmm.26.1.011204
-- [2026-11] Minimizing line/space pattern defects and roughness of indium nitrate resists through environme — https://doi.org/10.1117/1.jmm.26.1.011202
-- [2026-11] Coordinating Photoacid Generators Enable Site-Defined Metal–Oxo Cluster Lithography — https://doi.org/10.1021/acsnano.6c17157
+- [2026-12] Beyond Transistor Scaling: Is System-Level Scaling the Next Semiconductor Paradigm? — https://doi.org/10.70267/ic-ccet.2026.25.129135
+- [2026-12] Chiplets in Perspective: A Comprehensive Review of Emerging Trends, Challenges, and Innovations — https://azojete.com.ng/index.php/azojete/article/view/1448
+- [2026-11] Why Is IC Manufacturing so Difficult? — https://doi.org/10.1201/9781003767091-3
 
 ---
 
-### Semiconductor Manufacturing (`manufacturing`)
+### Materials & Optics (`materials`)
 
-**Corpus size:** 200 papers
+**Corpus size:** 269 papers
 
 **Recent papers:**
 
-- [2026-11] Why Is IC Manufacturing so Difficult? — https://doi.org/10.1201/9781003767091-3
-- [2026-11] Physics-informed simulation and attention-augmented deep learning for nanoscale defect detectio — https://doi.org/10.1007/s10845-026-03007-x
-- [2026-11] A Comprehensive Review of Statistical Process Control in Semiconductor Manufacturing: From Clas — https://doi.org/10.3390/asi9110240
+- [2026-12] Rectifying Tight-Pitch Patterns via Directed Self-Assembly of Block Copolymer Thin Films — https://doi.org/10.1021/acsami.6c14652
+- [2026-12] Parallel stochastic reaction–diffusion simulation of post-exposure bake in chemically amplified — https://doi.org/10.1117/1.jmm.26.1.011209
+- [2026-12] Improving the laser-induced damage threshold of dielectric pulse compression gratings for fusio — https://doi.org/10.1117/12.3121929
 
 ---
 
 ### Surveys & Reviews (`survey`)
 
-**Corpus size:** 60 papers
+**Corpus size:** 70 papers
 
 **Recent papers:**
 
 - [2026-11] Architecting the intelligent fab: Machine learning frameworks for next-generation semiconductor — https://doi.org/10.1016/j.rcim.2026.103462
+- [2026-11] Low-Power Digital Circuits Architectures Based on GAA FETs for AI and ML Applications: A Review — https://doi.org/10.1109/edkcon70011.2026.11840319
 - [2026-10] AIMS AutoAnalysis: the highly utilized standard for automated defect review on aerial images — https://doi.org/10.1117/12.3114536
-- [2026-10] Managing DCA Architectural Violations in Large-Scale Industrial Software — https://doi.org/10.1007/978-3-032-39236-7_28
 
 ---
 
 ### Lithography Equipment (`equipment`)
 
-**Corpus size:** 49 papers
+**Corpus size:** 61 papers
 
 **Recent papers:**
 
 - [2026-10] The Willow Quantum-Photonic Regime Shift and the CMOS Semiconductor CapEx Cliff: Structural Fra — https://doi.org/10.5281/zenodo.23353508
 - [2026-09] Mechanical Excitation of the Changbaishan/Paektu Magma System by Punggye-ri Underground Nuclear — https://doi.org/10.5281/zenodo.22819197
-- [2026-08] Sub-Nanometer Lithography Alignment and Zero-Entropy Thermal Cancellation via 4D Spatiotemporal — https://doi.org/10.5281/zenodo.21884869
+- [2026-09] Learning-to-Wait for Interpretable Dynamic Matching — https://research.tue.nl/en/studenttheses/162c81be-a5cf-4e40-8ea1-0b592f5ca996
 
 ---
 
 ### Geopolitics & Export Controls (`geopolitics`)
 
-**Corpus size:** 20 papers
+**Corpus size:** 28 papers
 
 **Recent papers:**
 
 - [2026-11] THE ALCHEMICAL ORIGINS OF EUROPEAN PORCELAIN FROM THE SEARCH FOR GOLD TO THE BIRTH OF AN INDUST — https://doi.org/10.5281/zenodo.24170140
+- [2026-11] The semiconductor “chip war” and the reconfiguration of technological sovereignty: financial, s — https://doi.org/10.53486/sstc2026.v3.68
 - [2026-10] Rare Gases — https://doi.org/10.5281/zenodo.23462691
-- [2026-08] Navigating Geopolitical Risk: A Multi- Objective Optimization Framework for Dual-Source Procure — https://doi.org/10.61173/4tkzvx60
 
 ---
 

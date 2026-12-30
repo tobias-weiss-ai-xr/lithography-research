@@ -25536,6 +25536,32 @@
       ],
       "abstract": "In the rapidly evolving domain of semiconductor technology, the limitations of traditional planar and FinFET architectures have spurred the development of advanced transistor designs to meet the demands of high performance, improved scalability and reduced power consumption. Gate-All-Around (GAA) Field Effect Transistor (FET) technology has emerged as a promising candidate for next-generation devices, offering superior electrostatic control, improved channel modulation, and enhanced short-channel performance. This review provides a comprehensive examination of the challenges involved in integration in integrating GAA FETs into commercial manufacturing, along with the opportunities they offer for advanced semiconductor technologies. A systematic literature survey and comparative analysis of recent experimental and simulation-based studies were conducted, focusing on device architecture, fabrication techniques, material innovations, and process scalability. Industry roadmaps, fabrication case studies, and research prototypes were critically assessed to identify prevailing trends and gaps. The review identifies key integration hurdles, including fabrication complexity in nanosheet/ nanowire channel formation, process variability, material compatibility constraints (e.g., high-κ dielectrics, metal gates), and challenges in aligning with existing CMOS process flows. Potential opportunities are highlighted in the areas of 3D integration, heterogeneous material adoption, and novel patterning methods such as EUV lithography. Addressing integration challenges through innovative process engineering, advanced materials research, and collaborative standardization will be critical to realizing the full potential of GAA FETs. Successful large-scale deployment could significantly enhance the efficiency, performance and functionality of the future electronic devices, enabling breakthroughs in high-performance computing, mobile electronics, and artificial intelligence hardware. This review emphasizes that overcoming these barriers is essential for GAA FETs to become the cornerstone of next generation semiconductor technology beyond FinFETs.",
       "venue": "IEEE International Conference of Electron Devices Society Kolkata Chapter (EDKCON)"
+    },
+    {
+      "title": "ETCH-FREE & UV-FREE nanoimprint lithography for high-damage-threshold laser optics: coatings, moth-eye structures, and diffraction gratings",
+      "date": "2026-12",
+      "url": "https://doi.org/10.1117/12.3123200",
+      "category": "technology",
+      "subcategory": "nanoimprint",
+      "authors": [
+        "Marco Abbarchi"
+      ],
+      "abstract": "High-power laser systems demand optical components that simultaneously deliver extreme laser-induced damage thresholds, near-unity transmission, and wafer-scale manufacturability, requirements that conventional vacuum-deposited thin-film technologies fundamentally struggle to meet. SOLNIL addresses this challenge through a sol-gel inorganic resin platform combined with etch-free nano-imprint lithography, enabling the direct, scalable fabrication of three families of laser optics from a single foundry-compatible process. Inorganic SiO₂ thin-film coatings, free of vacuum-deposition-induced microstructural defects, achieve LIDT values exceeding 22 J/cm² in the UV. Moth-eye anti-reflection structures, directly imprinted in ultra-low-index SiO₂ (n ≈ 1.12), create a graded effective-medium transition that eliminates interface field enhancement, delivering broadband transmission above 99.9% and LIDT reaching 70 J/cm². High-efficiency diffraction gratings, patterned in SiO₂ and TiO₂. without plasma etching, avoid the sub-surface damage layer that initiates laser-induced failure.",
+      "venue": "SPIE Laser Damage Symposium: Laser-Induced Damage in Optical Materials"
+    },
+    {
+      "title": "Improving the laser-induced damage threshold of dielectric pulse compression gratings for fusion laser systems",
+      "date": "2026-12",
+      "url": "https://doi.org/10.1117/12.3121929",
+      "category": "materials",
+      "subcategory": "general",
+      "authors": [
+        "Martin Heusinger",
+        "Jana Paeschke",
+        "Steffen Wilbrandt"
+      ],
+      "abstract": "Dielectric pulse compression gratings are key components in high-power laser systems for inertial confinement fusion. Their performance is critically determined by both diffraction efficiency and laser-induced damage threshold (LIDT). While electron-beam lithography and reactive ion etching enable highly efficient grating designs, nanostructuring and etching can introduce defects, residual contamination, and surface or line-edge roughness that locally enhance absorption and scattering and reduce LIDT. Within the German joint project PriFUSIO, we investigate grating designs and post-processing methods to mitigate these limitations. The grating design is optimized not only for maximum diffraction efficiency but also for a reduced electric-field distribution inside the high-index material. It is shown that at a wavelength of 1030nm, s-polarization, and an angle of incidence (AOI) of 59°, a classical efficiency-optimized design exhibits relative electric-field values of 79.2% in SiO₂ and 31.0% in Ta₂O₅, whereas an LIDT-driven design reduces the field in Ta₂O₅ to 18.9% while maintaining a simulated-1st-order efficiency above approximately 98% in the presented 1020 – 1040nm design window. LIDT measurements at 8ns pulse duration and 103nm using the last-intact-spot method yield an LIS-LIDT of 16.6 J/cm² for the investigated non-optimized grating. At the time of writing the proceeding, the post-processing steps were ongoing, and the results will be presented in the future.",
+      "venue": "SPIE Laser Damage Symposium: Laser-Induced Damage in Optical Materials"
     }
   ]
 }

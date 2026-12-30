@@ -1117,6 +1117,7 @@ Full paper list: [GitHub Pages site](https://tobias-weiss-ai-xr.github.io/lithog
 - [2026] **Kinetic and Interfacial Control of Pattern Fidelity in Nanoimprint Lithography** *ACS Applied Materials & Interfaces* [[paper](https://doi.org/10.1021/acsami.6c20342)]
 - [2026] **Nanoimprint Lithography for Creating 2.5D Microoptical and Optoelectronic Elements** *Bulletin of the Russian Academy of Sciences: Physics* [[paper](https://doi.org/10.1134/s106287382670245x)]
 - [2026] **Amino-functionalized dextran palmitate films for thermal nanoimprint lithography and topography-guided cell organization** *Carbohydrate Polymer Technologies and Applications* [[paper](https://doi.org/10.1016/j.carpta.2026.101307)]
+- [2026] **ETCH-FREE & UV-FREE nanoimprint lithography for high-damage-threshold laser optics: coatings, moth-eye structures, and diffraction gratings** *SPIE Laser Damage Symposium: Laser-Induced Damage in Optical Materials* [[paper](https://doi.org/10.1117/12.3123200)]
 - [2026] **Tape-assisted subtractive nanoimprint lithography of aluminum nanohole metasurfaces for chip-scale spectral sensing** *Sensors and Actuators B Chemical* [[paper](https://doi.org/10.1016/j.snb.2026.141174)]
 - [2026] **Additional file 1 of Mid-IR diffraction gratings fabricated via nanoimprint lithography for chirped pulse amplification** *Figshare* [[paper](https://doi.org/10.6084/m9.figshare.34919600)]
 - [2026] **Additive fabrication of nickel wire-grid polarizers by nanoimprint-guided electroforming** *Precision Engineering* [[paper](https://doi.org/10.1016/j.precisioneng.2026.10.033)]
@@ -2214,6 +2215,7 @@ Full paper list: [GitHub Pages site](https://tobias-weiss-ai-xr.github.io/lithog
 ##### 2026
 
 - [2026] **Parallel stochastic reaction–diffusion simulation of post-exposure bake in chemically amplified resists: a GPU-based time-driven method** *Journal of Micro/Nanopatterning, Materials, and Metrology* [[paper](https://doi.org/10.1117/1.jmm.26.1.011209)]
+- [2026] **Improving the laser-induced damage threshold of dielectric pulse compression gratings for fusion laser systems** *SPIE Laser Damage Symposium: Laser-Induced Damage in Optical Materials* [[paper](https://doi.org/10.1117/12.3121929)]
 - [2026] **Minimizing line/space pattern defects and roughness of indium nitrate resists through environmental control** *Journal of Micro/Nanopatterning Materials and Metrology* [[paper](https://doi.org/10.1117/1.jmm.26.1.011202)]
 - [2026] **Coordinating Photoacid Generators Enable Site-Defined Metal–Oxo Cluster Lithography** *ACS Nano* [[paper](https://doi.org/10.1021/acsnano.6c17157)]
 - [2026] **Factors influencing the determination of molecular weight and its distribution of KrF photoresist resin by GPC** *International Conference on New Materials, Machinery, and Vehicle Engineering (NMMVE)* [[paper](https://doi.org/10.1117/12.3133879)]
