@@ -4,7 +4,7 @@
       "id": 0,
       "term": "Lithography Technology",
       "kind": "taxonomy",
-      "df": 1068
+      "df": 1069
     },
     {
       "id": 1,
@@ -16,7 +16,7 @@
       "id": 2,
       "term": "Materials & Optics",
       "kind": "taxonomy",
-      "df": 268
+      "df": 269
     },
     {
       "id": 3,
@@ -393,6 +393,6 @@
   "stats": {
     "concepts": 27,
     "edges": 45,
-    "papers": 1794
+    "papers": 1796
   }
 }

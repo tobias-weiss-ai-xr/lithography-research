@@ -1,14 +1,14 @@
 # Concept Map — Knowledge Graph of the Corpus
 
-**Generated:** 27 concepts, 45 relationships from 1794 papers. Edges = co-occurrence (shared papers).
+**Generated:** 27 concepts, 45 relationships from 1796 papers. Edges = co-occurrence (shared papers).
 
 ## Top concepts
 
 | Concept | Kind | Papers |
 |----------|------|--------|
-| Lithography Technology | taxonomy | 1068 |
+| Lithography Technology | taxonomy | 1069 |
 | Semiconductor Manufacturing | taxonomy | 298 |
-| Materials & Optics | taxonomy | 268 |
+| Materials & Optics | taxonomy | 269 |
 | framework | curated | 195 |
 | Surveys & Reviews | taxonomy | 70 |
 | Lithography Equipment | taxonomy | 61 |
