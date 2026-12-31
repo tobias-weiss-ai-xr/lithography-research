@@ -1431,6 +1431,7 @@ Full paper list: [GitHub Pages site](https://tobias-weiss-ai-xr.github.io/lithog
 ##### 2026
 
 - [2026] **LithoNet-OPC: A Lightweight Physics-Informed Neural Framework for Sub-Millisecond Lithography Hotspot Detection and Optical Proximity Correction** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.25051727)]
+- [2026] **Curvilinear OPC via Diffeomorphic Deformation** *Asia and South Pacific Design Automation Conference (ASP-DAC)* [[paper](https://doi.org/10.1145/3840404.3848308)]
 - [2026] **Plasmonic Lithography Optical Proximity Correction Method Based on Decomposed Machine Learning Fast Imaging Model** *Figshare* [[paper](https://doi.org/10.6084/m9.figshare.c.8764140)]
 - [2026] **Efficient angle-aware differentiable Mask3D modeling for inverse lithography** *Optics Express* [[paper](https://doi.org/10.1364/oe.615526)]
 - [2026] **36.5 W high-power 976 nm first-order DFB semiconductor diode** *Optics & Laser Technology* [[paper](https://doi.org/10.1016/j.optlastec.2026.116555)]

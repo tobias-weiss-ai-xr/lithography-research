@@ -1,7 +1,7 @@
 # Literature Review
 
-**Generated:** 2026-12-30  
-**Corpus:** 1,796 papers across 7 categories
+**Generated:** 2026-12-31  
+**Corpus:** 1,797 papers across 7 categories
 
 > Synthesis of the corpus. Category insights are grounded in title/abstract analysis of the papers themselves.
 
@@ -11,7 +11,7 @@
 
 | Rank | Category | Papers |
 |------|----------|--------|
-| 1 | Lithography Technology | 1069 |
+| 1 | Lithography Technology | 1070 |
 | 2 | Semiconductor Manufacturing | 298 |
 | 3 | Materials & Optics | 269 |
 | 4 | Surveys & Reviews | 70 |
@@ -20,7 +20,7 @@
 | 7 | Market & Economics | 1 |
 
 **Time span:** 1990–2026 (median year 2015)
-**Dominant aspects:** EUV Lithography (992), General (429), Nanoimprint Lithography (301)
+**Dominant aspects:** EUV Lithography (992), General (430), Nanoimprint Lithography (301)
 
 ---
 
@@ -29,7 +29,7 @@
 | Category | Total | Last 12m | Prior 12m | Growth | 12-m share | Papers/mo |
 |----------|------:|---------:|----------:|-------:|----------:|----------:|
 | Geopolitics | 28 | 23 | 1 | +2200% | 82% | 1.9 |
-| Technology | 1069 | 539 | 243 | +122% | 50% | 44.9 |
+| Technology | 1070 | 540 | 243 | +122% | 50% | 45.0 |
 | Manufacturing | 298 | 136 | 99 | +37% | 46% | 11.3 |
 | Survey | 70 | 27 | 19 | +42% | 39% | 2.2 |
 | Equipment | 61 | 26 | 19 | +37% | 43% | 2.2 |
@@ -58,7 +58,7 @@
 
 ### Lithography Technology (`technology`)
 
-**Corpus size:** 1069 papers
+**Corpus size:** 1070 papers
 
 **Recent papers:**
 

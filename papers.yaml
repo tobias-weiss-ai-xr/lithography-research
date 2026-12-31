@@ -51182,3 +51182,29 @@ papers:
     the proceeding, the post-processing steps were ongoing, and the results will be
     presented in the future.
   venue: 'SPIE Laser Damage Symposium: Laser-Induced Damage in Optical Materials'
+- title: Curvilinear OPC via Diffeomorphic Deformation
+  date: 2026-12
+  url: https://doi.org/10.1145/3840404.3848308
+  category: technology
+  subcategory: general
+  authors:
+  - Silin Chen
+  - Kangjian Di
+  - Jiale Li
+  abstract: Recently, curvilinear masks have demonstrated superior lithographic fidelity
+    and process robustness compared with traditional Manhattan masks. However, most
+    existing curvilinear mask optimization methods are based on pixel-wise optical
+    proximity correction (OPC), known as inverse lithography technology (ILT), which
+    is computationally expensive and poses significant challenges for mask manufacturability.
+    This paper presents DeformOPC, a novel framework for curvilinear mask optimization
+    based on a diffeomorphism deformation algorithm. It formulates mask optimization
+    as a differentiable deformation that transforms the original Manhattan layout
+    into a curvilinear pattern. To maintain manufacturability, the deformation is
+    constrained to preserve diffeomorphism by optimizing a stationary velocity field
+    (SVF). The SVF is differentiably integrated into pattern deformation using the
+    scaling-and-squaring method. Unlike pixel-based OPC, DeformOPC optimizes only
+    the boundary velocity field of the layout pattern, ensuring topological stability
+    while substantially reducing optimization complexity. Extensive experimental results
+    demonstrate that DeformOPC efficiently produces curvilinear masks with enhanced
+    lithographic performance.
+  venue: Asia and South Pacific Design Automation Conference (ASP-DAC)

@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "total_papers": 1796,
+    "total_papers": 1797,
     "generated_date": "2026-12",
     "taxonomy": {
       "categories": 7,
@@ -21,13 +21,13 @@
     "market": 1,
     "materials": 269,
     "survey": 70,
-    "technology": 1069
+    "technology": 1070
   },
   "by_subcategory": {
     "china": 16,
     "duv": 18,
     "euv": 992,
-    "general": 429,
+    "general": 430,
     "high-na": 13,
     "multi-patterning": 27,
     "nanoimprint": 301
@@ -52,7 +52,7 @@
     "2023": 95,
     "2024": 378,
     "2025": 484,
-    "2026": 809
+    "2026": 810
   },
   "by_cell": {
     "technology/euv": 663,
@@ -60,7 +60,7 @@
     "manufacturing/general": 220,
     "materials/euv": 161,
     "materials/general": 101,
-    "technology/general": 79,
+    "technology/general": 80,
     "survey/euv": 63,
     "manufacturing/euv": 53,
     "equipment/euv": 41,
@@ -113,7 +113,7 @@
     },
     {
       "keyword": "optical proximity correction",
-      "papers": 33
+      "papers": 34
     },
     {
       "keyword": "line edge roughness",
@@ -139,13 +139,13 @@
     {
       "id": "technology",
       "name": "Technology",
-      "total": 1069,
-      "recent": 539,
+      "total": 1070,
+      "recent": 540,
       "prior": 243,
-      "growth_pct": 121.8,
-      "recent_share": 0.504,
-      "papers_per_month": 44.9,
-      "score": 172.2
+      "growth_pct": 122.2,
+      "recent_share": 0.505,
+      "papers_per_month": 45.0,
+      "score": 172.7
     },
     {
       "id": "manufacturing",
@@ -260,7 +260,7 @@
       "2023": 55,
       "2024": 231,
       "2025": 252,
-      "2026": 518
+      "2026": 519
     }
   },
   "keyword_bursts": [
@@ -290,7 +290,7 @@
       "recent": 187,
       "total": 330,
       "burst_score": 1.2,
-      "recent_share": 0.22
+      "recent_share": 0.2197
     },
     {
       "keyword": "immersion",
@@ -304,21 +304,21 @@
       "recent": 131,
       "total": 299,
       "burst_score": 0.93,
-      "recent_share": 0.1541
+      "recent_share": 0.1539
     },
     {
       "keyword": "optical proximity correction",
-      "recent": 33,
-      "total": 99,
-      "burst_score": 0.7,
-      "recent_share": 0.0388
+      "recent": 34,
+      "total": 100,
+      "burst_score": 0.72,
+      "recent_share": 0.04
     },
     {
       "keyword": "line edge roughness",
       "recent": 36,
       "total": 119,
       "burst_score": 0.64,
-      "recent_share": 0.0424
+      "recent_share": 0.0423
     },
     {
       "keyword": "anamorphic",
@@ -330,7 +330,7 @@
   ],
   "source_breakdown": {
     "arxiv": 342,
-    "doi": 1405,
+    "doi": 1406,
     "other": 49
   },
   "venues": [

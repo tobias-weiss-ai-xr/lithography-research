@@ -1,7 +1,7 @@
 # Trends (12-Month View)
 
-**Generated:** 2026-12-30  
-**Window:** since 2025-12 — 850 of 1796 papers
+**Generated:** 2026-12-31  
+**Window:** since 2025-12 — 851 of 1797 papers
 
 ## 🔥 Keyword Bursts
 
@@ -13,7 +13,7 @@
 | nanoimprint | 187 | 330 | 1.2× |
 | immersion | 18 | 33 | 1.2× |
 | photoresist | 131 | 299 | 0.9× |
-| optical proximity correction | 33 | 99 | 0.7× |
+| optical proximity correction | 34 | 100 | 0.7× |
 | line edge roughness | 36 | 119 | 0.6× |
 | anamorphic | 14 | 50 | 0.6× |
 
