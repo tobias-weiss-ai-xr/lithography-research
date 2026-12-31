@@ -5,7 +5,7 @@
       "term": "Lithography Technology",
       "kind": "taxonomy",
       "seed": true,
-      "df": 1069,
+      "df": 1070,
       "match": {
         "type": "field",
         "field": "category",
@@ -17,7 +17,7 @@
         "technology/general",
         "technology/multi-patterning"
       ],
-      "papers": 1069
+      "papers": 1070
     },
     {
       "term": "Semiconductor Manufacturing",
@@ -59,14 +59,14 @@
       "term": "framework",
       "kind": "curated",
       "seed": true,
-      "df": 195,
+      "df": 196,
       "match": {
         "type": "text",
         "forms": [
           "framework"
         ]
       },
-      "papers": 195,
+      "papers": 196,
       "top_cells": [
         "technology/euv",
         "manufacturing/general",

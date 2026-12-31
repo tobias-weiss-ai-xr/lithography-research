@@ -1,15 +1,15 @@
 # Concept Graph Analysis
 
-**Generated:** 27 nodes, 45 edges, 1 components, 1 communities (modularity -53.753). Edges = co-occurrence.
+**Generated:** 27 nodes, 45 edges, 1 components, 1 communities (modularity -54.011). Edges = co-occurrence.
 
 ## Top hubs (by PageRank)
 
-- **framework** — PR 0.2542, degree 13, df 195
-- **Lithography Technology** — PR 0.2062, degree 9, df 1069
-- **Semiconductor Manufacturing** — PR 0.0999, degree 8, df 298
-- **quantitative** — PR 0.0837, degree 10, df 54
-- **dataset** — PR 0.0594, degree 6, df 35
-- **benchmark** — PR 0.0444, degree 7, df 24
+- **framework** — PR 0.2545, degree 13, df 196
+- **Lithography Technology** — PR 0.2067, degree 9, df 1070
+- **Semiconductor Manufacturing** — PR 0.0997, degree 8, df 298
+- **quantitative** — PR 0.0835, degree 10, df 54
+- **dataset** — PR 0.0593, degree 6, df 35
+- **benchmark** — PR 0.0443, degree 7, df 24
 - **Materials & Optics** — PR 0.0386, degree 4, df 269
 - **experiment** — PR 0.0327, degree 5, df 24
 - **case study** — PR 0.0322, degree 6, df 13

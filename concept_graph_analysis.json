@@ -4,18 +4,18 @@
     "edges": 45,
     "components": 1,
     "communities": 1,
-    "modularity": -53.7533
+    "modularity": -54.0106
   },
   "nodes": [
     {
       "id": 3,
       "term": "framework",
       "kind": "curated",
-      "df": 195,
+      "df": 196,
       "degree": 13,
-      "weighted_degree": 253,
+      "weighted_degree": 254,
       "degree_centrality": 0.5,
-      "pagerank": 0.254158,
+      "pagerank": 0.254529,
       "betweenness": 35.8513,
       "clustering": 0.3077
     },
@@ -23,11 +23,11 @@
       "id": 0,
       "term": "Lithography Technology",
       "kind": "taxonomy",
-      "df": 1069,
+      "df": 1070,
       "degree": 9,
-      "weighted_degree": 211,
+      "weighted_degree": 212,
       "degree_centrality": 0.3462,
-      "pagerank": 0.206235,
+      "pagerank": 0.206691,
       "betweenness": 12.4605,
       "clustering": 0.3611
     },
@@ -39,7 +39,7 @@
       "degree": 8,
       "weighted_degree": 98,
       "degree_centrality": 0.3077,
-      "pagerank": 0.099889,
+      "pagerank": 0.099703,
       "betweenness": 9.1058,
       "clustering": 0.3571
     },
@@ -51,7 +51,7 @@
       "degree": 10,
       "weighted_degree": 79,
       "degree_centrality": 0.3846,
-      "pagerank": 0.083673,
+      "pagerank": 0.083521,
       "betweenness": 13.1846,
       "clustering": 0.3778
     },
@@ -63,7 +63,7 @@
       "degree": 6,
       "weighted_degree": 58,
       "degree_centrality": 0.2308,
-      "pagerank": 0.059381,
+      "pagerank": 0.059271,
       "betweenness": 1.2122,
       "clustering": 0.8
     },
@@ -75,7 +75,7 @@
       "degree": 7,
       "weighted_degree": 40,
       "degree_centrality": 0.2692,
-      "pagerank": 0.044396,
+      "pagerank": 0.044318,
       "betweenness": 2.1622,
       "clustering": 0.7143
     },
@@ -87,7 +87,7 @@
       "degree": 4,
       "weighted_degree": 33,
       "degree_centrality": 0.1538,
-      "pagerank": 0.038636,
+      "pagerank": 0.038572,
       "betweenness": 1.0872,
       "clustering": 0.6667
     },
@@ -99,7 +99,7 @@
       "degree": 5,
       "weighted_degree": 27,
       "degree_centrality": 0.1923,
-      "pagerank": 0.03273,
+      "pagerank": 0.032679,
       "betweenness": 1.075,
       "clustering": 0.6
     },
@@ -111,7 +111,7 @@
       "degree": 6,
       "weighted_degree": 20,
       "degree_centrality": 0.2308,
-      "pagerank": 0.032193,
+      "pagerank": 0.032158,
       "betweenness": 3.1677,
       "clustering": 0.4667
     },
@@ -123,7 +123,7 @@
       "degree": 3,
       "weighted_degree": 22,
       "degree_centrality": 0.1154,
-      "pagerank": 0.027806,
+      "pagerank": 0.027761,
       "betweenness": 0.125,
       "clustering": 0.6667
     },
@@ -135,7 +135,7 @@
       "degree": 4,
       "weighted_degree": 13,
       "degree_centrality": 0.1538,
-      "pagerank": 0.024421,
+      "pagerank": 0.024398,
       "betweenness": 0.1667,
       "clustering": 0.8333
     },
@@ -147,7 +147,7 @@
       "degree": 5,
       "weighted_degree": 12,
       "degree_centrality": 0.1923,
-      "pagerank": 0.022926,
+      "pagerank": 0.022904,
       "betweenness": 0.6047,
       "clustering": 0.8
     },
@@ -159,7 +159,7 @@
       "degree": 3,
       "weighted_degree": 12,
       "degree_centrality": 0.1154,
-      "pagerank": 0.021257,
+      "pagerank": 0.021235,
       "betweenness": 0.1667,
       "clustering": 0.6667
     },
@@ -171,7 +171,7 @@
       "degree": 3,
       "weighted_degree": 10,
       "degree_centrality": 0.1154,
-      "pagerank": 0.020682,
+      "pagerank": 0.020663,
       "betweenness": 1.6722,
       "clustering": 0.3333
     },
@@ -183,7 +183,7 @@
       "degree": 3,
       "weighted_degree": 10,
       "degree_centrality": 0.1154,
-      "pagerank": 0.020536,
+      "pagerank": 0.020517,
       "betweenness": 0.9583,
       "clustering": 0.0
     },
@@ -195,7 +195,7 @@
       "degree": 1,
       "weighted_degree": 2,
       "degree_centrality": 0.0385,
-      "pagerank": 0.011083,
+      "pagerank": 0.011079,
       "betweenness": 0.0,
       "clustering": 0.0
     },
