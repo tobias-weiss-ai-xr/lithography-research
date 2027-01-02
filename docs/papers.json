@@ -25576,6 +25576,70 @@
       ],
       "abstract": "Recently, curvilinear masks have demonstrated superior lithographic fidelity and process robustness compared with traditional Manhattan masks. However, most existing curvilinear mask optimization methods are based on pixel-wise optical proximity correction (OPC), known as inverse lithography technology (ILT), which is computationally expensive and poses significant challenges for mask manufacturability. This paper presents DeformOPC, a novel framework for curvilinear mask optimization based on a diffeomorphism deformation algorithm. It formulates mask optimization as a differentiable deformation that transforms the original Manhattan layout into a curvilinear pattern. To maintain manufacturability, the deformation is constrained to preserve diffeomorphism by optimizing a stationary velocity field (SVF). The SVF is differentiably integrated into pattern deformation using the scaling-and-squaring method. Unlike pixel-based OPC, DeformOPC optimizes only the boundary velocity field of the layout pattern, ensuring topological stability while substantially reducing optimization complexity. Extensive experimental results demonstrate that DeformOPC efficiently produces curvilinear masks with enhanced lithographic performance.",
       "venue": "Asia and South Pacific Design Automation Conference (ASP-DAC)"
+    },
+    {
+      "title": "Novel Photoresist Materials for Extreme Ultraviolet (EUV) Lithography: A Review of Metal Oxide Resists (MORs)",
+      "date": "2026-12",
+      "url": "https://doi.org/10.54097/a2tpye84",
+      "category": "technology",
+      "subcategory": "euv",
+      "authors": [
+        "Chenkai Zhao"
+      ],
+      "abstract": "Progress towards 13.5 nm extreme ultraviolet (EUV) lithography has posed problems for conventional chemically amplified resists (CARs) due to the constraints of photon shot noise, pattern roughness, and resist sensitivity. These resists use organic polymer matrices and photoacid generators (PAGs); thus, they have poor performance in EUV due to acid diffusion blur. Tin-oxo cluster-based metal-oxide resists (MORs) offer an improved patterning option with higher optical density and localised radiation chemistry. Review of the basic physics of MOR performance, including photoionization mechanisms, secondary electron cascades, sol-gel crosslinking kinetics, and etch selectivity; also explores the present engineering obstacles to widespread application in high-volume semiconductor manufacturing.",
+      "venue": "Frontiers in Computing and Intelligent Systems"
+    },
+    {
+      "title": "Fabrication of micro/nanostructures by roll-to-plate nanoimprint lithography for surface-enhanced Raman scattering",
+      "date": "2026-01",
+      "url": "https://doi.org/10.29026/eoe.2026.260005",
+      "category": "technology",
+      "subcategory": "nanoimprint",
+      "authors": [
+        "Kunying Qin",
+        "Ke Zhang",
+        "Chi Xie"
+      ],
+      "abstract": "Scalable manufacturing of surface-enhanced Raman scattering (SERS) substrates with low cost, large area, and high uniformity remains challenging. Here, we report a fabrication strategy that combines roll-to-plate ultraviolet nanoimprint lithography (R2P-UV-NIL) with reactive ion etching (RIE), inductively coupled plasma (ICP) etching, and magnetron sputtering to produce silver-grating SERS substrates. The processing window was optimized through finite-element simulations and systematic experiments. Using rhodamine 6G as the probe molecule, the substrates achieved enhancement factors of 2.36 × 104, 1.36 × 104, and 4.99 × 104 at 1364, 1508, and 1650 cm−1, respectively. The relative standard deviation of the Raman signals remained below 13% over a large area, demonstrating excellent spatial uniformity. Finite-difference time-domain simulations further elucidated the enhancement mechanism. Near-field electromagnetic and phase-resolved charge distributions revealed that the hotspots arise from gap-plasmon coupling driven by the superposition of a transverse dipole mode and a longitudinal charge mode, consistent with the experimental observations. These results establish R2P-UV-NIL as a viable route toward the continuous, low-cost fabrication of large-area, and highly uniform SERS substrates.",
+      "venue": ""
+    },
+    {
+      "title": "Beyond Node Shrinking: Cross-node modular semiconductor development across logic and memory",
+      "date": "2026-12",
+      "url": "https://doi.org/10.5281/zenodo.25740133",
+      "category": "manufacturing",
+      "subcategory": "general",
+      "authors": [
+        "Mohammed Raei"
+      ],
+      "abstract": "Semiconductor progress is usually organized around successively smaller nodes, yet many of the gains come from innovations that do not depend entirely on smaller dimensions, including improved contacts, interconnects, transistor structures and power delivery. This paper asks how such innovations might be redeployed on established manufacturing platforms, focusing on 12 nm-class FinFET processes. It proposes Cross-Node Modular Semiconductor Development, a strategic framework that makes the module, not the node, the unit of decision. Foundries decide when a module is ready to transfer, based on its own maturity and not that of its originating node, and what is worth transferring, based on its fit with the receiving platform. The paper situates the framework among industrial precedents, including Intel's 22FFL process, and reviews manufacturers' published results for within-node improvement and backside power delivery. It then considers applications in logic and memory, manufacturing economics and a staged development roadmap. The evidence suggests that meaningful improvement within a node is feasible, but not parity with smaller nodes. The case for modernization therefore rests on cost, product fit and longevity. The framework is conceptual: engineering thresholds and expected gains remain for each foundry to determine.",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+    },
+    {
+      "title": "Molecular-Layer-Deposited Alucone Films as High-Resolution Dry Resists by Helium Ion Beam Lithography",
+      "date": "2026-12",
+      "url": "https://doi.org/10.1021/acsami.6c21872",
+      "category": "materials",
+      "subcategory": "general",
+      "authors": [
+        "Ming Chen",
+        "Jie Zou",
+        "Lingli Tan"
+      ],
+      "abstract": "The relentless pursuit of smaller feature sizes in semiconductor manufacturing has stimulated the development of innovative resist systems for advanced lithography. Herein, aluminum-based alucone films are grown by molecular layer deposition (MLD) and used as dry resist materials. The experimental comparison with electron beam lithography (EBL) demonstrates that helium ion beam lithography (HIBL) offers improved sensitivity (∼173 μC cm−2) and contrast (∼5.3), underscoring the potential of HIBL as an effective approach for high-fidelity nanopatterning. The patterning mechanism is studied by X-ray photoelectron spectroscopy (XPS), suggesting a possible transition from organic oxygen species to inorganic aluminum oxide (AlOx) species after helium ion irradiation, which may contribute to film densification and reduced solubility in the exposed regions. To obtain well-defined nanoscale patterns, exposure doses substantially higher than the sensitivity threshold are required to ensure spatially continuous energy deposition throughout the resist thickness. Patterned by the HIBL, a critical dimension (CD) down to 10.7 nm is achieved, whereas the line edge roughness (LER) varies with exposure dose and eventually levels off at approximately 3 nm. With the patterned alucone films as a mask, ∼37.32 nm of silicon is dry-etched while the dry resist remains nearly intact, demonstrating outstanding etching resistance. This study emphasizes the potential of MLD-based dry resists to advance lithographic technologies and facilitates their implementation in micro/nanoelectronics manufacturing.",
+      "venue": "ACS Applied Materials & Interfaces"
+    },
+    {
+      "title": "Wafer Fabrication & Lithography: From Silicon Ingots to Leading-Edge Chips",
+      "date": "2026-12",
+      "url": "https://doi.org/10.5281/zenodo.24992940",
+      "category": "geopolitics",
+      "subcategory": "euv",
+      "authors": [
+        "Prep4Uni.Online"
+      ],
+      "abstract": "This open educational resource (OER) is the curriculum hub for a six-module unit on leading-edge semiconductor manufacturing, part of the AI Hardware curriculum on Prep4Uni.online. It traces how purified silicon becomes a packaged AI accelerator, linking the physics, optics, device engineering, and economics of chipmaking in one guided pathway for pre-university and undergraduate learners. The hub introduces and connects six modules: (1) silicon wafers, thin-film deposition (PVD, CVD, ALD), plasma etching, doping, and chemical-mechanical planarization; (2) photolithography from 193 nm immersion DUV and multi-patterning to 13.5 nm EUV and 0.55 NA High-NA EUV; (3) transistor scaling from planar MOSFETs to FinFETs, gate-all-around nanosheets, and backside power delivery; (4) advanced packaging with chiplets, 2.5D interposers, HBM, and Cu-to-Cu hybrid bonding; (5) wafer metrology, overlay and edge-placement error, defect analysis, and die-yield modelling; and (6) foundry economics, supply chains, and the industrial policy and export controls that shape where AI chips are made. Learning features include an overview of the FEOL, MOL, BEOL, metrology, and packaging stages; a comparison table of DUV, EUV, and High-NA EUV resolution using the Rayleigh criterion (CD = k1·λ/NA) and depth of focus; an interactive simulator that combines gross dies per wafer, Poisson and Murphy yield models, wafer cost, packaging cost, and final-test yield into cost per good packaged accelerator, with a reticle-limit warning; cross-module worked examples on feature-density scaling and packaged-unit cost; five concept-check questions with full explanations; a glossary; FAQs; and references to standard textbooks, yield-model papers, the IRDS roadmap, and a Congressional Research Service report on semiconductor export controls. Learning outcomes: learners will be able to sequence the wafer fabrication flow, calculate printable critical dimension for each lithography generation, calculate die yield and cost per good packaged die and compare monolithic with chiplet designs, and evaluate how capital intensity, supplier concentration, and policy influence leading-edge AI chip production. Policy-related content reflects the situation as of December 2026. Simulator values are illustrative teaching estimates, not quotations for any real product. Online version: https://prep4uni.online/stem/it/ai/ai-hardware/manufacturing/",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)"
     }
   ]
 }

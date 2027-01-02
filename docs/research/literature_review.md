@@ -1,7 +1,7 @@
 # Literature Review
 
-**Generated:** 2026-12-31  
-**Corpus:** 1,797 papers across 7 categories
+**Generated:** 2027-01-02  
+**Corpus:** 1,802 papers across 7 categories
 
 > Synthesis of the corpus. Category insights are grounded in title/abstract analysis of the papers themselves.
 
@@ -11,16 +11,16 @@
 
 | Rank | Category | Papers |
 |------|----------|--------|
-| 1 | Lithography Technology | 1070 |
-| 2 | Semiconductor Manufacturing | 298 |
-| 3 | Materials & Optics | 269 |
+| 1 | Lithography Technology | 1072 |
+| 2 | Semiconductor Manufacturing | 299 |
+| 3 | Materials & Optics | 270 |
 | 4 | Surveys & Reviews | 70 |
 | 5 | Lithography Equipment | 61 |
-| 6 | Geopolitics & Export Controls | 28 |
+| 6 | Geopolitics & Export Controls | 29 |
 | 7 | Market & Economics | 1 |
 
 **Time span:** 1990–2026 (median year 2015)
-**Dominant aspects:** EUV Lithography (992), General (430), Nanoimprint Lithography (301)
+**Dominant aspects:** EUV Lithography (994), General (432), Nanoimprint Lithography (302)
 
 ---
 
@@ -28,12 +28,12 @@
 
 | Category | Total | Last 12m | Prior 12m | Growth | 12-m share | Papers/mo |
 |----------|------:|---------:|----------:|-------:|----------:|----------:|
-| Geopolitics | 28 | 23 | 1 | +2200% | 82% | 1.9 |
-| Technology | 1070 | 540 | 243 | +122% | 50% | 45.0 |
-| Manufacturing | 298 | 136 | 99 | +37% | 46% | 11.3 |
+| Geopolitics | 29 | 22 | 3 | +633% | 76% | 1.8 |
+| Technology | 1072 | 521 | 252 | +107% | 49% | 43.4 |
 | Survey | 70 | 27 | 19 | +42% | 39% | 2.2 |
-| Equipment | 61 | 26 | 19 | +37% | 43% | 2.2 |
-| Materials | 269 | 99 | 83 | +19% | 37% | 8.2 |
+| Manufacturing | 299 | 128 | 99 | +29% | 43% | 10.7 |
+| Equipment | 61 | 25 | 20 | +25% | 41% | 2.1 |
+| Materials | 270 | 92 | 90 | +2% | 34% | 7.7 |
 | Market | 1 | 0 | 1 | -100% | 0% | 0.0 |
 
 ---
@@ -58,7 +58,7 @@
 
 ### Lithography Technology (`technology`)
 
-**Corpus size:** 1070 papers
+**Corpus size:** 1072 papers
 
 **Recent papers:**
 
@@ -70,19 +70,19 @@
 
 ### Semiconductor Manufacturing (`manufacturing`)
 
-**Corpus size:** 298 papers
+**Corpus size:** 299 papers
 
 **Recent papers:**
 
 - [2026-12] Beyond Transistor Scaling: Is System-Level Scaling the Next Semiconductor Paradigm? — https://doi.org/10.70267/ic-ccet.2026.25.129135
 - [2026-12] Chiplets in Perspective: A Comprehensive Review of Emerging Trends, Challenges, and Innovations — https://azojete.com.ng/index.php/azojete/article/view/1448
-- [2026-11] Why Is IC Manufacturing so Difficult? — https://doi.org/10.1201/9781003767091-3
+- [2026-12] Beyond Node Shrinking: Cross-node modular semiconductor development across logic and memory — https://doi.org/10.5281/zenodo.25740133
 
 ---
 
 ### Materials & Optics (`materials`)
 
-**Corpus size:** 269 papers
+**Corpus size:** 270 papers
 
 **Recent papers:**
 
@@ -118,13 +118,13 @@
 
 ### Geopolitics & Export Controls (`geopolitics`)
 
-**Corpus size:** 28 papers
+**Corpus size:** 29 papers
 
 **Recent papers:**
 
+- [2026-12] Wafer Fabrication & Lithography: From Silicon Ingots to Leading-Edge Chips — https://doi.org/10.5281/zenodo.24992940
 - [2026-11] THE ALCHEMICAL ORIGINS OF EUROPEAN PORCELAIN FROM THE SEARCH FOR GOLD TO THE BIRTH OF AN INDUST — https://doi.org/10.5281/zenodo.24170140
 - [2026-11] The semiconductor “chip war” and the reconfiguration of technological sovereignty: financial, s — https://doi.org/10.53486/sstc2026.v3.68
-- [2026-10] Rare Gases — https://doi.org/10.5281/zenodo.23462691
 
 ---
 
