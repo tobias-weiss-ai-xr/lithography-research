@@ -1,20 +1,20 @@
 # Concept Graph Analysis
 
-**Generated:** 27 nodes, 45 edges, 1 components, 1 communities (modularity -54.011). Edges = co-occurrence.
+**Generated:** 27 nodes, 45 edges, 1 components, 1 communities (modularity -54.265). Edges = co-occurrence.
 
 ## Top hubs (by PageRank)
 
-- **framework** — PR 0.2545, degree 13, df 196
-- **Lithography Technology** — PR 0.2067, degree 9, df 1070
-- **Semiconductor Manufacturing** — PR 0.0997, degree 8, df 298
-- **quantitative** — PR 0.0835, degree 10, df 54
-- **dataset** — PR 0.0593, degree 6, df 35
-- **benchmark** — PR 0.0443, degree 7, df 24
-- **Materials & Optics** — PR 0.0386, degree 4, df 269
-- **experiment** — PR 0.0327, degree 5, df 24
-- **case study** — PR 0.0322, degree 6, df 13
-- **reproducibility** — PR 0.0278, degree 3, df 21
-- **Geopolitics & Export Controls** — PR 0.0244, degree 4, df 28
+- **framework** — PR 0.2549, degree 13, df 197
+- **Lithography Technology** — PR 0.2063, degree 9, df 1072
+- **Semiconductor Manufacturing** — PR 0.1004, degree 8, df 299
+- **quantitative** — PR 0.0834, degree 10, df 54
+- **dataset** — PR 0.0591, degree 6, df 35
+- **benchmark** — PR 0.0442, degree 7, df 24
+- **Materials & Optics** — PR 0.0385, degree 4, df 270
+- **experiment** — PR 0.0326, degree 5, df 24
+- **case study** — PR 0.0321, degree 6, df 13
+- **reproducibility** — PR 0.0277, degree 3, df 21
+- **Geopolitics & Export Controls** — PR 0.0244, degree 4, df 29
 - **qualitative** — PR 0.0229, degree 5, df 5
 
 ## Bridge nodes (high betweenness — connect clusters)

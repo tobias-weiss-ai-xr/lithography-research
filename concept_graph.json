@@ -4,25 +4,25 @@
       "id": 0,
       "term": "Lithography Technology",
       "kind": "taxonomy",
-      "df": 1070
+      "df": 1072
     },
     {
       "id": 1,
       "term": "Semiconductor Manufacturing",
       "kind": "taxonomy",
-      "df": 298
+      "df": 299
     },
     {
       "id": 2,
       "term": "Materials & Optics",
       "kind": "taxonomy",
-      "df": 269
+      "df": 270
     },
     {
       "id": 3,
       "term": "framework",
       "kind": "curated",
-      "df": 196
+      "df": 197
     },
     {
       "id": 4,
@@ -52,7 +52,7 @@
       "id": 8,
       "term": "Geopolitics & Export Controls",
       "kind": "taxonomy",
-      "df": 28
+      "df": 29
     },
     {
       "id": 9,
@@ -257,7 +257,7 @@
     {
       "source": 1,
       "target": 3,
-      "weight": 54
+      "weight": 55
     },
     {
       "source": 1,
@@ -393,6 +393,6 @@
   "stats": {
     "concepts": 27,
     "edges": 45,
-    "papers": 1797
+    "papers": 1802
   }
 }

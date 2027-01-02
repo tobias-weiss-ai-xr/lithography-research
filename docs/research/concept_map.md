@@ -1,20 +1,20 @@
 # Concept Map — Knowledge Graph of the Corpus
 
-**Generated:** 27 concepts, 45 relationships from 1797 papers. Edges = co-occurrence (shared papers).
+**Generated:** 27 concepts, 45 relationships from 1802 papers. Edges = co-occurrence (shared papers).
 
 ## Top concepts
 
 | Concept | Kind | Papers |
 |----------|------|--------|
-| Lithography Technology | taxonomy | 1070 |
-| Semiconductor Manufacturing | taxonomy | 298 |
-| Materials & Optics | taxonomy | 269 |
-| framework | curated | 196 |
+| Lithography Technology | taxonomy | 1072 |
+| Semiconductor Manufacturing | taxonomy | 299 |
+| Materials & Optics | taxonomy | 270 |
+| framework | curated | 197 |
 | Surveys & Reviews | taxonomy | 70 |
 | Lithography Equipment | taxonomy | 61 |
 | quantitative | curated | 54 |
 | dataset | curated | 35 |
-| Geopolitics & Export Controls | taxonomy | 28 |
+| Geopolitics & Export Controls | taxonomy | 29 |
 | experiment | curated | 24 |
 | benchmark | curated | 24 |
 | reproducibility | curated | 21 |
@@ -49,7 +49,7 @@
 
 ### Semiconductor Manufacturing
 
-- framework — 54 shared paper(s)
+- framework — 55 shared paper(s)
 - dataset — 18 shared paper(s)
 - quantitative — 8 shared paper(s)
 - case study — 5 shared paper(s)
@@ -68,7 +68,7 @@
 ### framework
 
 - Lithography Technology — 106 shared paper(s)
-- Semiconductor Manufacturing — 54 shared paper(s)
+- Semiconductor Manufacturing — 55 shared paper(s)
 - quantitative — 19 shared paper(s)
 - Materials & Optics — 19 shared paper(s)
 - dataset — 18 shared paper(s)
